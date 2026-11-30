@@ -1707,48 +1707,240 @@
         "analytica_posteriora-title-el"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
-      "type": "apparatus",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/aristotle/bibliography.html",
+    "bibliography/euclid-v-def-5": {
+      "id": "bibliography/euclid-v-def-5",
+      "docname": "bibliography/euclid-v-def-5",
+      "type": "reference",
+      "title": "Euclid of Alexandria / Eudoxus of Cnidus — Elements, Book V, Definition 5 & Proposition 16 (General Proportion & Alternation)",
+      "url": "https://geometor.github.io/aristotle/bibliography/euclid-v-def-5.html",
       "kicker": "GEOMETOR • aristotle",
-      "description": "Authoritative editions, translations, classical mathematical propositions, and commentaries cited across the primary apparatus and analytical notes of Aristotle on Geometry, Episteme & Nous.",
-      "description_source": "fallback",
+      "description": "Euclid of Alexandria / Eudoxus of Cnidus — Elements, Book V, Definition 5 & Proposition 16 (General Proportion & Alternation) - Citation Key: euclid:V.def.5 | Locus: V.Def.5; V.16 - Significance: General…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria / Eudoxus of Cnidus — Elements, Book V, Definition 5 & Proposition 16 (General Proportion & Alternation)",
+      "facets": {
+        "year": "-370",
+        "year_sort": -370,
+        "year_label": "ca. 370 BCE",
+        "year_display": "ca. 370 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_v_def_5"
+      },
+      "labels": [
+        "cite-euclid-v-def-5"
+      ]
+    },
+    "bibliography/heath-math-aristotle-1949": {
+      "id": "bibliography/heath-math-aristotle-1949",
+      "docname": "bibliography/heath-math-aristotle-1949",
+      "type": "reference",
+      "title": "Heath, Sir Thomas Little — Mathematics in Aristotle (Oxford: Clarendon Press, 1949)",
+      "url": "https://geometor.github.io/aristotle/bibliography/heath-math-aristotle-1949.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Heath, Sir Thomas Little — Mathematics in Aristotle (Oxford: Clarendon Press, 1949) - Citation Key: heath:math-aristotle:1949 | Locus: pp. 1–291 - Significance: Systematic treatise-by-treatise mathematical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Heath, Sir Thomas Little — Mathematics in Aristotle (Oxford: Clarendon Press, 1949)",
+      "facets": {
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1949"
+      },
+      "bib": {
+        "citation_key": "heath_math_aristotle_1949"
+      },
+      "labels": [
+        "cite-heath-math-aristotle-1949"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/aristotle/bibliography/",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Works cited and referenced inside the original treatises (through 322 BCE).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-bekker-1831",
-        "cite-ross-metaphysics-1924",
-        "cite-ross-physics-1936",
-        "cite-ross-analytics-1949",
-        "cite-waitz-organon-1844",
-        "cite-bonitz-index-1870",
-        "cite-oxford-works-1908",
-        "cite-heath-euclid-1926",
-        "cite-heath-math-aristotle-1949",
-        "cite-hoenen-noetica-1952",
-        "cite-pacioli-divina-1509",
-        "cite-euclid-elements",
-        "cite-euclid-i-5",
-        "cite-euclid-i-29",
-        "cite-euclid-i-32",
-        "cite-euclid-iii-31",
-        "cite-euclid-v-def-5",
-        "cite-euclid-x-2",
-        "cite-plato-meno",
-        "cite-plato-republic",
-        "cite-plato-timaeus",
-        "cite-proclus-in-euclidem",
-        "cite-alexander-in-metaph",
-        "cite-simplicius-in-physica",
-        "cite-philoponus-in-anal-post",
-        "cite-aquinas-in-anal-post",
-        "cite-aquinas-in-boeth-trin",
-        "cite-averroes-in-metaph",
-        "cite-hilbert-grundlagen-1899"
+        "bibliography"
+      ]
+    },
+    "bibliography/oxford-works-1908": {
+      "id": "bibliography/oxford-works-1908",
+      "docname": "bibliography/oxford-works-1908",
+      "type": "reference",
+      "title": "Smith, J. A., and W. D. Ross (eds.) — The Works of Aristotle Translated into English, Vols. I–III, VIII (Oxford: Clarendon",
+      "url": "https://geometor.github.io/aristotle/bibliography/oxford-works-1908.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Smith, J. A., and W. D. Ross (eds.) — The Works of Aristotle Translated into English, Vols. I–III, VIII (Oxford: Clarendon Press, 1908–1931) - Citation Key: oxford:works:1908 | Locus: Vols. I, II, III, VIII…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Smith, J. A., and W. D. Ross (eds.) — The Works of Aristotle Translated into English, Vols. I–III, VIII (Oxford: Clarendon",
+      "facets": {
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "oxford_works_1908"
+      },
+      "labels": [
+        "cite-oxford-works-1908"
+      ]
+    },
+    "bibliography/plato-meno": {
+      "id": "bibliography/plato-meno",
+      "docname": "bibliography/plato-meno",
+      "type": "reference",
+      "title": "Plato — Meno",
+      "url": "https://geometor.github.io/aristotle/bibliography/plato-meno.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Plato — Meno - Citation Key: plato:meno | Locus: 80d–86c - Significance: Meno’s paradox of inquiry and the geometric doubling of the square, explicitly answered in Posterior Analytics I.1 (71a29).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Plato — Meno",
+      "facets": {
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_meno"
+      },
+      "labels": [
+        "cite-plato-meno"
+      ]
+    },
+    "bibliography/plato-republic": {
+      "id": "bibliography/plato-republic",
+      "docname": "bibliography/plato-republic",
+      "type": "reference",
+      "title": "Plato — Republic, Books VI–VII (Divided Line & Quadrivium)",
+      "url": "https://geometor.github.io/aristotle/bibliography/plato-republic.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Plato — Republic, Books VI–VII (Divided Line & Quadrivium) - Citation Key: plato:republic | Locus: 509d–511e, 525a–534d - Significance: Distinction between discursive mathematical dianoia from hypotheses and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Plato — Republic, Books VI–VII (Divided Line & Quadrivium)",
+      "facets": {
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_republic"
+      },
+      "labels": [
+        "cite-plato-republic"
+      ]
+    },
+    "bibliography/plato-timaeus": {
+      "id": "bibliography/plato-timaeus",
+      "docname": "bibliography/plato-timaeus",
+      "type": "reference",
+      "title": "Plato — Timaeus",
+      "url": "https://geometor.github.io/aristotle/bibliography/plato-timaeus.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Plato — Timaeus - Citation Key: plato:timaeus | Locus: 48e–56c - Significance: Identification of receptacle space (chōra) with matter and construction of physical bodies out of elementary plane…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Plato — Timaeus",
+      "facets": {
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_timaeus"
+      },
+      "labels": [
+        "cite-plato-timaeus"
+      ]
+    },
+    "bibliography/ross-analytics-1949": {
+      "id": "bibliography/ross-analytics-1949",
+      "docname": "bibliography/ross-analytics-1949",
+      "type": "reference",
+      "title": "Ross, Sir William David (ed.) — Aristotle’s Prior and Posterior Analytics: A Revised Text with Introduction and Commentary",
+      "url": "https://geometor.github.io/aristotle/bibliography/ross-analytics-1949.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Ross, Sir William David (ed.) — Aristotle’s Prior and Posterior Analytics: A Revised Text with Introduction and Commentary (Oxford: Clarendon Press, 1949) - Citation Key: ross:analytics:1949 | Locus: 24a–100b…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Ross, Sir William David (ed.) — Aristotle’s Prior and Posterior Analytics: A Revised Text with Introduction and Commentary",
+      "facets": {
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1949"
+      },
+      "bib": {
+        "citation_key": "ross_analytics_1949"
+      },
+      "labels": [
+        "cite-ross-analytics-1949"
+      ]
+    },
+    "bibliography/ross-metaphysics-1924": {
+      "id": "bibliography/ross-metaphysics-1924",
+      "docname": "bibliography/ross-metaphysics-1924",
+      "type": "reference",
+      "title": "Ross, Sir William David (ed.) — Aristotle’s Metaphysics: A Revised Text with Introduction and Commentary, 2 vols. (Oxford",
+      "url": "https://geometor.github.io/aristotle/bibliography/ross-metaphysics-1924.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Ross, Sir William David (ed.) — Aristotle’s Metaphysics: A Revised Text with Introduction and Commentary, 2 vols. (Oxford: Clarendon Press, 1924) - Citation Key: ross:metaphysics:1924 | Locus: 980a–1093b…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Ross, Sir William David (ed.) — Aristotle’s Metaphysics: A Revised Text with Introduction and Commentary, 2 vols. (Oxford",
+      "facets": {
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1924"
+      },
+      "bib": {
+        "citation_key": "ross_metaphysics_1924"
+      },
+      "labels": [
+        "cite-ross-metaphysics-1924"
+      ]
+    },
+    "bibliography/ross-physics-1936": {
+      "id": "bibliography/ross-physics-1936",
+      "docname": "bibliography/ross-physics-1936",
+      "type": "reference",
+      "title": "Ross, Sir William David (ed.) — Aristotle’s Physics: A Revised Text with Introduction and Commentary (Oxford: Clarendon Press",
+      "url": "https://geometor.github.io/aristotle/bibliography/ross-physics-1936.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Ross, Sir William David (ed.) — Aristotle’s Physics: A Revised Text with Introduction and Commentary (Oxford: Clarendon Press, 1936) - Citation Key: ross:physics:1936 | Locus: 184a–267b - Significance: Standard…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Ross, Sir William David (ed.) — Aristotle’s Physics: A Revised Text with Introduction and Commentary (Oxford: Clarendon Press",
+      "facets": {
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1936"
+      },
+      "bib": {
+        "citation_key": "ross_physics_1936"
+      },
+      "labels": [
+        "cite-ross-physics-1936"
       ]
     },
     "concordance": {
@@ -1773,7 +1965,20 @@
         "concordance-meteorologica",
         "concordance-de-anima",
         "concordance-metaphysica",
-        "concordance-eth-nic"
+        "concordance-eth-nic",
+        "cite-heath-euclid-1926",
+        "cite-hoenen-noetica-1952",
+        "cite-pacioli-divina-1509",
+        "cite-euclid-elements",
+        "cite-euclid-i-29",
+        "cite-euclid-i-32",
+        "cite-euclid-iii-31",
+        "cite-euclid-x-2",
+        "cite-proclus-in-euclidem",
+        "cite-aquinas-in-anal-post",
+        "cite-aquinas-in-boeth-trin",
+        "cite-averroes-in-metaph",
+        "cite-hilbert-grundlagen-1899"
       ]
     },
     "de_anima/book_3/ch_03/greek": {
@@ -7101,6 +7306,100 @@
         "physica-title-el"
       ]
     },
+    "sources/alexander-in-metaph": {
+      "id": "sources/alexander-in-metaph",
+      "docname": "sources/alexander-in-metaph",
+      "type": "source_record",
+      "title": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
+      "url": "https://geometor.github.io/aristotle/sources/alexander-in-metaph.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891) - Citation Key: alexander:in-metaph | Locus: CAG I - Significance: Classical Peripatetic commentary on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
+      "facets": {
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891"
+      },
+      "bib": {
+        "citation_key": "alexander_in_metaph"
+      },
+      "labels": [
+        "cite-alexander-in-metaph"
+      ]
+    },
+    "sources/bekker-1831": {
+      "id": "sources/bekker-1831",
+      "docname": "sources/bekker-1831",
+      "type": "source_record",
+      "title": "Bekker, Immanuel (ed.) — Aristotelis Opera, edidit Academia Regia Borussica, Vols. I–II (Berlin: Georg Reimer, 1831; Oxford",
+      "url": "https://geometor.github.io/aristotle/sources/bekker-1831.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Bekker, Immanuel (ed.) — Aristotelis Opera, edidit Academia Regia Borussica, Vols. I–II (Berlin: Georg Reimer, 1831; Oxford repr. 1837) - Citation Key: bekker:1831 | Locus: 1a–1462b - Significance: Canonical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Bekker, Immanuel (ed.) — Aristotelis Opera, edidit Academia Regia Borussica, Vols. I–II (Berlin: Georg Reimer, 1831; Oxford",
+      "facets": {
+        "year": "1831",
+        "year_sort": 1831,
+        "year_display": "1831",
+        "edition_year": "1837"
+      },
+      "bib": {
+        "citation_key": "bekker_1831"
+      },
+      "labels": [
+        "cite-bekker-1831"
+      ]
+    },
+    "sources/bonitz-index-1870": {
+      "id": "sources/bonitz-index-1870",
+      "docname": "sources/bonitz-index-1870",
+      "type": "source_record",
+      "title": "Bonitz, Hermann — Index Aristotelicus, Aristotelis Opera Vol. V (Berlin: Georg Reimer, 1870)",
+      "url": "https://geometor.github.io/aristotle/sources/bonitz-index-1870.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Bonitz, Hermann — Index Aristotelicus, Aristotelis Opera Vol. V (Berlin: Georg Reimer, 1870) - Citation Key: bonitz:index:1870 | Locus: pp. 1–878 - Significance: Exhaustive lexicon of Aristotle’s Greek…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Bonitz, Hermann — Index Aristotelicus, Aristotelis Opera Vol. V (Berlin: Georg Reimer, 1870)",
+      "facets": {
+        "year": "1870",
+        "year_sort": 1870,
+        "year_display": "1870"
+      },
+      "bib": {
+        "citation_key": "bonitz_index_1870"
+      },
+      "labels": [
+        "cite-bonitz-index-1870"
+      ]
+    },
+    "sources/euclid-i-5": {
+      "id": "sources/euclid-i-5",
+      "docname": "sources/euclid-i-5",
+      "type": "source_record",
+      "title": "Euclid of Alexandria — Elements, Book I, Proposition 5 (Pons Asinorum)",
+      "url": "https://geometor.github.io/aristotle/sources/euclid-i-5.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria — Elements, Book I, Proposition 5 (Pons Asinorum) - Citation Key: euclid:I.5 | Locus: I.5 - Significance: Equality of base angles in an isosceles triangle; contrasted with Aristotle’s older…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria — Elements, Book I, Proposition 5 (Pons Asinorum)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_i_5"
+      },
+      "labels": [
+        "cite-euclid-i-5"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -7140,6 +7439,79 @@
       },
       "labels": [
         "source-perseus-bekker-aristotle"
+      ]
+    },
+    "sources/philoponus-in-anal-post": {
+      "id": "sources/philoponus-in-anal-post",
+      "docname": "sources/philoponus-in-anal-post",
+      "type": "source_record",
+      "title": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
+      "url": "https://geometor.github.io/aristotle/sources/philoponus-in-anal-post.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909) - Citation Key: philoponus:in-anal-post | Locus: CAG XIII.2–3 - Significance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
+      "facets": {
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905",
+        "edition_year": "1909"
+      },
+      "bib": {
+        "citation_key": "philoponus_in_anal_post"
+      },
+      "labels": [
+        "cite-philoponus-in-anal-post"
+      ]
+    },
+    "sources/simplicius-in-physica": {
+      "id": "sources/simplicius-in-physica",
+      "docname": "sources/simplicius-in-physica",
+      "type": "source_record",
+      "title": "Simplicius of Cilicia — In Aristotelis Physicorum Libros Commentaria (ed. H. Diels, CAG IX–X, Berlin, 1882–1895)",
+      "url": "https://geometor.github.io/aristotle/sources/simplicius-in-physica.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Simplicius of Cilicia — In Aristotelis Physicorum Libros Commentaria (ed. H. Diels, CAG IX–X, Berlin, 1882–1895) - Citation Key: simplicius:in-physica | Locus: CAG IX–X - Significance: Essential source on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Simplicius of Cilicia — In Aristotelis Physicorum Libros Commentaria (ed. H. Diels, CAG IX–X, Berlin, 1882–1895)",
+      "facets": {
+        "year": "535",
+        "year_sort": 535,
+        "year_label": "ca. 535 CE",
+        "year_display": "ca. 535 CE",
+        "edition_year": "1895"
+      },
+      "bib": {
+        "citation_key": "simplicius_in_physica"
+      },
+      "labels": [
+        "cite-simplicius-in-physica"
+      ]
+    },
+    "sources/waitz-organon-1844": {
+      "id": "sources/waitz-organon-1844",
+      "docname": "sources/waitz-organon-1844",
+      "type": "source_record",
+      "title": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
+      "url": "https://geometor.github.io/aristotle/sources/waitz-organon-1844.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846) - Citation Key: waitz:organon:1844 | Locus: Vols. I–II - Significance: Nineteenth-century critical edition and Latin…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
+      "facets": {
+        "year": "1844",
+        "year_sort": 1844,
+        "year_display": "1844",
+        "edition_year": "1846"
+      },
+      "bib": {
+        "citation_key": "waitz_organon_1844"
+      },
+      "labels": [
+        "cite-waitz-organon-1844"
       ]
     },
     "usage/index": {
@@ -7331,36 +7703,16 @@
     "analytica_posteriora-index": "analytica_posteriora/index",
     "analytica_posteriora-summary": "analytica_posteriora/summary",
     "analytica_posteriora-title-el": "analytica_posteriora/title-el",
-    "bibliography": "bibliography",
-    "cite-bekker-1831": "bibliography",
-    "cite-ross-metaphysics-1924": "bibliography",
-    "cite-ross-physics-1936": "bibliography",
-    "cite-ross-analytics-1949": "bibliography",
-    "cite-waitz-organon-1844": "bibliography",
-    "cite-bonitz-index-1870": "bibliography",
-    "cite-oxford-works-1908": "bibliography",
-    "cite-heath-euclid-1926": "bibliography",
-    "cite-heath-math-aristotle-1949": "bibliography",
-    "cite-hoenen-noetica-1952": "bibliography",
-    "cite-pacioli-divina-1509": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-euclid-i-5": "bibliography",
-    "cite-euclid-i-29": "bibliography",
-    "cite-euclid-i-32": "bibliography",
-    "cite-euclid-iii-31": "bibliography",
-    "cite-euclid-v-def-5": "bibliography",
-    "cite-euclid-x-2": "bibliography",
-    "cite-plato-meno": "bibliography",
-    "cite-plato-republic": "bibliography",
-    "cite-plato-timaeus": "bibliography",
-    "cite-proclus-in-euclidem": "bibliography",
-    "cite-alexander-in-metaph": "bibliography",
-    "cite-simplicius-in-physica": "bibliography",
-    "cite-philoponus-in-anal-post": "bibliography",
-    "cite-aquinas-in-anal-post": "bibliography",
-    "cite-aquinas-in-boeth-trin": "bibliography",
-    "cite-averroes-in-metaph": "bibliography",
-    "cite-hilbert-grundlagen-1899": "bibliography",
+    "cite-euclid-v-def-5": "bibliography/euclid-v-def-5",
+    "cite-heath-math-aristotle-1949": "bibliography/heath-math-aristotle-1949",
+    "bibliography": "bibliography/index",
+    "cite-oxford-works-1908": "bibliography/oxford-works-1908",
+    "cite-plato-meno": "bibliography/plato-meno",
+    "cite-plato-republic": "bibliography/plato-republic",
+    "cite-plato-timaeus": "bibliography/plato-timaeus",
+    "cite-ross-analytics-1949": "bibliography/ross-analytics-1949",
+    "cite-ross-metaphysics-1924": "bibliography/ross-metaphysics-1924",
+    "cite-ross-physics-1936": "bibliography/ross-physics-1936",
     "concordance": "concordance",
     "concordance-perihermeneias": "concordance",
     "concordance-anal-prior": "concordance",
@@ -7372,6 +7724,19 @@
     "concordance-de-anima": "concordance",
     "concordance-metaphysica": "concordance",
     "concordance-eth-nic": "concordance",
+    "cite-heath-euclid-1926": "concordance",
+    "cite-hoenen-noetica-1952": "concordance",
+    "cite-pacioli-divina-1509": "concordance",
+    "cite-euclid-elements": "concordance",
+    "cite-euclid-i-29": "concordance",
+    "cite-euclid-i-32": "concordance",
+    "cite-euclid-iii-31": "concordance",
+    "cite-euclid-x-2": "concordance",
+    "cite-proclus-in-euclidem": "concordance",
+    "cite-aquinas-in-anal-post": "concordance",
+    "cite-aquinas-in-boeth-trin": "concordance",
+    "cite-averroes-in-metaph": "concordance",
+    "cite-hilbert-grundlagen-1899": "concordance",
     "liber-4-de-anima-phantasia-el": "de_anima/book_3/ch_03/greek",
     "liber-4-de-anima-phantasia-el-c1": "de_anima/book_3/ch_03/greek",
     "bekker-el-427a": "de_anima/book_3/ch_03/greek",
@@ -7907,8 +8272,15 @@
     "physica-index": "physica/index",
     "physica-summary": "physica/summary",
     "physica-title-el": "physica/title-el",
+    "cite-alexander-in-metaph": "sources/alexander-in-metaph",
+    "cite-bekker-1831": "sources/bekker-1831",
+    "cite-bonitz-index-1870": "sources/bonitz-index-1870",
+    "cite-euclid-i-5": "sources/euclid-i-5",
     "sources": "sources/index",
     "source-perseus-bekker-aristotle": "sources/perseus-bekker-aristotle",
+    "cite-philoponus-in-anal-post": "sources/philoponus-in-anal-post",
+    "cite-simplicius-in-physica": "sources/simplicius-in-physica",
+    "cite-waitz-organon-1844": "sources/waitz-organon-1844",
     "usage": "usage/index"
   }
 }

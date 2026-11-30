@@ -52,7 +52,7 @@ Metaphysics
 
 .. rubric:: Scholarly Apparatus
 
-:doc:`Master Bekker Concordance </concordance>` · :doc:`Index of Persons </people/index>` · :doc:`Philosophical Glossary </glossary>` · :doc:`Bibliography </bibliography>`
+:doc:`Master Bekker Concordance </concordance>` · :doc:`Index of Persons </people/index>` · :doc:`Philosophical Glossary </glossary>` · :doc:`Bibliography </bibliography/index>`
 
 .. toctree::
    :maxdepth: 1
