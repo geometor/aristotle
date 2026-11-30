@@ -19,33 +19,13 @@ Aristotle of Stagira
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero no-thumb
+.. card:: analytica_posteriora/index
+   :layout: hero
+   :highlights: Book I · Ch. 1 (Pre-existent Knowledge) <analytica_posteriora/book_1/ch_01/index>, Book II · Ch. 19 (Grasp of Principles) <analytica_posteriora/book_2/ch_19/index>
 
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 2 Books · 17 Chapters · 4 Tracks
-
-      **Posterior Analytics** — Aristotle's foundational treatise on demonstrative science (*epistēmē*): the distinction between hypotheses, postulates, and common Euclidean axioms, why geometry proves universal properties by necessity, and how intuitive intellect (*nous*) grasps first principles.
-
-      .. container:: home-actions
-
-         * :doc:`Open Posterior Analytics → <analytica_posteriora/index>`
-         * :doc:`Book I, Ch. 1 (Pre-existent Knowledge) → <analytica_posteriora/book_1/ch_01/index>`
-         * :doc:`Book II, Ch. 19 (Grasp of Principles) → <analytica_posteriora/book_2/ch_19/index>`
-
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 6 Books · 10 Chapters · 4 Tracks
-
-      **Metaphysics** — The ontological charter of mathematics: continuous quantity, mathematical intermediates, intelligible matter (*hylē noētē*), the discovery of geometric theorems by actualizing constructions (*Theta* 9), and why the mathematical sciences display order, symmetry, and beauty.
-
-      .. container:: home-actions
-
-         * :doc:`Open Metaphysics → <metaphysica/index>`
-         * :doc:`Book Theta, Ch. 9 (Proof by Actuality) → <metaphysica/book_theta/ch_09/index>`
-         * :doc:`Book M, Ch. 3 (Mathematical Abstraction) → <metaphysica/book_m/ch_03/index>`
+.. card:: metaphysica/index
+   :layout: hero
+   :highlights: Book Theta · Ch. 9 (Proof by Actuality) <metaphysica/book_theta/ch_09/index>, Book M · Ch. 3 (Mathematical Abstraction) <metaphysica/book_m/ch_03/index>
 
 .. container:: home-feature-grid
 
