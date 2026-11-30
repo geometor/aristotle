@@ -76,7 +76,7 @@ Key Features
 
       **199 Cross-Corpus Bekker Loci**
 
-      The :doc:`Bekker Concordance <concordance>` reconciles **246 textual citations** across Euclid's *Elements*, Hoenen's *De Noetica Geometriae*, and Pacioli's *De Divina Proportione*.
+      The :doc:`Bekker Concordance </concordance/index>` reconciles **246 textual citations** across Euclid's *Elements*, Hoenen's *De Noetica Geometriae*, and Pacioli's *De Divina Proportione*.
 
    .. container:: home-feature-card
 
@@ -93,7 +93,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Bekker Concordance <concordance>` — 199 Bekker loci and 246 cross-corpus citations across GEOMETOR
+      * :doc:`Bekker Concordance </concordance/index>` — 199 Bekker loci and 246 cross-corpus citations across GEOMETOR
       * :doc:`Glossary <glossary>` — 36-term Greek, Scholastic Latin, and geometric lexicon
       * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and authoritative Oxford/Bekker editions
 
@@ -115,7 +115,7 @@ Reference & Project
    physica/index
    de_anima/index
    metaphysica/index
-   concordance
+   concordance/index
    glossary
    people/index
    bibliography/index

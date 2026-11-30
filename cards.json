@@ -1943,12 +1943,308 @@
         "cite-ross-physics-1936"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/aquinas-in-anal-post": {
+      "id": "concordance/aquinas-in-anal-post",
+      "docname": "concordance/aquinas-in-anal-post",
+      "type": "reference",
+      "title": "Aquinas In Anal Post",
+      "url": "https://geometor.github.io/aristotle/concordance/aquinas-in-anal-post.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Thomas Aquinas, St., O.P. — Expositio Libri Posteriorum Analyticorum (Leonine ed., Vol. I2, Rome, (1270) Thomas Aquinas, St., O.P. — Expositio Libri Posteriorum Analyticorum (Leonine ed., Vol. I2, Rome…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Aquinas In Anal Post",
+      "facets": {
+        "year": "1270",
+        "year_sort": 1270,
+        "year_display": "1270",
+        "edition_year": "1989",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "aquinas_in_anal_post"
+      },
+      "labels": [
+        "cite-aquinas-in-anal-post"
+      ]
+    },
+    "concordance/aquinas-in-boeth-trin": {
+      "id": "concordance/aquinas-in-boeth-trin",
+      "docname": "concordance/aquinas-in-boeth-trin",
+      "type": "reference",
+      "title": "Aquinas In Boeth Trin",
+      "url": "https://geometor.github.io/aristotle/concordance/aquinas-in-boeth-trin.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Thomas Aquinas, St., O.P. — Super Boethium De Trinitate (Leonine ed., Vol. L, Rome, 1992) (1270) Thomas Aquinas, St., O.P. — Super Boethium De Trinitate (Leonine ed., Vol. L, Rome, 1992) - Citation Key…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Aquinas In Boeth Trin",
+      "facets": {
+        "year": "1270",
+        "year_sort": 1270,
+        "year_display": "1270",
+        "edition_year": "1992",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "aquinas_in_boeth_trin"
+      },
+      "labels": [
+        "cite-aquinas-in-boeth-trin"
+      ]
+    },
+    "concordance/averroes-in-metaph": {
+      "id": "concordance/averroes-in-metaph",
+      "docname": "concordance/averroes-in-metaph",
+      "type": "reference",
+      "title": "Averroes In Metaph",
+      "url": "https://geometor.github.io/aristotle/concordance/averroes-in-metaph.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Averroes (Ibn Rushd) — Aristotelis Metaphysicorum Libri XIIII cum Averrois Cordubensis in eosdem Commentariis (Venice: Junta (1562) Averroes (Ibn Rushd) — Aristotelis Metaphysicorum Libri XIIII cum Averrois…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Averroes In Metaph",
+      "facets": {
+        "year": "1562",
+        "year_sort": 1562,
+        "year_display": "1562",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "averroes_in_metaph"
+      },
+      "labels": [
+        "cite-averroes-in-metaph"
+      ]
+    },
+    "concordance/euclid-elements": {
+      "id": "concordance/euclid-elements",
+      "docname": "concordance/euclid-elements",
+      "type": "reference",
+      "title": "Euclid Elements",
+      "url": "https://geometor.github.io/aristotle/concordance/euclid-elements.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria — Elements (Στοιχεῖα, ed. J. L. Heiberg, Leipzig, 1883–1888) (ca. 300 BCE) Euclid of Alexandria — Elements (Στοιχεῖα, ed. J. L. Heiberg, Leipzig, 1883–1888) - Citation Key: euclid:elements…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid Elements",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1888",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "concordance/euclid-i-29": {
+      "id": "concordance/euclid-i-29",
+      "docname": "concordance/euclid-i-29",
+      "type": "reference",
+      "title": "Euclid I 29",
+      "url": "https://geometor.github.io/aristotle/concordance/euclid-i-29.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria — Elements, Book I, Postulate 5 & Proposition 29 (Theory of Parallels) (ca. 300 BCE) Euclid of Alexandria — Elements, Book I, Postulate 5 & Proposition 29 (Theory of Parallels) - Citation…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid I 29",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_i_29"
+      },
+      "labels": [
+        "cite-euclid-i-29"
+      ]
+    },
+    "concordance/euclid-i-32": {
+      "id": "concordance/euclid-i-32",
+      "docname": "concordance/euclid-i-32",
+      "type": "reference",
+      "title": "Euclid I 32",
+      "url": "https://geometor.github.io/aristotle/concordance/euclid-i-32.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria — Elements, Book I, Proposition 32 (Interior Angles of a Triangle = 2R) (ca. 300 BCE) Euclid of Alexandria — Elements, Book I, Proposition 32 (Interior Angles of a Triangle = 2R)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid I 32",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_i_32"
+      },
+      "labels": [
+        "cite-euclid-i-32"
+      ]
+    },
+    "concordance/euclid-iii-31": {
+      "id": "concordance/euclid-iii-31",
+      "docname": "concordance/euclid-iii-31",
+      "type": "reference",
+      "title": "Euclid Iii 31",
+      "url": "https://geometor.github.io/aristotle/concordance/euclid-iii-31.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria — Elements, Book III, Proposition 31 (Angle in a Semicircle is Right) (ca. 300 BCE) Euclid of Alexandria — Elements, Book III, Proposition 31 (Angle in a Semicircle is Right) - Citation…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid Iii 31",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_iii_31"
+      },
+      "labels": [
+        "cite-euclid-iii-31"
+      ]
+    },
+    "concordance/euclid-x-2": {
+      "id": "concordance/euclid-x-2",
+      "docname": "concordance/euclid-x-2",
+      "type": "reference",
+      "title": "Euclid X 2",
+      "url": "https://geometor.github.io/aristotle/concordance/euclid-x-2.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Euclid of Alexandria / Theaetetus — Elements, Book X, Propositions 2–3 (Anthyphairetic Criterion of Incommensurability) (ca. 300 BCE) Euclid of Alexandria / Theaetetus — Elements, Book X, Propositions 2–3…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Euclid X 2",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "euclid_x_2"
+      },
+      "labels": [
+        "cite-euclid-x-2"
+      ]
+    },
+    "concordance/heath-euclid-1926": {
+      "id": "concordance/heath-euclid-1926",
+      "docname": "concordance/heath-euclid-1926",
+      "type": "reference",
+      "title": "Heath Euclid 1926",
+      "url": "https://geometor.github.io/aristotle/concordance/heath-euclid-1926.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Heath, Sir Thomas Little — The Thirteen Books of Euclid’s Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926) (ca. 300 BCE) Heath, Sir Thomas Little — The Thirteen Books of Euclid’s Elements, 2nd…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Heath Euclid 1926",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "heath_euclid_1926"
+      },
+      "labels": [
+        "cite-heath-euclid-1926"
+      ]
+    },
+    "concordance/hilbert-grundlagen-1899": {
+      "id": "concordance/hilbert-grundlagen-1899",
+      "docname": "concordance/hilbert-grundlagen-1899",
+      "type": "reference",
+      "title": "Hilbert Grundlagen 1899",
+      "url": "https://geometor.github.io/aristotle/concordance/hilbert-grundlagen-1899.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Hilbert, David — Grundlagen der Geometrie (Leipzig: Teubner, 1899) (1899) Hilbert, David — Grundlagen der Geometrie (Leipzig: Teubner, 1899) - Citation Key: hilbert:grundlagen:1899 | Locus: Chs. I–II…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Hilbert Grundlagen 1899",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hilbert_grundlagen_1899"
+      },
+      "labels": [
+        "cite-hilbert-grundlagen-1899"
+      ]
+    },
+    "concordance/hoenen-noetica-1952": {
+      "id": "concordance/hoenen-noetica-1952",
+      "docname": "concordance/hoenen-noetica-1952",
+      "type": "reference",
+      "title": "Hoenen Noetica 1952",
+      "url": "https://geometor.github.io/aristotle/concordance/hoenen-noetica-1952.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Hoenen, Petrus Hubertus Jacobus, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis, Analecta Gregoriana Vol. 56 (1952) Hoenen, Petrus Hubertus Jacobus, S.J. — De Noetica Geometriae: Origine Theoriae…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Hoenen Noetica 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_noetica_1952"
+      },
+      "labels": [
+        "cite-hoenen-noetica-1952"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "apparatus",
       "title": "Bekker Concordance Across GEOMETOR",
-      "url": "https://geometor.github.io/aristotle/concordance.html",
+      "url": "https://geometor.github.io/aristotle/concordance/",
       "kicker": "GEOMETOR • aristotle",
       "description": "This concordance indexes 199 distinct Aristotelian Bekker loci (representing 246 textual citation occurrences) mined directly from the three sister historical codices of the GEOMETOR canon:",
       "description_source": "fallback",
@@ -1965,20 +2261,61 @@
         "concordance-meteorologica",
         "concordance-de-anima",
         "concordance-metaphysica",
-        "concordance-eth-nic",
-        "cite-heath-euclid-1926",
-        "cite-hoenen-noetica-1952",
-        "cite-pacioli-divina-1509",
-        "cite-euclid-elements",
-        "cite-euclid-i-29",
-        "cite-euclid-i-32",
-        "cite-euclid-iii-31",
-        "cite-euclid-x-2",
-        "cite-proclus-in-euclidem",
-        "cite-aquinas-in-anal-post",
-        "cite-aquinas-in-boeth-trin",
-        "cite-averroes-in-metaph",
-        "cite-hilbert-grundlagen-1899"
+        "concordance-eth-nic"
+      ]
+    },
+    "concordance/pacioli-divina-1509": {
+      "id": "concordance/pacioli-divina-1509",
+      "docname": "concordance/pacioli-divina-1509",
+      "type": "reference",
+      "title": "Pacioli Divina 1509",
+      "url": "https://geometor.github.io/aristotle/concordance/pacioli-divina-1509.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Pacioli, Fra Luca, O.F.M. — De Divina Proportione (Venice: Paganino Paganini, 1509) [geometor/pacioli] (1509) Pacioli, Fra Luca, O.F.M. — De Divina Proportione (Venice: Paganino Paganini, 1509)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Pacioli Divina 1509",
+      "facets": {
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pacioli_divina_1509"
+      },
+      "labels": [
+        "cite-pacioli-divina-1509"
+      ]
+    },
+    "concordance/proclus-in-euclidem": {
+      "id": "concordance/proclus-in-euclidem",
+      "docname": "concordance/proclus-in-euclidem",
+      "type": "reference",
+      "title": "Proclus In Euclidem",
+      "url": "https://geometor.github.io/aristotle/concordance/proclus-in-euclidem.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii (ed. G. Friedlein, Leipzig, 1873) (ca. 450 CE) Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii (ed. G. Friedlein…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Proclus In Euclidem",
+      "facets": {
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1873",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "proclus_in_euclidem"
+      },
+      "labels": [
+        "cite-proclus-in-euclidem"
       ]
     },
     "de_anima/book_3/ch_03/greek": {
@@ -7437,6 +7774,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "perseus_bekker_aristotle"
+      },
       "labels": [
         "source-perseus-bekker-aristotle"
       ]
@@ -7713,30 +8053,30 @@
     "cite-ross-analytics-1949": "bibliography/ross-analytics-1949",
     "cite-ross-metaphysics-1924": "bibliography/ross-metaphysics-1924",
     "cite-ross-physics-1936": "bibliography/ross-physics-1936",
-    "concordance": "concordance",
-    "concordance-perihermeneias": "concordance",
-    "concordance-anal-prior": "concordance",
-    "concordance-anal-post": "concordance",
-    "concordance-topica": "concordance",
-    "concordance-physica": "concordance",
-    "concordance-de-caelo": "concordance",
-    "concordance-meteorologica": "concordance",
-    "concordance-de-anima": "concordance",
-    "concordance-metaphysica": "concordance",
-    "concordance-eth-nic": "concordance",
-    "cite-heath-euclid-1926": "concordance",
-    "cite-hoenen-noetica-1952": "concordance",
-    "cite-pacioli-divina-1509": "concordance",
-    "cite-euclid-elements": "concordance",
-    "cite-euclid-i-29": "concordance",
-    "cite-euclid-i-32": "concordance",
-    "cite-euclid-iii-31": "concordance",
-    "cite-euclid-x-2": "concordance",
-    "cite-proclus-in-euclidem": "concordance",
-    "cite-aquinas-in-anal-post": "concordance",
-    "cite-aquinas-in-boeth-trin": "concordance",
-    "cite-averroes-in-metaph": "concordance",
-    "cite-hilbert-grundlagen-1899": "concordance",
+    "cite-aquinas-in-anal-post": "concordance/aquinas-in-anal-post",
+    "cite-aquinas-in-boeth-trin": "concordance/aquinas-in-boeth-trin",
+    "cite-averroes-in-metaph": "concordance/averroes-in-metaph",
+    "cite-euclid-elements": "concordance/euclid-elements",
+    "cite-euclid-i-29": "concordance/euclid-i-29",
+    "cite-euclid-i-32": "concordance/euclid-i-32",
+    "cite-euclid-iii-31": "concordance/euclid-iii-31",
+    "cite-euclid-x-2": "concordance/euclid-x-2",
+    "cite-heath-euclid-1926": "concordance/heath-euclid-1926",
+    "cite-hilbert-grundlagen-1899": "concordance/hilbert-grundlagen-1899",
+    "cite-hoenen-noetica-1952": "concordance/hoenen-noetica-1952",
+    "concordance": "concordance/index",
+    "concordance-perihermeneias": "concordance/index",
+    "concordance-anal-prior": "concordance/index",
+    "concordance-anal-post": "concordance/index",
+    "concordance-topica": "concordance/index",
+    "concordance-physica": "concordance/index",
+    "concordance-de-caelo": "concordance/index",
+    "concordance-meteorologica": "concordance/index",
+    "concordance-de-anima": "concordance/index",
+    "concordance-metaphysica": "concordance/index",
+    "concordance-eth-nic": "concordance/index",
+    "cite-pacioli-divina-1509": "concordance/pacioli-divina-1509",
+    "cite-proclus-in-euclidem": "concordance/proclus-in-euclidem",
     "liber-4-de-anima-phantasia-el": "de_anima/book_3/ch_03/greek",
     "liber-4-de-anima-phantasia-el-c1": "de_anima/book_3/ch_03/greek",
     "bekker-el-427a": "de_anima/book_3/ch_03/greek",

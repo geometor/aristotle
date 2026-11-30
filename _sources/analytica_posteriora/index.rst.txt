@@ -52,7 +52,7 @@ Posterior Analytics
 
 .. rubric:: Scholarly Apparatus
 
-:doc:`Master Bekker Concordance </concordance>` · :doc:`Index of Persons </people/index>` · :doc:`Philosophical Glossary </glossary>` · :doc:`Bibliography </bibliography/index>`
+:doc:`Master Bekker Concordance </concordance/index>` · :doc:`Index of Persons </people/index>` · :doc:`Philosophical Glossary </glossary>` · :doc:`Bibliography </bibliography/index>`
 
 .. toctree::
    :maxdepth: 1
