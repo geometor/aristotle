@@ -42,3 +42,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
 
 No external sister-corpus citations fall directly within this chapter span.
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`W. D. Ross <ross>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``1076a8–1076a37``.
+- **Greek Track**: :person:`W. D. Ross <ross>` (:cite:`Metaphysics, 1924 <ross:metaphysics:1924>`) and :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831 <bekker:1831>`) · Bekker ``1076a8–1076a37``.

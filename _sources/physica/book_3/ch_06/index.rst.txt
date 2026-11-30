@@ -4,6 +4,7 @@
 :title: Potential Existence of the Infinite by Division & Addition
 :canonical_id: Phys. III.6 (206a9)
 :folio: Bekker 206a
+:folios: Bekker 206a, Bekker 206b, Bekker 207a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3a-mathematicus-et-infinitum-en-c4:
@@ -11,11 +12,7 @@
 Physics III.6 — Potential Existence of the Infinite by Division & Addition (206a9–207a32)
 -----------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 206a9–207a32*
-
 .. _bekker-206a15:
-
-.. folio:: Bekker 206a
 
 But on the other hand to suppose that the infinite does not exist in any way leads obviously to many impossible consequences: there will be a beginning and an end of time, a magnitude will not be divisible into magnitudes, number will not be infinite. If, then, in view of the above considerations, neither alternative seems possible, an arbiter must be called in; and clearly there is a sense in which the infinite exists and another in which it does not.
 
@@ -27,8 +24,6 @@ But the phrase 'potential existence' is ambiguous. When we speak of the potentia
 
 .. _bekker-206b:
 
-.. folio:: Bekker 206b
-
 The infinite exhibits itself in different ways-in time, in the generations of man, and in the division of magnitudes. For generally the infinite has this mode of existence: one thing is always being taken after another, and each thing that is taken is always finite, but always different. Again, 'being' has more than one sense, so that we must not regard the infinite as a 'this', such as a man or a horse, but must suppose it to exist in the sense in which we speak of the day or the games as existing things whose being has not come to them like that of a substance, but consists in a process of coming to be or passing away; definite if you like at each stage, yet always different.
 
 But when this takes place in spatial magnitudes, what is taken perists, while in the succession of time and of men it takes place by the passing away of these in such a way that the source of supply never gives out.
@@ -38,8 +33,6 @@ In a way the infinite by addition is the same thing as the infinite by division.
 The infinite, then, exists in no other way, but in this way it does exist, potentially and by reduction. It exists fully in the sense in which we say 'it is day' or 'it is the games'; and potentially as matter exists, not independently as what is finite does.
 
 .. _bekker-207a:
-
-.. folio:: Bekker 207a
 
 By addition then, also, there is potentially an infinite, namely, what we have described as being in a sense the same as the infinite in respect of division. For it will always be possible to take something ah extra. Yet the sum of the parts taken will not exceed every determinate magnitude, just as in the direction of division every determinate magnitude is surpassed in smallness and there will be a smaller part.
 

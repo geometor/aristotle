@@ -4,6 +4,7 @@
 :title: Genetic Ascent from Perception via Epagoge to Nous of First Principles
 :canonical_id: APo II.19 (99b15)
 :folio: Bekker 99b
+:folios: Bekker 99b, Bekker 100a, Bekker 100b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1b-universale-et-nous-en-c4:
@@ -11,26 +12,18 @@
 Posterior Analytics II.19 — Genetic Ascent from Perception via Epagoge to Nous of First Principles (99b15–100b17)
 -----------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 99b15–100b17*
-
 .. _bekker-99b:
 .. _bekker-99b-anal-post-ii-19:
-
-.. folio:: Bekker 99b
 
 As regards syllogism and demonstration, the definition of, and the conditions required to produce each of them, are now clear, and with that also the definition of, and the conditions required to produce, demonstrative knowledge, since it is the same as demonstration. As to the basic premisses, how they become known and what is the developed state of knowledge of them is made clear by raising some preliminary problems.
 
 .. _bekker-100a:
-
-.. folio:: Bekker 100a
 
 We have already said that scientific knowledge through demonstration is impossible unless a man knows the primary immediate premisses. But there are questions which might be raised in respect of the apprehension of these immediate premisses: one might not only ask whether it is of the same kind as the apprehension of the conclusions, but also whether there is or is not scientific knowledge of both; or scientific knowledge of the latter, and of the former a different kind of knowledge; and, further, whether the developed states of knowledge are not innate but come to be in us, or are innate but at first unnoticed. Now it is strange if we possess them from birth; for it means that we possess apprehensions more accurate than demonstration and fail to notice them. If on the other hand we acquire them and do not previously possess them, how could we apprehend and learn without a basis of pre-existent knowledge? For that is impossible, as we used to find in the case of demonstration. So it emerges that neither can we possess them from birth, nor can they come to be in us if we are without knowledge of them to the extent of having no such developed state at all. Therefore we must possess a capacity of some sort, but not such as to rank higher in accuracy than these developed states. And this at least is an obvious characteristic of all animals, for they possess a congenital discriminative capacity which is called sense-perception. But though sense-perception is innate in all animals, in some the sense-impression comes to persist, in others it does not. So animals in which this persistence does not come to be have either no knowledge at all outside the act of perceiving, or no knowledge of objects of which no impression persists; animals in which it does come into being have perception and can continue to retain the sense-impression in the soul: and when such persistence is frequently repeated a further distinction at once arises between those which out of the persistence of such sense-impressions develop a power of systematizing them and those which do not. So out of sense-perception comes to be what we call memory, and out of frequently repeated memories of the same thing develops experience; for a number of memories constitute a single experience. From experience again-i.e. from the universal now stabilized in its entirety within the soul, the one beside the many which is a single identity within them all-originate the skill of the craftsman and the knowledge of the man of science, skill in the sphere of coming to be and science in the sphere of being.
 
 We conclude that these states of knowledge are neither innate in a determinate form, nor developed from other higher states of knowledge, but from sense-perception. It is like a rout in battle stopped by first one man making a stand and then another, until the original formation has been restored. The soul is so constituted as to be capable of this process.
 
 .. _bekker-100b:
-
-.. folio:: Bekker 100b
 
 Let us now restate the account given already, though with insufficient clearness. When one of a number of logically indiscriminable particulars has made a stand, the earliest universal is present in the soul: for though the act of sense-perception is of the particular, its content is universal-is man, for example, not the man Callias. A fresh stand is made among these rudimentary universals, and the process does not cease until the indivisible concepts, the true universals, are established: e.g. such and such a species of animal is a step towards the genus animal, which by the same process is a step towards a further generalization.
 

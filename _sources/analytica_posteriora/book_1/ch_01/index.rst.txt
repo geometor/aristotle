@@ -4,6 +4,7 @@
 :title: Pre-existent Knowledge & Mathematical Learning
 :canonical_id: APo I.1 (71a1)
 :folio: Bekker 71a
+:folios: Bekker 71a, Bekker 71b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1a-apodeixis:
@@ -13,20 +14,14 @@
 Posterior Analytics I.1 — Pre-existent Knowledge & Mathematical Learning (71a1–71b8)
 ------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 71a1–71b8*
-
 .. _bekker-71a:
 .. _bekker-71a-anal-post-i-1:
 .. _bekker-71a11:
 .. _bekker-71a14:
 
-.. folio:: Bekker 71a
-
 All instruction given or received by way of argument proceeds from pre-existent knowledge. This becomes evident upon a survey of all the species of such instruction. The mathematical sciences and all other speculative disciplines are acquired in this way, and so are the two forms of dialectical reasoning, syllogistic and inductive; for each of these latter make use of old knowledge to impart new, the syllogism assuming an audience that accepts its premisses, induction exhibiting the universal as implicit in the clearly known particular. Again, the persuasion exerted by rhetorical arguments is in principle the same, since they use either example, a kind of induction, or enthymeme, a form of syllogism.
 
 .. _bekker-71b:
-
-.. folio:: Bekker 71b
 
 The pre-existent knowledge required is of two kinds. In some cases admission of the fact must be assumed, in others comprehension of the meaning of the term used, and sometimes both assumptions are essential. Thus, we assume that every predicate can be either truly affirmed or truly denied of any subject, and that 'triangle' means so and so; as regards 'unit' we have to make the double assumption of the meaning of the word and the existence of the thing. The reason is that these several objects are not equally obvious to us. Recognition of a truth may in some cases contain as factors both previous knowledge and also knowledge acquired simultaneously with that recognition-knowledge, this latter, of the particulars actually falling under the universal and therein already virtually known. For example, the student knew beforehand that the angles of every triangle are equal to two right angles; but it was only at the actual moment at which he was being led on to recognize this as true in the instance before him that he came to know 'this figure inscribed in the semicircle' to be a triangle. For some things (viz. the singulars finally reached which are not predicable of anything else as subject) are only learnt in this way, i.e. there is here no recognition through a middle of a minor term as subject to a major. Before he was led on to recognition or before he actually drew a conclusion, we should perhaps say that in a manner he knew, in a manner not.
 

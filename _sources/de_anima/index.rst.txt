@@ -11,7 +11,7 @@
 :year_label: ca. 350 BCE
 :edition_year: 1831
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Six foundational chapters on imagination (phantasia), phantasms in mathematical thinking, the active and receptive intellect, and thinking indivisibles.
 
 .. _de_anima:
@@ -58,3 +58,4 @@ On the Soul
    :caption: Title Pages
 
    title-el
+   summary

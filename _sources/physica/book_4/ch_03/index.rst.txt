@@ -4,17 +4,13 @@
 :title: Senses of Being 'In' Something & Whether a Thing Can Be in Itself
 :canonical_id: Phys. IV.3 (210a14)
 :folio: Bekker 210a
+:folios: Bekker 210a, Bekker 210b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c3:
 
 Physics IV.3 — Senses of Being 'In' Something & Whether a Thing Can Be in Itself (210a14–210b31)
 ------------------------------------------------------------------------------------------------
-
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 210a14–210b31*
-
-
-.. folio:: Bekker 210a
 
 The next step we must take is to see in how many senses one thing is said to be 'in' another.
 
@@ -35,8 +31,6 @@ The next step we must take is to see in how many senses one thing is said to be 
 (8) In the strictest sense of all, as a thing is 'in' a vessel, and generally 'in' place.
 
 .. _bekker-210b:
-
-.. folio:: Bekker 210b
 
 One might raise the question whether a thing can be in itself, or whether nothing can be in itself-everything being either nowhere or in something else.
 

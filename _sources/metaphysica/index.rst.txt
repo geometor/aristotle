@@ -11,7 +11,7 @@
 :year_label: ca. 350 BCE
 :edition_year: 1831
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Ten foundational chapters across six books on mathematical intermediates, continuous quantity, intelligible matter (hyle noete), constructive actuality (energeia) in geometric discovery, and the beauty of mathematics.
 :kicker: Primary Edition · 6 Books · 10 Chapters · 4 Tracks
 :description: The ontological charter of mathematics: continuous quantity, mathematical intermediates, intelligible matter (hylē noētē), the discovery of geometric theorems by actualizing constructions (Theta…
@@ -60,3 +60,4 @@ Metaphysics
    :caption: Title Pages
 
    title-el
+   summary

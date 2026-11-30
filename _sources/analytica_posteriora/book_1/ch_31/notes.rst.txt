@@ -53,3 +53,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``hoenen``
      - **hoenen** (de_noetica_geometriae, Caput III, p. 66): ``87 b 35``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`G. R. G. Mure <mure>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``87b28–88a17``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``87b28–88a17``.

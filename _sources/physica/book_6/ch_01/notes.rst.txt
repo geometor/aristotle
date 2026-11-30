@@ -57,3 +57,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_I, I, p. 181): ``Physics VI. 1, 231 b 8``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`R. P. Hardie <hardie>` & :person:`R. K. Gaye <gaye>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``231a21–232a22``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``231a21–232a22``.

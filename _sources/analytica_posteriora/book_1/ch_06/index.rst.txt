@@ -4,6 +4,7 @@
 :title: Demonstration from Necessary & Essential Premises
 :canonical_id: APo I.6 (74b5)
 :folio: Bekker 74b
+:folios: Bekker 74b, Bekker 75a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1a-apodeixis-en-c6:
@@ -11,11 +12,7 @@
 Posterior Analytics I.6 — Demonstration from Necessary & Essential Premises (74b5–75a37)
 ----------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 74b5–75a37*
-
 .. _bekker-74b5:
-
-.. folio:: Bekker 74b
 
 Demonstrative knowledge must rest on necessary basic truths; for the object of scientific knowledge cannot be other than it is. Now attributes attaching essentially to their subjects attach necessarily to them: for essential attributes are either elements in the essential nature of their subjects, or contain their subjects as elements in their own essential nature. (The pairs of opposites which the latter class includes are necessary because one member or the other necessarily inheres.) It follows from this that premisses of the demonstrative syllogism must be connexions essential in the sense explained: for all attributes must inhere essentially or else be accidental, and accidental attributes are not necessary to their subjects.
 
@@ -24,8 +21,6 @@ We must either state the case thus, or else premise that the conclusion of demon
 A further proof that the conclusion must be the development of necessary premisses is as follows. Where demonstration is possible, one who can give no account which includes the cause has no scientific knowledge. If, then, we suppose a syllogism in which, though A necessarily inheres in C, yet B, the middle term of the demonstration, is not necessarily connected with A and C, then the man who argues thus has no reasoned knowledge of the conclusion, since this conclusion does not owe its necessity to the middle term; for though the conclusion is necessary, the mediating link is a contingent fact. Or again, if a man is without knowledge now, though he still retains the steps of the argument, though there is no change in himself or in the fact and no lapse of memory on his part; then neither had he knowledge previously. But the mediating link, not being necessary, may have perished in the interval; and if so, though there be no change in him nor in the fact, and though he will still retain the steps of the argument, yet he has not knowledge, and therefore had not knowledge before. Even if the link has not actually perished but is liable to perish, this situation is possible and might occur. But such a condition cannot be knowledge.
 
 .. _bekker-75a:
-
-.. folio:: Bekker 75a
 
 When the conclusion is necessary, the middle through which it was proved may yet quite easily be non-necessary. You can in fact infer the necessary even from a non-necessary premiss, just as you can infer the true from the not true. On the other hand, when the middle is necessary the conclusion must be necessary; just as true premisses always give a true conclusion. Thus, if A is necessarily predicated of B and B of C, then A is necessarily predicated of C. But when the conclusion is nonnecessary the middle cannot be necessary either. Thus: let A be predicated non-necessarily of C but necessarily of B, and let B be a necessary predicate of C; then A too will be a necessary predicate of C, which by hypothesis it is not.
 

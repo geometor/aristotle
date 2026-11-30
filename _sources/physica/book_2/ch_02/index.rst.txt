@@ -4,6 +4,7 @@
 :title: Distinction Between Natural Philosophy & Mathematics: Separation in Thought
 :canonical_id: Phys. II.2 (193b22)
 :folio: Bekker 193b
+:folios: Bekker 193b, Bekker 194a, Bekker 194b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3a-mathematicus-et-infinitum:
@@ -13,12 +14,8 @@
 Physics II.2 — Distinction Between Natural Philosophy & Mathematics: Separation in Thought (193b22–194b15)
 ----------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 193b22–194b15*
-
 .. _bekker-193b:
 .. _bekker-193b34:
-
-.. folio:: Bekker 193b
 
 We have distinguished, then, the different ways in which the term 'nature' is used.
 
@@ -27,8 +24,6 @@ The next point to consider is how the mathematician differs from the physicist. 
 Further, is astronomy different from physics or a department of it? It seems absurd that the physicist should be supposed to know the nature of sun or moon, but not to know any of their essential attributes, particularly as the writers on physics obviously do discuss their shape also and whether the earth and the world are spherical or not.
 
 .. _bekker-194a:
-
-.. folio:: Bekker 194a
 
 Now the mathematician, though he too treats of these things, nevertheless does not treat of them as the limits of a physical body; nor does he consider the attributes indicated as the attributes of such bodies. That is why he separates them; for in thought they are separable from motion, and it makes no difference, nor does any falsity result, if they are separated. The holders of the theory of Forms do the same, though they are not aware of it; for they separate the objects of physics, which are less separable than those of mathematics. This becomes plain if one tries to state in each of the two cases the definitions of the things and of their attributes. 'Odd' and 'even', 'straight' and 'curved', and likewise 'number', 'line', and 'figure', do not involve motion; not so 'flesh' and 'bone' and 'man'-these are defined like 'snub nose', not like 'curved'.
 
@@ -39,8 +34,6 @@ Since 'nature' has two senses, the form and the matter, we must investigate its 
 If we look at the ancients, physics would to be concerned with the matter. (It was only very slightly that Empedocles and Democritus touched on the forms and the essence.)
 
 .. _bekker-194b:
-
-.. folio:: Bekker 194b
 
 But if on the other hand art imitates nature, and it is the part of the same discipline to know the form and the matter up to a point (e.g. the doctor has a knowledge of health and also of bile and phlegm, in which health is realized, and the builder both of the form of the house and of the matter, namely that it is bricks and beams, and so forth): if this is so, it would be the part of physics also to know nature in both its senses.
 

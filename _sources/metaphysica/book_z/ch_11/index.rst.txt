@@ -4,6 +4,7 @@
 :title: Formal Essence vs. Sensible & Intelligible Matter of the Circle
 :canonical_id: Metaph. Z.11 (1036a26)
 :folio: Bekker 1036a
+:folios: Bekker 1036a, Bekker 1036b, Bekker 1037a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c2:
@@ -11,18 +12,11 @@
 Metaphysics Z (VII).11 — Formal Essence vs. Sensible & Intelligible Matter of the Circle (1036a26–1037a20)
 ----------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by W. D. Ross · Bekker 1036a26–1037a20*
-
-
-.. folio:: Bekker 1036a
-
 "Another question is naturally raised, viz. what sort of parts belong to the form and what sort not to the form, but to the concrete thing. Yet if this is not plain it is not possible to define any thing; for definition is of the universal and of the form. If then it is not evident what sort of parts are of the nature of matter and what sort are not, neither will the formula of the thing be evident. In the case of things which are found to occur in specifically different materials, as a circle may exist in bronze or stone or wood, it seems plain that these, the bronze or the stone, are no part of the essence of the circle, since it is found apart from them. Of things which are not seen to exist apart, there is no reason why the same may not be true, just as if all circles that had ever been seen were of bronze; for none the less the bronze would be no part of the form; but it is hard to eliminate it in thought. E.g. the form of man is always found in flesh and bones and parts of this kind; are these then also parts of the form and the formula? No, they are matter; but because man is not found also in other matters we are unable to perform the abstraction.
 
 "Since this is thought to be possible, but it is not clear when it is the case, some people already raise the question even in the case of the circle and the triangle, thinking that it is not right to define these by reference to lines and to the continuous, but that all these are to the circle or the triangle as flesh and bones are to man, and bronze or stone to the statue; and they reduce all things to numbers, and they say the formula of 'line' is that of 'two'. And of those who assert the Ideas some make 'two' the line-itself, and others make it the Form of the line; for in some cases they say the Form and that of which it is the Form are the same, e.g. 'two' and the Form of two; but in the case of 'line' they say this is no longer so.
 
 .. _bekker-1036b:
-
-.. folio:: Bekker 1036b
 
 "It follows then that there is one Form for many things whose form is evidently different (a conclusion which confronted the Pythagoreans also); and it is possible to make one thing the Form-itself of all, and to hold that the others are not Forms; but thus all things will be one.
 
@@ -31,8 +25,6 @@ Metaphysics Z (VII).11 — Formal Essence vs. Sensible & Intelligible Matter of 
 "Regarding the objects of mathematics, why are the formulae of the parts not parts of the formulae of the wholes; e.g. why are not the semicircles included in the formula of the circle? It cannot be said, 'because these parts are perceptible things'; for they are not. But perhaps this makes no difference; for even some things which are not perceptible must have matter; indeed there is some matter in everything which is not an essence and a bare form but a 'this'. The semicircles, then, will not be parts of the universal circle, but will be parts of the individual circles, as has been said before; for while one kind of matter is perceptible, there is another which is intelligible.
 
 .. _bekker-1037a:
-
-.. folio:: Bekker 1037a
 
 "It is clear also that the soul is the primary substance and the body is matter, and man or animal is the compound of both taken universally; and 'Socrates' or 'Coriscus', if even the soul of Socrates may be called Socrates, has two meanings (for some mean by such a term the soul, and others mean the concrete thing), but if 'Socrates' or 'Coriscus' means simply this particular soul and this particular body, the individual is analogous to the universal in its composition.
 

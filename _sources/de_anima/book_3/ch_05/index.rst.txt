@@ -4,17 +4,13 @@
 :title: Active & Productive Intellect (Nous Poietikos) as Light
 :canonical_id: DA III.5 (430a10)
 :folio: Bekker 430a
+:folios: Bekker 430a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-4-de-anima-phantasia-en-c3:
 
 On the Soul III.5 — Active & Productive Intellect (Nous Poietikos) as Light (430a10–430a25)
 -------------------------------------------------------------------------------------------
-
-*Oxford Translation by J. A. Smith · Bekker 430a10–430a25*
-
-
-.. folio:: Bekker 430a
 
 Since in every class of things, as in nature as a whole, we find two factors involved, (1) a matter which is potentially all the particulars included in the class, (2) a cause which is productive in the sense that it makes them all (the latter standing to the former, as e.g. an art to its material), these distinct elements must likewise be found within the soul.
 

@@ -4,6 +4,7 @@
 :title: Petitio Principii & Circularity in Pre-Euclidean Parallel-Line Proofs (65a4–9)
 :canonical_id: APr II.16 (64b28)
 :folio: Bekker 64b
+:folios: Bekker 64b, Bekker 65a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-2a-quantitas-et-syllogismus-en-c5:
@@ -11,11 +12,7 @@
 Prior Analytics II.16 — Petitio Principii & Circularity in Pre-Euclidean Parallel-Line Proofs (65a4–9) (64b28–65a37)
 --------------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by A. J. Jenkinson · Bekker 64b28–65a37*
-
 .. _bekker-64b:
-
-.. folio:: Bekker 64b
 
 To beg and assume the original question is a species of failure to demonstrate the problem proposed; but this happens in many ways. A man may not reason syllogistically at all, or he may argue from premisses which are less known or equally unknown, or he may establish the antecedent by means of its consequents; for demonstration proceeds from what is more certain and is prior. Now begging the question is none of these: but since we get to know some things naturally through themselves, and other things by means of something else (the first principles through themselves, what is subordinate to them through something else), whenever a man tries to prove what is not self-evident by means of itself, then he begs the original question. This may be done by assuming what is in question at once; it is also possible to make a transition to other things which would naturally be proved through the thesis proposed, and demonstrate it through them, e.g. if A should be proved through B, and B through C, though it was natural that C should be proved through A: for it turns out that those who reason thus are proving A by means of itself. This is what those persons do who suppose that they are constructing parallel straight lines: for they fail to see that they are assuming facts which it is impossible to demonstrate unless the parallels exist. So it turns out that those who reason thus merely say a particular thing is, if it is: in this way everything will be self-evident. But that is impossible.
 
@@ -23,8 +20,6 @@ If then it is uncertain whether A belongs to C, and also whether A belongs to B,
 
 .. _bekker-65a:
 .. _bekker-65a4:
-
-.. folio:: Bekker 65a
 
 Similarly if he should assume that B belongs to C, this being as uncertain as the question whether A belongs to C, the question is not yet begged, but no demonstration is made. If however A and B are identical either because they are convertible or because A follows B, then the question is begged for the same reason as before. For we have explained the meaning of begging the question, viz. proving that which is not self-evident by means of itself.
 

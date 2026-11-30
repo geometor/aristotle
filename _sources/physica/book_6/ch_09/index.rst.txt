@@ -4,6 +4,7 @@
 :title: Zeno's Four Arguments Against Motion (Dichotomy, Achilles, Arrow & Stadium)
 :canonical_id: Phys. VI.9 (239b5)
 :folio: Bekker 239b
+:folios: Bekker 239b, Bekker 240a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c8:
@@ -11,11 +12,7 @@
 Physics VI.9 — Zeno's Four Arguments Against Motion (Dichotomy, Achilles, Arrow & Stadium) (239b5–240a18)
 ---------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 239b5–240a18*
-
 .. _bekker-239b:
-
-.. folio:: Bekker 239b
 
 Zeno's reasoning, however, is fallacious, when he says that if everything when it occupies an equal space is at rest, and if that which is in locomotion is always occupying such a space at any moment, the flying arrow is therefore motionless. This is false, for time is not composed of indivisible moments any more than any other magnitude is composed of indivisibles.
 
@@ -26,8 +23,6 @@ The second is the so-called 'Achilles', and it amounts to this, that in a race t
 The third is that already given above, to the effect that the flying arrow is at rest, which result follows from the assumption that time is composed of moments: if this assumption is not granted, the conclusion will not follow.
 
 .. _bekker-240a:
-
-.. folio:: Bekker 240a
 
 The fourth argument is that concerning the two rows of bodies, each row being composed of an equal number of bodies of equal size, passing each other on a race-course as they proceed with equal velocity in opposite directions, the one row originally occupying the space between the goal and the middle point of the course and the other that between the middle point and the starting-post. This, he thinks, involves the conclusion that half a given time is equal to double that time. The fallacy of the reasoning lies in the assumption that a body occupies an equal time in passing with equal velocity a body that is in motion and a body of equal size that is at rest; which is false. For instance (so runs the argument), let A, A...be the stationary bodies of equal size, B, B...the bodies, equal in number and in size to A, A...,originally occupying the half of the course from the starting-post to the middle of the A's, and G, G...those originally occupying the other half from the goal to the middle of the A's, equal in number, size, and velocity to B, B....Then three consequences follow:
 

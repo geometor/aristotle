@@ -4,6 +4,7 @@
 :title: Predecessors on the Infinite (Apeiron) & Five Grounds for Belief in It
 :canonical_id: Phys. III.4 (202b30)
 :folio: Bekker 202b
+:folios: Bekker 202b, Bekker 203a, Bekker 203b, Bekker 204a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3a-mathematicus-et-infinitum-en-c2:
@@ -11,11 +12,7 @@
 Physics III.4 — Predecessors on the Infinite (Apeiron) & Five Grounds for Belief in It (202b30–204a7)
 -----------------------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 202b30–204a7*
-
 .. _bekker-202b:
-
-.. folio:: Bekker 202b
 
 The science of nature is concerned with spatial magnitudes and motion and time, and each of these at least is necessarily infinite or finite, even if some things dealt with by the science are not, e.g. a quality or a point-it is not necessary perhaps that such things should be put under either head. Hence it is incumbent on the person who specializes in physics to discuss the infinite and to inquire whether there is such a thing or not, and, if there is, what it is.
 
@@ -30,8 +27,6 @@ The physicists, on the other hand, all of them, always regard the infinite as an
 .. _bekker-203a:
 .. _bekker-203a10:
 
-.. folio:: Bekker 203a
-
 Further, Anaxagoras held that any part is a mixture in the same way as the All, on the ground of the observed fact that anything comes out of anything. For it is probably for this reason that he maintains that once upon a time all things were together. (This flesh and this bone were together, and so of any thing: therefore all things: and at the same time too.) For there is a beginning of separation, not only for each thing, but for all. Each thing that comes to be comes from a similar body, and there is a coming to be of all things, though not, it is true, at the same time. Hence there must also be an origin of coming to be. One such source there is which he calls Mind, and Mind begins its work of thinking from some starting-point. So necessarily all things must have been together at a certain time, and must have begun to be moved at a certain time.
 
 Democritus, for his part, asserts the contrary, namely that no element arises from another element. Nevertheless for him the common body is a source of all things, differing from part to part in size and in shape.
@@ -44,8 +39,6 @@ Belief in the existence of the infinite comes mainly from five considerations:
 
 .. _bekker-203b:
 
-.. folio:: Bekker 203b
-
 (3) If coming to be and passing away do not give out, it is only because that from which things come to be is infinite.
 
 (4) Because the limited always finds its limit in something, so that there must be no limit, if everything is always limited by something different from itself.
@@ -57,8 +50,6 @@ The last fact (that what is outside is infinite) leads people to suppose that bo
 The problem, however, which specially belongs to the physicist is to investigate whether there is a sensible magnitude which is infinite.
 
 .. _bekker-204a:
-
-.. folio:: Bekker 204a
 
 We must begin by distinguishing the various senses in which the term 'infinite' is used.
 

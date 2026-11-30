@@ -4,6 +4,7 @@
 :title: Superiority of Universal over Particular Demonstration
 :canonical_id: APo I.24 (85a13)
 :folio: Bekker 85a
+:folios: Bekker 85a, Bekker 85b, Bekker 86a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1b-universale-et-nous:
@@ -13,12 +14,8 @@
 Posterior Analytics I.24 — Superiority of Universal over Particular Demonstration (85a13–86a30)
 -----------------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 85a13–86a30*
-
 .. _bekker-85a:
 .. _bekker-85a16:
-
-.. folio:: Bekker 85a
 
 Since demonstrations may be either commensurately universal or particular, and either affirmative or negative; the question arises, which form is the better? And the same question may be put in regard to so-called 'direct' demonstration and reductio ad impossibile. Let us first examine the commensurately universal and the particular forms, and when we have cleared up this problem proceed to discuss 'direct' demonstration and reductio ad impossibile.
 
@@ -32,8 +29,6 @@ The following considerations might lead some minds to prefer particular demonstr
 .. _bekker-85b5:
 .. _bekker-85b38:
 
-.. folio:: Bekker 85b
-
 We may retort thus. (1) The first argument applies no more to commensurate and universal than to particular demonstration. If equality to two right angles is attributable to its subject not qua isosceles but qua triangle, he who knows that isosceles possesses that attribute knows the subject as qua itself possessing the attribute, to a less degree than he who knows that triangle has that attribute. To sum up the whole matter: if a subject is proved to possess qua triangle an attribute which it does not in fact possess qua triangle, that is not demonstration: but if it does possess it qua triangle the rule applies that the greater knowledge is his who knows the subject as possessing its attribute qua that in virtue of which it actually does possess it. Since, then, triangle is the wider term, and there is one identical definition of triangle-i.e. the term is not equivocal-and since equality to two right angles belongs to all triangles, it is isosceles qua triangle and not triangle qua isosceles which has its angles so related. It follows that he who knows a connexion universally has greater knowledge of it as it in fact is than he who knows the particular; and the inference is that commensurate and universal is superior to particular demonstration.
 
 (2) If there is a single identical definition i.e. if the commensurate universal is unequivocal-then the universal will possess being not less but more than some of the particulars, inasmuch as it is universals which comprise the imperishable, particulars that tend to perish.
@@ -45,8 +40,6 @@ We may retort thus. (1) The first argument applies no more to commensurate and u
 (5) Our search for the reason ceases, and we think that we know, when the coming to be or existence of the fact before us is not due to the coming to be or existence of some other fact, for the last step of a search thus conducted is eo ipso the end and limit of the problem. Thus: 'Why did he come?' 'To get the money-wherewith to pay a debt-that he might thereby do what was right.' When in this regress we can no longer find an efficient or final cause, we regard the last step of it as the end of the coming-or being or coming to be-and we regard ourselves as then only having full knowledge of the reason why he came.
 
 .. _bekker-86a:
-
-.. folio:: Bekker 86a
 
 If, then, all causes and reasons are alike in this respect, and if this is the means to full knowledge in the case of final causes such as we have exemplified, it follows that in the case of the other causes also full knowledge is attained when an attribute no longer inheres because of something else. Thus, when we learn that exterior angles are equal to four right angles because they are the exterior angles of an isosceles, there still remains the question 'Why has isosceles this attribute?' and its answer 'Because it is a triangle, and a triangle has it because a triangle is a rectilinear figure.' If rectilinear figure possesses the property for no further reason, at this point we have full knowledge-but at this point our knowledge has become commensurately universal, and so we conclude that commensurately universal demonstration is superior.
 

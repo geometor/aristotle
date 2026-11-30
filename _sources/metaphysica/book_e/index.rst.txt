@@ -2,13 +2,13 @@
 :layout: book
 :type: book
 :title: Book E (VI) — Tripartition of Theoretical Philosophy
-:excerpt: Classification of theoretical sciences into physics (separable but unmovable? no, inseparable and mobile), mathematics (inseparable but immobile), and theology/first philosophy.
+:excerpt: Classification of theoretical sciences into physics (inseparable and mobile), mathematics (inseparable and immobile), and theology/first philosophy.
 
 ====================================================
 Book E (VI) — Tripartition of Theoretical Philosophy
 ====================================================
 
-Classification of theoretical sciences into physics (separable but unmovable? no, inseparable and mobile), mathematics (inseparable but immobile), and theology/first philosophy.
+Classification of theoretical sciences into physics (inseparable and mobile), mathematics (inseparable and immobile), and theology/first philosophy.
 
 .. epigraph::
 

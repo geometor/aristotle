@@ -4,17 +4,13 @@
 :title: Definition of Place as the Innermost Motionless Boundary of the Containing Body
 :canonical_id: Phys. IV.4 (210b32)
 :folio: Bekker 210b
+:folios: Bekker 210b, Bekker 211a, Bekker 211b, Bekker 212a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c4:
 
 Physics IV.4 — Definition of Place as the Innermost Motionless Boundary of the Containing Body (210b32–212a30)
 --------------------------------------------------------------------------------------------------------------
-
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 210b32–212a30*
-
-
-.. folio:: Bekker 210b
 
 What then after all is place? The answer to this question may be elucidated as follows.
 
@@ -31,8 +27,6 @@ Let us take for granted about it the various characteristics which are supposed 
 .. _bekker-211a:
 .. _bekker-211a12:
 
-.. folio:: Bekker 211a
-
 Having laid these foundations, we must complete the theory. We ought to try to make our investigation such as will render an account of place, and will not only solve the difficulties connected with it, but will also show that the attributes supposed to belong to it do really belong to it, and further will make clear the cause of the trouble and of the difficulties about it. Such is the most satisfactory kind of exposition.
 
 First then we must understand that place would not have been thought of, if there had not been a special kind of motion, namely that with respect to place. It is chiefly for this reason that we suppose the heaven also to be in place, because it is in constant movement. Of this kind of change there are two species-locomotion on the one hand and, on the other, increase and diminution. For these too involve variation of place: what was then in this place has now in turn changed to what is larger or smaller.
@@ -47,8 +41,6 @@ Further, if one body is in continuity with another, it is not moved in that but 
 
 .. _bekker-211b:
 
-.. folio:: Bekker 211b
-
 Again, when it is not separate it is described as a part in a whole, as the pupil in the eye or the hand in the body: when it is separate, as the water in the cask or the wine in the jar. For the hand is moved with the body and the water in the cask.
 
 It will now be plain from these considerations what place is. There are just four things of which place must be one-the shape, or the matter, or some sort of extension between the bounding surfaces of the containing body, or this boundary itself if it contains no extension over and above the bulk of the body which comes to be in it.
@@ -62,8 +54,6 @@ If there were an extension which were such as to exist independently and be perm
 (3) The matter, too, might seem to be place, at least if we consider it in what is at rest and is thus separate but in continuity. For just as in change of quality there is something which was formerly black and is now white, or formerly soft and now hard-this is just why we say that the matter exists-so place, because it presents a similar phenomenon, is thought to exist-only in the one case we say so because what was air is now water, in the other because where air formerly was there a is now water. But the matter, as we said before, is neither separable from the thing nor contains it, whereas place has both characteristics.
 
 .. _bekker-212a:
-
-.. folio:: Bekker 212a
 
 Well, then, if place is none of the three-neither the form nor the matter nor an extension which is always there, different from, and over and above, the extension of the thing which is displaced-place necessarily is the one of the four which is left, namely, the boundary of the containing body at which it is in contact with the contained body. (By the contained body is meant what can be moved by way of locomotion.)
 
