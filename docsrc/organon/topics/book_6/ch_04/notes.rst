@@ -78,3 +78,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_I, p. 149): ``Topics VI. 4, 142 b 7—10``; **euclid** (volume_II, VII, p. 281): ``Topics VI. 4, 142 b 7—10``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`W. A. Pickard-Cambridge <pickard-cambridge>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``141a23–142b19``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``141a23–142b19``.

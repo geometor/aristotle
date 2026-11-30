@@ -51,3 +51,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``hoenen``
      - **hoenen** (de_noetica_geometriae, Caput V, p. 161): ``Anal. Priora I, 4 25 b 37-39``; **hoenen** (de_noetica_geometriae, Caput IV, p. 149): ``Anal. Prior. I 4, 25 b 37-39``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`A. J. Jenkinson <jenkinson>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``25b26–26b33``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``25b26–26b33``.

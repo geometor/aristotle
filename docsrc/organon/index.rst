@@ -11,7 +11,7 @@
 :year_label: ca. 350 BCE
 :edition_year: 1831
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Seven foundational chapters across Categories, Prior Analytics, and Topics on discrete vs. continuous quantity, syllogistic reduction of mathematical incommensurability, and proportion by antanairesis.
 
 .. _organon:
@@ -58,3 +58,4 @@ Organon
    :caption: Title Pages
 
    title-el
+   summary

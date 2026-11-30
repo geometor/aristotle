@@ -4,6 +4,7 @@
 :title: Lexicon of Quantity (Poson): Numberable Multitude (Plethos) vs. Measurable Magnitude (Megethos)
 :canonical_id: Metaph. Δ.13 (1020a7)
 :folio: Bekker 1020a
+:folios: Bekker 1020a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-5a-scientiae-et-quantitas-en-c3:
@@ -11,14 +12,10 @@
 Metaphysics Δ (V).13 — Lexicon of Quantity (Poson): Numberable Multitude (Plethos) vs. Measurable Magnitude (Megethos) (1020a7–1020a32)
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by W. D. Ross · Bekker 1020a7–1020a32*
-
 .. _bekker-1020a:
 .. _bekker-1020a11:
 .. _bekker-1020a12:
 .. _bekker-1020a13:
-
-.. folio:: Bekker 1020a
 
 "'Quantum' means that which is divisible into two or more constituent parts of which each is by nature a 'one' and a 'this'. A quantum is a plurality if it is numerable, a magnitude if it is a measurable. 'Plurality' means that which is divisible potentially into non-continuous parts, 'magnitude' that which is divisible into continuous parts; of magnitude, that which is continuous in one dimension is length; in two breadth, in three depth. Of these, limited plurality is number, limited length is a line, breadth a surface, depth a solid.
 

@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.1.4 (2026-11-30)
+------------------
+
+- Enforced Wave 2 track purity across all 54 chapter primary English tracks: stripped repeated Oxford Translation translator headers from ``index.rst`` files, relocated translator and Greek witness provenance into a ``V. Textual Provenance`` section in sibling ``notes.rst`` files, and updated ``geometor.aristotle.compile_codex`` to emit clean primary tracks with frontmatter ``:folios:``.
+- Migrated all 292 inline ``.. folio::`` directives across 108 English and Greek chapter files into frontmatter ``:folios:`` via ``photon_platform.publish.folio_assemble.migrate_inline_folios_to_frontmatter``, preserving 100% of ``.. _bekker-...:`` concordance anchors and resolving 100% of Bekker folio links for bottom-bar ``nav.book-footer-folios`` navigation.
+- Authored concise scholarly ``summary.rst`` synopses for all 27 missing Book Codex roots and intermediate book/treatise containers, wiring ``Summary`` into all five book-root track switchers and achieving ``issues=0 | advisories=0`` under ``publish audit-book --strict``.
+
 0.1.3 (2026-11-14)
 ------------------
 

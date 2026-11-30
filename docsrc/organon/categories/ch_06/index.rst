@@ -4,6 +4,7 @@
 :title: Discrete vs. Continuous Quantity: Number, Line, Surface, Body, Time & Place
 :canonical_id: Cat. 6 (4b20)
 :folio: Bekker 4b
+:folios: Bekker 4b, Bekker 5a, Bekker 5b, Bekker 6a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-2a-quantitas-et-syllogismus:
@@ -13,11 +14,7 @@
 Categories Ch. 6 — Discrete vs. Continuous Quantity: Number, Line, Surface, Body, Time & Place (4b20–6a35)
 ----------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by E. M. Edghill · Bekker 4b20–6a35*
-
 .. _bekker-4b:
-
-.. folio:: Bekker 4b
 
 Quantity is either discrete or continuous. Moreover, some quantities are such that each part of the whole has a relative position to the other parts: others have within them no such relation of part to part.
 
@@ -26,8 +23,6 @@ Instances of discrete quantities are number and speech; of continuous, lines, su
 In the case of the parts of a number, there is no common boundary at which they join. For example: two fives make ten, but the two fives have no common boundary, but are separate; the parts three and seven also do not join at any boundary. Nor, to generalize, would it ever be possible in the case of number that there should be a common boundary among the parts; they are always separate. Number, therefore, is a discrete quantity.
 
 .. _bekker-5a:
-
-.. folio:: Bekker 5a
 
 The same is true of speech. That speech is a quantity is evident: for it is measured in long and short syllables. I mean here that speech which is vocal. Moreover, it is a discrete quantity for its parts have no common boundary. There is no common boundary at which the syllables join, but each is separate and distinct from the rest.
 
@@ -39,8 +34,6 @@ Quantities consist either of parts which bear a relative position each to each, 
 
 .. _bekker-5b:
 
-.. folio:: Bekker 5b
-
 Strictly speaking, only the things which I have mentioned belong to the category of quantity: everything else that is called quantitative is a quantity in a secondary sense. It is because we have in mind some one of these quantities, properly so called, that we apply quantitative terms to other things. We speak of what is white as large, because the surface over which the white extends is large; we speak of an action or a process as lengthy, because the time covered is long; these things cannot in their own right claim the quantitative epithet. For instance, should any one explain how long an action was, his statement would be made in terms of the time taken, to the effect that it lasted a year, or something of that sort. In the same way, he would explain the size of a white object in terms of surface, for he would state the area which it covered. Thus the things already mentioned, and these alone, are in their intrinsic nature quantities; nothing else can claim the name in its own right, but, if at all, only in a secondary sense.
 
 Quantities have no contraries. In the case of definite quantities this is obvious; thus, there is nothing that is the contrary of 'two cubits long' or of 'three cubits long', or of a surface, or of any such quantities. A man might, indeed, argue that 'much' was the contrary of 'little', and 'great' of 'small'. But these are not quantitative, but relative; things are not great or small absolutely, they are so called rather as the result of an act of comparison. For instance, a mountain is called small, a grain large, in virtue of the fact that the latter is greater than others of its kind, the former less. Thus there is a reference here to an external standard, for if the terms 'great' and 'small' were used absolutely, a mountain would never be called small or a grain large. Again, we say that there are many people in a village, and few in Athens, although those in the city are many times as numerous as those in the village: or we say that a house has many in it, and a theatre few, though those in the theatre far outnumber those in the house. The terms 'two cubits long, "three cubits long,' and so on indicate quantity, the terms 'great' and 'small' indicate relation, for they have reference to an external standard. It is, therefore, plain that these are to be classed as relative.
@@ -50,8 +43,6 @@ Again, whether we define them as quantitative or not, they have no contraries: f
 Moreover, if these were contraries, they would themselves be contrary to themselves. For if 'great' is the contrary of 'small', and the same thing is both great and small at the same time, then 'small' or 'great' is the contrary of itself. But this is impossible. The term 'great', therefore, is not the contrary of the term 'small', nor 'much' of 'little'. And even though a man should call these terms not relative but quantitative, they would not have contraries.
 
 .. _bekker-6a:
-
-.. folio:: Bekker 6a
 
 It is in the case of space that quantity most plausibly appears to admit of a contrary. For men define the term 'above' as the contrary of 'below', when it is the region at the centre they mean by 'below'; and this is so, because nothing is farther from the extremities of the universe than the region at the centre. Indeed, it seems that in defining contraries of every kind men have recourse to a spatial metaphor, for they say that those things are contraries which, within the same class, are separated by the greatest possible distance.
 

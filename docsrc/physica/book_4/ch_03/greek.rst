@@ -3,14 +3,13 @@
 :title: Φυσικῆς Ἀκροάσεως IV.3 (210a14–210b31) — Greek (Bekker)
 :canonical_id: Phys. IV.3 (210a14)
 :folio: Bekker 210a
+:folios: Bekker 210a, Bekker 210b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-el-c3:
 
 Φυσικῆς Ἀκροάσεως IV.3 (210a14–210b31)
 --------------------------------------
-
-.. folio:: Bekker 210a
 
 Μετὰ δὲ ταῦτα ληπτέον ποσαχῶς ἄλλο ἐν ἄλλῳ λέγεται.
 
@@ -27,8 +26,6 @@
 ἔτι ὡς ἐν βασιλεῖ τὰ τῶν Ἑλλήνων καὶ ὅλως ἐν τῷ πρώτῳ κινητικῷ.
 
 .. _bekker-el-210b:
-
-.. folio:: Bekker 210b
 
 ἔτι ὡς ἐν τῷ ἀγαθῷ καὶ ὅλως ἐν τῷ τέλει· τοῦτο δ' ἐστὶ τὸ οὗ ἕνεκα.
 

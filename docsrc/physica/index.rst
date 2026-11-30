@@ -11,7 +11,7 @@
 :year_label: ca. 350 BCE
 :edition_year: 1831
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Fourteen foundational chapters on mathematical separation in thought, the impossibility of an actual infinite sensible body, the definition of place, the indivisibility of the continuum, and Zeno's paradoxes.
 
 .. _physica:
@@ -58,3 +58,4 @@ Physics & On the Heavens
    :caption: Title Pages
 
    title-el
+   summary

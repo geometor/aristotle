@@ -42,3 +42,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
 
 No external sister-corpus citations fall directly within this chapter span.
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`R. P. Hardie <hardie>` & :person:`R. K. Gaye <gaye>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``210a14–210b31``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``210a14–210b31``.

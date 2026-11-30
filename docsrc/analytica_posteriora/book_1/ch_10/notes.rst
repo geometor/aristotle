@@ -77,3 +77,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_I, I, p. 195): ``Anal. post. I. 10, 76 b 41``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`G. R. G. Mure <mure>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``76a31–77a4``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``76a31–77a4``.

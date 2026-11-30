@@ -4,6 +4,7 @@
 :title: Place of the Heaven & Resolution of the Topos Aporiai
 :canonical_id: Phys. IV.5 (212a31)
 :folio: Bekker 212a
+:folios: Bekker 212a, Bekker 212b, Bekker 213a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c5:
@@ -11,11 +12,7 @@
 Physics IV.5 — Place of the Heaven & Resolution of the Topos Aporiai (212a31–213a11)
 ------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 212a31–213a11*
-
 .. _bekker-212a31:
-
-.. folio:: Bekker 212a
 
 If then a body has another body outside it and containing it, it is in place, and if not, not. That is why, even if there were to be water which had not a container, the parts of it, on the one hand, will be moved (for one part is contained in another), while, on the other hand, the whole will be moved in one sense, but not in another. For as a whole it does not simultaneously change its place, though it will be moved in a circle: for this place is the place of its parts. (Some things are moved, not up and down, but in a circle; others up and down, such things namely as admit of condensation and rarefaction.)
 
@@ -28,8 +25,6 @@ But (2) other things are in place indirectly, through something conjoined with t
 .. _bekker-212b:
 .. _bekker-212b14:
 
-.. folio:: Bekker 212b
-
 It is clear, too, from these considerations that all the problems which were raised about place will be solved when it is explained in this way:
 
 (1) There is no necessity that the place should grow with the body in it,
@@ -39,8 +34,6 @@ It is clear, too, from these considerations that all the problems which were rai
 Further, (5) place is also somewhere, not in the sense of being in a place, but as the limit is in the limited; for not everything that is is in place, but only movable body.
 
 .. _bekker-213a:
-
-.. folio:: Bekker 213a
 
 Also (6) it is reasonable that each kind of body should be carried to its own place. For a body which is next in the series and in contact (not by compulsion) is akin, and bodies which are united do not affect each other, while those which are in contact interact on each other.
 

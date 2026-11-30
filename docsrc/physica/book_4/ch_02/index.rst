@@ -4,17 +4,13 @@
 :title: Place Neither Form nor Matter (Critique of Plato's Timaeus Receptacle)
 :canonical_id: Phys. IV.2 (209a31)
 :folio: Bekker 209a
+:folios: Bekker 209a, Bekker 209b, Bekker 210a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c2:
 
 Physics IV.2 — Place Neither Form nor Matter (Critique of Plato's Timaeus Receptacle) (209a31–210a13)
 -----------------------------------------------------------------------------------------------------
-
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 209a31–210a13*
-
-
-.. folio:: Bekker 209a
 
 We may distinguish generally between predicating B of A because it (A) is itself, and because it is something else; and particularly between place which is common and in which all bodies are, and the special place occupied primarily by each. I mean, for instance, that you are now in the heavens because you are in the air and it is in the heavens; and you are in the air because you are on the earth; and similarly on the earth because you are in this place which contains no more than you.
 
@@ -27,8 +23,6 @@ This is why Plato in the Timaeus says that matter and space are the same; for th
 .. _bekker-209b:
 .. _bekker-209b24:
 
-.. folio:: Bekker 209b
-
 In view of these facts we should naturally expect to find difficulty in determining what place is, if indeed it is one of these two things, matter or form. They demand a very close scrutiny, especially as it is not easy to recognize them apart.
 
 But it is at any rate not difficult to see that place cannot be either of them. The form and the matter are not separate from the thing, whereas the place can be separated. As we pointed out, where air was, water in turn comes to be, the one replacing the other; and similarly with other bodies. Hence the place of a thing is neither a part nor a state of it, but is separable from it. For place is supposed to be something like a vessel-the vessel being a transportable place. But the vessel is no part of the thing.
@@ -39,8 +33,6 @@ Also it is held that what is anywhere is both itself something and that there is
 
 .. _bekker-210a:
 .. _bekker-210a12:
-
-.. folio:: Bekker 210a
 
 Further, how could a body be carried to its own place, if place was the matter or the form? It is impossible that what has no reference to motion or the distinction of up and down can be place. So place must be looked for among things which have these characteristics.
 

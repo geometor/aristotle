@@ -4,6 +4,7 @@
 :title: Common Principles Across Distinct Sciences without Platonic Forms
 :canonical_id: APo I.11 (77a5)
 :folio: Bekker 77a
+:folios: Bekker 77a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1a-apodeixis-en-c11:
@@ -11,11 +12,7 @@
 Posterior Analytics I.11 — Common Principles Across Distinct Sciences without Platonic Forms (77a5–77a35)
 ---------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 77a5–77a35*
-
 .. _bekker-77a30:
-
-.. folio:: Bekker 77a
 
 So demonstration does not necessarily imply the being of Forms nor a One beside a Many, but it does necessarily imply the possibility of truly predicating one of many; since without this possibility we cannot save the universal, and if the universal goes, the middle term goes witb. it, and so demonstration becomes impossible. We conclude, then, that there must be a single identical term unequivocally predicable of a number of individuals.
 

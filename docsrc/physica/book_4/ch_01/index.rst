@@ -4,6 +4,7 @@
 :title: Existence & Aporiai of Place (Topos) & the Six Directions
 :canonical_id: Phys. IV.1 (208a27)
 :folio: Bekker 208a
+:folios: Bekker 208a, Bekker 208b, Bekker 209a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio:
@@ -13,11 +14,7 @@
 Physics IV.1 — Existence & Aporiai of Place (Topos) & the Six Directions (208a27–209a30)
 ----------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 208a27–209a30*
-
 .. _bekker-208a-physica-iv-1:
-
-.. folio:: Bekker 208a
 
 The physicist must have a knowledge of Place, too, as well as of the infinite-namely, whether there is such a thing or not, and the manner of its existence and what it is-both because all suppose that things which exist are somewhere (the non-existent is nowhere--where is the goat-stag or the sphinx?), and because 'motion' in its most general and primary sense is change of place, which we call 'locomotion'.
 
@@ -29,8 +26,6 @@ Further, the typical locomotions of the elementary natural bodies-namely, fire, 
 
 .. _bekker-208b:
 .. _bekker-208b1:
-
-.. folio:: Bekker 208b
 
 These considerations then would lead us to suppose that place is something distinct from bodies, and that every sensible body is in place. Hesiod too might be held to have given a correct account of it when he made chaos first. At least he says:
 
@@ -45,8 +40,6 @@ True, but even if we suppose its existence settled, the question of its nature p
 .. _bekker-209a:
 .. _bekker-209a4:
 .. _bekker-209a11:
-
-.. folio:: Bekker 209a
 
 (3) What in the world then are we to suppose place to be? If it has the sort of nature described, it cannot be an element or composed of elements, whether these be corporeal or incorporeal: for while it has size, it has not body. But the elements of sensible bodies are bodies, while nothing that has size results from a combination of intelligible elements.
 

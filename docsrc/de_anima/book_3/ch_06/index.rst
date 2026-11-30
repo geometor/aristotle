@@ -4,17 +4,13 @@
 :title: Thinking of Indivisibles: Undivided Length & Point/Division
 :canonical_id: DA III.6 (430a26)
 :folio: Bekker 430a
+:folios: Bekker 430a, Bekker 430b, Bekker 431a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-4-de-anima-phantasia-en-c4:
 
 On the Soul III.6 — Thinking of Indivisibles: Undivided Length & Point/Division (430a26–431a1)
 ----------------------------------------------------------------------------------------------
-
-*Oxford Translation by J. A. Smith · Bekker 430a26–431a1*
-
-
-.. folio:: Bekker 430a
 
 The thinking then of the simple objects of thought is found in those cases where falsehood is impossible: where the alternative of true or false applies, there we always find a putting together of objects of thought in a quasi-unity. As Empedocles said that 'where heads of many a creature sprouted without necks' they afterwards by Love's power were combined, so here too objects of thought which were given separate are combined, e.g. 'incommensurate' and 'diagonal': if the combination be of objects past or future the combination of thought includes in its content the date. For falsehood always involves a synthesis; for even if you assert that what is white is not white you have included not white in a synthesis. It is possible also to call all these cases division as well as combination. However that may be, there is not only the true or false assertion that Cleon is white but also the true or false assertion that he was or will he white. In each and every case that which unifies is mind.
 
@@ -23,16 +19,12 @@ Since the word 'simple' has two senses, i.e. may mean either (a) 'not capable of
 .. _bekker-430b:
 .. _bekker-430b20:
 
-.. folio:: Bekker 430b
-
 But that which mind thinks and the time in which it thinks are in this case divisible only incidentally and not as such. For in them too there is something indivisible (though, it may be, not isolable) which gives unity to the time and the whole of length; and this is found equally in every continuum whether temporal or spatial.
 
 Points and similar instances of things that divide, themselves being indivisible, are realized in consciousness in the same manner as privations.
 
 .. _bekker-431a:
 .. _bekker-431a14:
-
-.. folio:: Bekker 431a
 
 A similar account may be given of all other cases, e.g. how evil or black is cognized; they are cognized, in a sense, by means of their contraries. That which cognizes must have an element of potentiality in its being, and one of the contraries must be in it. But if there is anything that has no contrary, then it knows itself and is actually and possesses independent existence.
 

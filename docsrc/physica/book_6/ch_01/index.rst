@@ -4,6 +4,7 @@
 :title: Structure of the Continuum: Why Lines Cannot Be Composed of Indivisible Points
 :canonical_id: Phys. VI.1 (231a21)
 :folio: Bekker 231a
+:folios: Bekker 231a, Bekker 231b, Bekker 232a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3b-topos-continuum-dimensio-en-c6:
@@ -11,12 +12,8 @@
 Physics VI.1 — Structure of the Continuum: Why Lines Cannot Be Composed of Indivisible Points (231a21–232a22)
 -------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 231a21–232a22*
-
 .. _bekker-231a:
 .. _bekker-231a21:
-
-.. folio:: Bekker 231a
 
 Now if the terms 'continuous', 'in contact', and 'in succession' are understood as defined above things being 'continuous' if their extremities are one, 'in contact' if their extremities are together, and 'in succession' if there is nothing of their own kind intermediate between them-nothing that is continuous can be composed 'of indivisibles': e.g. a line cannot be composed of points, the line being continuous and the point indivisible. For the extremities of two points can neither be one (since of an indivisible there can be no extremity as distinct from some other part) nor together (since that which has no parts can have no extremity, the extremity and the thing of which it is the extremity being distinct).
 
@@ -25,15 +22,11 @@ Moreover, if that which is continuous is composed of points, these points must b
 .. _bekker-231b:
 .. _bekker-231b8:
 
-.. folio:: Bekker 231b
-
 Nor, again, can a point be in succession to a point or a moment to a moment in such a way that length can be composed of points or time of moments: for things are in succession if there is nothing of their own kind intermediate between them, whereas that which is intermediate between points is always a line and that which is intermediate between moments is always a period of time.
 
 Again, if length and time could thus be composed of indivisibles, they could be divided into indivisibles, since each is divisible into the parts of which it is composed. But, as we saw, no continuous thing is divisible into things without parts. Nor can there be anything of any other kind intermediate between the parts or between the moments: for if there could be any such thing it is clear that it must be either indivisible or divisible, and if it is divisible, it must be divisible either into indivisibles or into divisibles that are infinitely divisible, in which case it is continuous.
 
 .. _bekker-232a:
-
-.. folio:: Bekker 232a
 
 Moreover, it is plain that everything continuous is divisible into divisibles that are infinitely divisible: for if it were divisible into indivisibles, we should have an indivisible in contact with an indivisible, since the extremities of things that are continuous with one another are one and are in contact.
 

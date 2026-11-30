@@ -55,3 +55,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``hoenen``
      - **hoenen** (de_noetica_geometriae, Caput II, p. 45): ``(De Anim. III 7, 431 b 2)``; **hoenen** (de_noetica_geometriae, Caput II, p. 51): ``De An. III 7, 431 b 2``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`J. A. Smith <smith-ja>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``431a1–431b19``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``431a1–431b19``.

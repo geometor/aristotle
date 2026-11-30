@@ -4,6 +4,7 @@
 :title: Impossibility of an Actual Infinite Sensible or Mathematical Body
 :canonical_id: Phys. III.5 (204a8)
 :folio: Bekker 204a
+:folios: Bekker 204a, Bekker 204b, Bekker 205a, Bekker 205b, Bekker 206a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-3a-mathematicus-et-infinitum-en-c3:
@@ -11,11 +12,7 @@
 Physics III.5 — Impossibility of an Actual Infinite Sensible or Mathematical Body (204a8–206a8)
 -----------------------------------------------------------------------------------------------
 
-*Oxford Translation by R. P. Hardie & R. K. Gaye · Bekker 204a8–206a8*
-
 .. _bekker-204a34:
-
-.. folio:: Bekker 204a
 
 Now it is impossible that the infinite should be a thing which is itself infinite, separable from sensible objects. If the infinite is neither a magnitude nor an aggregate, but is itself a substance and not an attribute, it will be indivisible; for the divisible must be either a magnitude or an aggregate. But if indivisible, then not infinite, except in the sense (1) in which the voice is 'invisible'. But this is not the sense in which it is used by those who say that the infinite exists, nor that in which we are investigating it, namely as (2) 'that which cannot be gone through'. But if the infinite exists as an attribute, it would not be, qua infinite an element in substances, any more than the invisible would be an element of speech, though the voice is invisible.
 
@@ -29,8 +26,6 @@ Thus the view of those who speak after the manner of the Pythagoreans is absurd.
 
 .. _bekker-204b:
 
-.. folio:: Bekker 204b
-
 This discussion, however, involves the more general question whether the infinite can be present in mathematical objects and things which are intelligible and do not have extension, as well as among sensible objects. Our inquiry (as physicists) is limited to its special subject-matter, the objects of sense, and we have to ask whether there is or is not among them a body which is infinite in the direction of increase.
 
 We may begin with a dialectical argument and show as follows that there is no such thing. If 'bounded by a surface' is the definition of body there cannot be an infinite body either intelligible or sensible. Nor can number taken in abstraction be infinite, for number or that which has number is numerable. If then the numerable can be numbered, it would also be possible to go through the infinite.
@@ -42,8 +37,6 @@ The infinite body must be either (1) compound, or (2) simple; yet neither altern
 (1) Compound the infinite body will not be, if the elements are finite in number. For they must be more than one, and the contraries must always balance, and no one of them can be infinite. If one of the bodies falls in any degree short of the other in potency-suppose fire is finite in amount while air is infinite and a given quantity of fire exceeds in power the same amount of air in any ratio provided it is numerically definite-the infinite body will obviously prevail over and annihilate the finite body. On the other hand, it is impossible that each should be infinite. 'Body' is what has extension in all directions and the infinite is what is boundlessly extended, so that the infinite body would be extended in all directions ad infinitum.
 
 .. _bekker-205a:
-
-.. folio:: Bekker 205a
 
 Nor (2) can the infinite body be one and simple, whether it is, as some hold, a thing over and above the elements (from which they generate the elements) or is not thus qualified.
 
@@ -57,8 +50,6 @@ The preceding consideration of the various cases serves to show us whether it is
 
 .. _bekker-205b:
 
-.. folio:: Bekker 205b
-
 It is the nature of every kind of sensible body to be somewhere, and there is a place appropriate to each, the same for the part and for the whole, e.g. for the whole earth and for a single clod, and for fire and for a spark.
 
 Suppose (a) that the infinite sensible body is homogeneous. Then each part will be either immovable or always being carried along. Yet neither is possible. For why downwards rather than upwards or in any other direction? I mean, e.g, if you take a clod, where will it be moved or where will it be at rest? For ex hypothesi the place of the body akin to it is infinite. Will it occupy the whole place, then? And how? What then will be the nature of its rest and of its movement, or where will they be? It will either be at home everywhere-then it will not be moved; or it will be moved everywhere-then it will not come to rest.
@@ -70,8 +61,6 @@ But (ii) if the parts are infinite in number and simple, their proper places too
 Anaxagoras gives an absurd account of why the infinite is at rest. He says that the infinite itself is the cause of its being fixed. This because it is in itself, since nothing else contains it-on the assumption that wherever anything is, it is there by its own nature. But this is not true: a thing could be somewhere by compulsion, and not where it is its nature to be.
 
 .. _bekker-206a:
-
-.. folio:: Bekker 206a
 
 Even if it is true as true can be that the whole is not moved (for what is fixed by itself and is in itself must be immovable), yet we must explain why it is not its nature to be moved. It is not enough just to make this statement and then decamp. Anything else might be in a state of rest, but there is no reason why it should not be its nature to be moved. The earth is not carried along, and would not be carried along if it were infinite, provided it is held together by the centre. But it would not be because there was no other region in which it could be carried along that it would remain at the centre, but because this is its nature. Yet in this case also we may say that it fixes itself. If then in the case of the earth, supposed to be infinite, it is at rest, not because it is infinite, but because it has weight and what is heavy rests at the centre and the earth is at the centre, similarly the infinite also would rest in itself, not because it is infinite and fixes itself, but owing to some other cause.
 
