@@ -4,17 +4,13 @@
 :title: Thinking in Phantasmata & Grasping Mathematicals (Ta ex Aphaireseos, 431b12–17)
 :canonical_id: DA III.7 (431a1)
 :folio: Bekker 431a
+:folios: Bekker 431a, Bekker 431b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-4-de-anima-phantasia-en-c5:
 
 On the Soul III.7 — Thinking in Phantasmata & Grasping Mathematicals (Ta ex Aphaireseos, 431b12–17) (431a1–431b19)
 ------------------------------------------------------------------------------------------------------------------
-
-*Oxford Translation by J. A. Smith · Bekker 431a1–431b19*
-
-
-.. folio:: Bekker 431a
 
 Actual knowledge is identical with its object: potential knowledge in the individual is in time prior to actual knowledge but in the universe it has no priority even in time; for all things that come into being arise from what actually is. In the case of sense clearly the sensitive faculty already was potentially what the object makes it to be actually; the faculty is not affected or altered. This must therefore be a different kind from movement; for movement is, as we saw, an activity of what is imperfect, activity in the unqualified sense, i.e. that of what has been perfected, is different from movement.
 
@@ -24,8 +20,6 @@ To the thinking soul images serve as if they were contents of perception (and wh
 
 .. _bekker-431b:
 .. _bekker-431b2:
-
-.. folio:: Bekker 431b
 
 With what part of itself the soul discriminates sweet from hot I have explained before and must now describe again as follows: That with which it does so is a sort of unity, but in the way just mentioned, i.e. as a connecting term. And the two faculties it connects, being one by analogy and numerically, are each to each as the qualities discerned are to one another (for what difference does it make whether we raise the problem of discrimination between disparates or between contraries, e.g. white and black?). Let then C be to D as is to B: it follows alternando that C: A:: D: B. If then C and D belong to one subject, the case will be the same with them as with and B; and B form a single identity with different modes of being; so too will the former pair. The same reasoning holds if be sweet and B white.
 

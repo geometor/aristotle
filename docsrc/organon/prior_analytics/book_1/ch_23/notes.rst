@@ -55,3 +55,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_I, p. 136): ``Anal. prior. I. 23, 41 a 24``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`A. J. Jenkinson <jenkinson>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``40b17–41b5``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``40b17–41b5``.

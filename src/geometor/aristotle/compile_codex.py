@@ -286,7 +286,17 @@ def _render_unit_en_rst(
     chapter_anchors: dict[tuple[str, int | None, int], dict[str, list[str]]],
     emitted_anchors: set[str],
 ) -> str:
-    """Render the primary English track (``<slug>-en.rst``) for a Codex unit."""
+    """Render the primary English track (``<slug>-en.rst``) with pure prose and frontmatter ``:folios:``."""
+    ordered_folios: list[str] = []
+    seen_folios: set[str] = set()
+    for ch in unit.chapters:
+        for col_id in ch.bekker_cols:
+            fid = f"Bekker {col_id}"
+            if fid not in seen_folios:
+                seen_folios.add(fid)
+                ordered_folios.append(fid)
+
+    lead_folio = ordered_folios[0] if ordered_folios else unit.bekker_range.replace("Bekker ", "")
     bar = "=" * len(unit.title_en)
     lines: list[str] = [
         f":order: {unit.order}",
@@ -294,24 +304,24 @@ def _render_unit_en_rst(
         f":title: {unit.short_title}",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.bekker_range}",
-        f":folio: {unit.bekker_range.replace('Bekker ', '')}",
-        "",
-        f".. _{unit.slug}:",
-        f".. _{unit.slug}-en:",
-        "",
-        bar,
-        unit.title_en,
-        bar,
-        "",
-        f".. rubric:: {unit.liber_title} · {unit.bekker_range}",
-        "",
-        ".. epigraph::",
-        "",
-        f"   *«{unit.epigraph_el}»*",
-        "",
-        f"   “{unit.epigraph_en}” — **{unit.epigraph_locus}**",
-        "",
+        f":folio: {lead_folio}",
     ]
+    if ordered_folios:
+        lines.append(f":folios: {', '.join(ordered_folios)}")
+    lines.extend(
+        [
+            "",
+            f".. _{unit.slug}:",
+            f".. _{unit.slug}-en:",
+            "",
+            bar,
+            unit.title_en,
+            bar,
+            "",
+            f".. rubric:: {unit.liber_title} · {unit.bekker_range}",
+            "",
+        ]
+    )
 
     for idx, ch in enumerate(unit.chapters, start=1):
         ch_loc = f"{ch.book_label}.{ch.chapter}" if ch.book_label else f"Ch. {ch.chapter}"
@@ -324,8 +334,6 @@ def _render_unit_en_rst(
                 "",
                 sec_title,
                 sec_bar,
-                "",
-                f"*Oxford Translation by {ch.translator} · Bekker {ch.bekker_range}*",
                 "",
             ]
         )
@@ -341,17 +349,19 @@ def _render_unit_en_rst(
             col_schedule.setdefault(p_idx, []).append(col_id)
 
         for p_idx, para in enumerate(paragraphs):
+            emitted_any = False
             for col_id in col_schedule.get(p_idx, []):
                 base_anc = f"bekker-{col_id}"
                 if base_anc not in emitted_anchors:
                     lines.append(f".. _{base_anc}:")
                     emitted_anchors.add(base_anc)
+                    emitted_any = True
                 for extra_anc in col_anchors.get(col_id, []):
                     if extra_anc not in emitted_anchors:
                         lines.append(f".. _{extra_anc}:")
                         emitted_anchors.add(extra_anc)
-                lines.append("")
-                lines.append(f".. folio:: Bekker {col_id}")
+                        emitted_any = True
+            if emitted_any:
                 lines.append("")
 
             esc_para = _escape_rst_inline(para)
@@ -371,7 +381,17 @@ def _render_unit_en_rst(
 
 
 def _render_unit_el_rst(repo_root: Path, unit: UnitSpec) -> str:
-    """Render the synchronized Bekker Greek track (``<slug>-el.rst``) for a Codex unit."""
+    """Render the synchronized Bekker Greek track (``<slug>-el.rst``) with frontmatter ``:folios:``."""
+    ordered_folios: list[str] = []
+    seen_folios: set[str] = set()
+    for ch in unit.chapters:
+        for col_id in ch.bekker_cols:
+            fid = f"Bekker {col_id}"
+            if fid not in seen_folios:
+                seen_folios.add(fid)
+                ordered_folios.append(fid)
+
+    lead_folio = ordered_folios[0] if ordered_folios else unit.bekker_range.replace("Bekker ", "")
     bar = "=" * len(unit.title_el)
     lines: list[str] = [
         ":layout: book",
@@ -379,17 +399,23 @@ def _render_unit_el_rst(repo_root: Path, unit: UnitSpec) -> str:
         f":title: {unit.short_title} — Greek (Bekker)",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.bekker_range}",
-        f":folio: {unit.bekker_range.replace('Bekker ', '')}",
-        "",
-        f".. _{unit.slug}-el:",
-        "",
-        bar,
-        unit.title_el,
-        bar,
-        "",
-        f".. rubric:: Editio Graeca Bekkeriana (1831/1837; *Metaph.* rec. W. D. Ross 1924) · {unit.bekker_range}",
-        "",
+        f":folio: {lead_folio}",
     ]
+    if ordered_folios:
+        lines.append(f":folios: {', '.join(ordered_folios)}")
+    lines.extend(
+        [
+            "",
+            f".. _{unit.slug}-el:",
+            "",
+            bar,
+            unit.title_el,
+            bar,
+            "",
+            f".. rubric:: Editio Graeca Bekkeriana (1831/1837; *Metaph.* rec. W. D. Ross 1924) · {unit.bekker_range}",
+            "",
+        ]
+    )
 
     emitted_el: set[str] = set()
     for idx, ch in enumerate(unit.chapters, start=1):
@@ -414,13 +440,14 @@ def _render_unit_el_rst(repo_root: Path, unit: UnitSpec) -> str:
             col_schedule.setdefault(p_idx, []).append(col_id)
 
         for p_idx, para in enumerate(paragraphs):
+            emitted_any = False
             for col_id in col_schedule.get(p_idx, []):
                 el_anc = f"bekker-el-{col_id}"
                 if el_anc not in emitted_el:
                     lines.append(f".. _{el_anc}:")
-                    lines.append("")
                     emitted_el.add(el_anc)
-                lines.append(f".. folio:: Bekker {col_id}")
+                    emitted_any = True
+            if emitted_any:
                 lines.append("")
 
             esc_para = _escape_rst_inline(para)
@@ -629,6 +656,30 @@ def _render_unit_notes_rst(
                 ]
             )
         lines.append("")
+
+    lines.extend(
+        [
+            "V. Textual Provenance",
+            "---------------------",
+            "",
+        ]
+    )
+    seen_works: set[tuple[str, str]] = set()
+    for ch in unit.chapters:
+        key = (ch.work_title_en, ch.translator)
+        if key in seen_works:
+            continue
+        seen_works.add(key)
+        greek_ed = (
+            ":person:`W. D. Ross <ross>` (Oxford, 1924) & :person:`Immanuel Bekker <bekker>` (1831)"
+            if ch.work_id == "metaphysica"
+            else ":person:`Immanuel Bekker <bekker>` (Berlin, 1831/1837)"
+        )
+        lines.append(
+            f"- **{ch.work_title_en}** (*{ch.work_title_la}*): Oxford Translation by {ch.translator} "
+            f"(Clarendon Press); Greek critical text by {greek_ed}."
+        )
+    lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"
 

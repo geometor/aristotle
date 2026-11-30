@@ -4,6 +4,7 @@
 :title: Comparative Exactitude (Akribeia): Unit without Position vs. Point with Position
 :canonical_id: APo I.27 (87a31)
 :folio: Bekker 87a
+:folios: Bekker 87a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1b-universale-et-nous-en-c2:
@@ -11,11 +12,7 @@
 Posterior Analytics I.27 — Comparative Exactitude (Akribeia): Unit without Position vs. Point with Position (87a31–87a37)
 -------------------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 87a31–87a37*
-
 .. _bekker-87a:
-
-.. folio:: Bekker 87a
 
 The science which is knowledge at once of the fact and of the reasoned fact, not of the fact by itself without the reasoned fact, is the more exact and the prior science.
 

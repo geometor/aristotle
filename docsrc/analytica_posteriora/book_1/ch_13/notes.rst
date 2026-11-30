@@ -53,3 +53,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``pacioli``
      - **pacioli** (volume_I, Part I: Compendio de Divina Proportione, p. f. 3r): ``Aristotele``; **pacioli** (volume_I, Part I: Compendio de Divina Proportione, p. f. 3r): ``Aristotle``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`G. R. G. Mure <mure>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``78a22–79a16``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``78a22–79a16``.

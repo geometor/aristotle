@@ -61,3 +61,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``hoenen``
      - **hoenen** (de_noetica_geometriae, Appendix, p. 273): ``Met. IX 1051 a 32``; **hoenen** (de_noetica_geometriae, Caput VII, p. 226): ``Met. IX 9, 1051 a 32``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`W. D. Ross <ross>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``1051a4–1051a33``.
+- **Greek Track**: :person:`W. D. Ross <ross>` (:cite:`Metaphysics, 1924 <ross:metaphysics:1924>`) and :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831 <bekker:1831>`) · Bekker ``1051a4–1051a33``.

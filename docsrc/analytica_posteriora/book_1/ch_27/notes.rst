@@ -38,3 +38,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
 
 No external sister-corpus citations fall directly within this chapter span.
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`G. R. G. Mure <mure>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``87a31–87a37``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``87a31–87a37``.

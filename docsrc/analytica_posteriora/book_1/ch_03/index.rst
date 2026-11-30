@@ -4,6 +4,7 @@
 :title: Refutation of Infinite Regress & Circular Demonstration
 :canonical_id: APo I.3 (72b5)
 :folio: Bekker 72b
+:folios: Bekker 72b, Bekker 73a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-1a-apodeixis-en-c3:
@@ -11,18 +12,11 @@
 Posterior Analytics I.3 — Refutation of Infinite Regress & Circular Demonstration (72b5–73a20)
 ----------------------------------------------------------------------------------------------
 
-*Oxford Translation by G. R. G. Mure · Bekker 72b5–73a20*
-
-
-.. folio:: Bekker 72b
-
 Some hold that, owing to the necessity of knowing the primary premisses, there is no scientific knowledge. Others think there is, but that all truths are demonstrable. Neither doctrine is either true or a necessary deduction from the premisses. The first school, assuming that there is no way of knowing other than by demonstration, maintain that an infinite regress is involved, on the ground that if behind the prior stands no primary, we could not know the posterior through the prior (wherein they are right, for one cannot traverse an infinite series): if on the other hand-they say-the series terminates and there are primary premisses, yet these are unknowable because incapable of demonstration, which according to them is the only form of knowledge. And since thus one cannot know the primary premisses, knowledge of the conclusions which follow from them is not pure scientific knowledge nor properly knowing at all, but rests on the mere supposition that the premisses are true. The other party agree with them as regards knowing, holding that it is only possible by demonstration, but they see no difficulty in holding that all truths are demonstrated, on the ground that demonstration may be circular and reciprocal.
 
 Our own doctrine is that not all knowledge is demonstrative: on the contrary, knowledge of the immediate premisses is independent of demonstration. (The necessity of this is obvious; for since we must know the prior premisses from which the demonstration is drawn, and since the regress must end in immediate truths, those truths must be indemonstrable.) Such, then, is our doctrine, and in addition we maintain that besides scientific knowledge there is its originative source which enables us to recognize the definitions.
 
 .. _bekker-73a:
-
-.. folio:: Bekker 73a
 
 Now demonstration must be based on premisses prior to and better known than the conclusion; and the same things cannot simultaneously be both prior and posterior to one another: so circular demonstration is clearly not possible in the unqualified sense of 'demonstration', but only possible if 'demonstration' be extended to include that other method of argument which rests on a distinction between truths prior to us and truths without qualification prior, i.e. the method by which induction produces knowledge. But if we accept this extension of its meaning, our definition of unqualified knowledge will prove faulty; for there seem to be two kinds of it. Perhaps, however, the second form of demonstration, that which proceeds from truths better known to us, is not demonstration in the unqualified sense of the term.
 

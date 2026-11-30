@@ -49,3 +49,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_I, I, p. 233): ``Phys. III. 5, 204 a 34``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`R. P. Hardie <hardie>` & :person:`R. K. Gaye <gaye>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``204a8–206a8``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``204a8–206a8``.

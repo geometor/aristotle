@@ -40,3 +40,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
 
 No external sister-corpus citations fall directly within this chapter span.
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`J. A. Smith <smith-ja>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``430a10–430a25``.
+- **Greek Track**: :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831/1837 <bekker:1831>`) · Bekker ``430a10–430a25``.

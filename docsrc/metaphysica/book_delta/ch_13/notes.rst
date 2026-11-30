@@ -57,3 +57,8 @@ IV. Sister-Corpus Citations Indexed in This Chapter
      - ``euclid``
      - **euclid** (volume_II, VII, p. 280): ``Metaph. 1020 a 13``; **euclid** (volume_III, XI, p. 262): ``Metaph. 1020 a 13, 11``
 
+V. Textual Provenance
+---------------------
+
+- **English Track**: Oxford Translation by :person:`W. D. Ross <ross>` (:cite:`Clarendon Press, 1908–1952 <oxford:works:1908>`) · Bekker ``1020a7–1020a32``.
+- **Greek Track**: :person:`W. D. Ross <ross>` (:cite:`Metaphysics, 1924 <ross:metaphysics:1924>`) and :person:`Immanuel Bekker <bekker>` (:cite:`Aristotelis Opera, 1831 <bekker:1831>`) · Bekker ``1020a7–1020a32``.

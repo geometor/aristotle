@@ -11,7 +11,7 @@
 :year_label: ca. 350 BCE
 :edition_year: 1831
 :book_theme: classical-serif
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Seventeen foundational chapters across two books on deductive mathematical science (episteme), definitions, hypotheses, postulates, axioms, and the intuitive grasp of first principles (nous).
 :kicker: Primary Edition · 2 Books · 17 Chapters · 4 Tracks
 :description: Aristotle's foundational treatise on demonstrative science (epistēmē): the distinction between hypotheses, postulates.
@@ -60,3 +60,4 @@ Posterior Analytics
    :caption: Title Pages
 
    title-el
+   summary

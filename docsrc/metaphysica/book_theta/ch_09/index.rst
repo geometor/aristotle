@@ -4,6 +4,7 @@
 :title: Constructive Actuality (Energeia) in Geometrical Discovery: Triangle 2R & Semicircle Angle (1051a21–33)
 :canonical_id: Metaph. Θ.9 (1051a4)
 :folio: Bekker 1051a
+:folios: Bekker 1051a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c3:
@@ -11,14 +12,10 @@
 Metaphysics Θ (IX).9 — Constructive Actuality (Energeia) in Geometrical Discovery: Triangle 2R & Semicircle Angle (1051a21–33) (1051a4–1051a33)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
-*Oxford Translation by W. D. Ross · Bekker 1051a4–1051a33*
-
 .. _bekker-1051a:
 .. _bekker-1051a24:
 .. _bekker-1051a26:
 .. _bekker-1051a32:
-
-.. folio:: Bekker 1051a
 
 "That the actuality is also better and more valuable than the good potency is evident from the following argument. Everything of which we say that it can do something, is alike capable of contraries, e.g. that of which we say that it can be well is the same as that which can be ill, and has both potencies at once; for the same potency is a potency of health and illness, of rest and motion, of building and throwing down, of being built and being thrown down. The capacity for contraries, then, is present at the same time; but contraries cannot be present at the same time, and the actualities also cannot be present at the same time, e.g. health and illness. Therefore, while the good must be one of them, the capacity is both alike, or neither; the actuality, then, is better. Also in the case of bad things the end or actuality must be worse than the potency; for that which 'can' is both contraries alike. Clearly, then, the bad does not exist apart from bad things; for the bad is in its nature posterior to the potency. And therefore we may also say that in the things which are from the beginning, i.e. in eternal things, there is nothing bad, nothing defective, nothing perverted (for perversion is something bad).
 
