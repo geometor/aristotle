@@ -44,4 +44,4 @@
 Κριτικὸς Μηχανισμός
 -------------------
 
-:doc:`/concordance` · :doc:`/people/index` · :doc:`/glossary` · :doc:`/bibliography/index`
+:doc:`/concordance/index` · :doc:`/people/index` · :doc:`/glossary` · :doc:`/bibliography/index`

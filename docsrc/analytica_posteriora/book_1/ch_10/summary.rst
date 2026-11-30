@@ -43,4 +43,4 @@ Chapter Conspectus
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 
-This chapter encompasses **7 distinct Bekker loci** cited across ``geometor/euclid``, ``geometor/hoenen``, and ``geometor/pacioli``. See the companion :doc:`Critical Notes & Dual Commentary <notes>` and the master :doc:`Bekker Concordance </concordance>` for full folio and page back-references.
+This chapter encompasses **7 distinct Bekker loci** cited across ``geometor/euclid``, ``geometor/hoenen``, and ``geometor/pacioli``. See the companion :doc:`Critical Notes & Dual Commentary <notes>` and the master :doc:`Bekker Concordance </concordance/index>` for full folio and page back-references.
