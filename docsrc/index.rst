@@ -95,7 +95,7 @@ Reference & Project
 
       * :doc:`Bekker Concordance <concordance>` — 199 Bekker loci and 246 cross-corpus citations across GEOMETOR
       * :doc:`Glossary <glossary>` — 36-term Greek, Scholastic Latin, and geometric lexicon
-      * :doc:`People <people/index>` & :doc:`Bibliography <bibliography>` — Biographical profiles and authoritative Oxford/Bekker editions
+      * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and authoritative Oxford/Bekker editions
 
    .. container:: home-col
 
@@ -118,7 +118,7 @@ Reference & Project
    concordance
    glossary
    people/index
-   bibliography
+   bibliography/index
    usage/index
    about/index
    log/index

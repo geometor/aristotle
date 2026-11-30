@@ -955,3 +955,73 @@ Ethica Nicomachea (Nicomachean Ethics)
      - X.8
      - *External corpus locus*
      - **euclid** (volume_I, I, p. 167): ``Eth. Nic. X. 8, 1178 a 25``
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-heath-euclid-1926:
+
+* **Heath, Sir Thomas Little — The Thirteen Books of Euclid's Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926)** (ca. 300 BCE)
+  Heath, Sir Thomas Little — The Thirteen Books of Euclid's Elements, 2nd ed., 3 vols. (Cambridge University Press, 1926) [geometor/euclid] - Citation Key: heath:euclid:1926 | Locus: Vols. I–III - Significance…
+
+.. _cite-hoenen-noetica-1952:
+
+* **Hoenen, Petrus Hubertus Jacobus, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis, Analecta Gregoriana Vol. 56** (1952)
+  Hoenen, Petrus Hubertus Jacobus, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis, Analecta Gregoriana Vol. 56 (Rome: Pontificia Universitas Gregoriana, 1952) [geometor/hoenen] - Citation Key…
+
+.. _cite-pacioli-divina-1509:
+
+* **Pacioli, Fra Luca, O.F.M. — De Divina Proportione (Venice: Paganino Paganini, 1509) [geometor/pacioli]** (1509)
+  Pacioli, Fra Luca, O.F.M. — De Divina Proportione (Venice: Paganino Paganini, 1509) [geometor/pacioli] - Citation Key: pacioli:divina:1509 | Locus: Compendio Cap. I–V & Architectura - Significance: Renaissance…
+
+.. _cite-euclid-elements:
+
+* **Euclid of Alexandria — Elements (Στοιχεῖα, ed. J. L. Heiberg, Leipzig, 1883–1888)** (ca. 300 BCE)
+  Euclid of Alexandria — Elements (Στοιχεῖα, ed. J. L. Heiberg, Leipzig, 1883–1888) - Citation Key: euclid:elements | Locus: Books I–XIII - Significance: The canonical Greek synthesis of definitions, postulates…
+
+.. _cite-euclid-i-29:
+
+* **Euclid of Alexandria — Elements, Book I, Postulate 5 & Proposition 29 (Theory of Parallels)** (ca. 300 BCE)
+  Euclid of Alexandria — Elements, Book I, Postulate 5 & Proposition 29 (Theory of Parallels) - Citation Key: euclid:I.29 | Locus: Post. 5; I.27–29 - Significance: Euclid's resolution of the circularity in…
+
+.. _cite-euclid-i-32:
+
+* **Euclid of Alexandria — Elements, Book I, Proposition 32 (Interior Angles of a Triangle = 2R)** (ca. 300 BCE)
+  Euclid of Alexandria — Elements, Book I, Proposition 32 (Interior Angles of a Triangle = 2R) - Citation Key: euclid:I.32 | Locus: I.32 - Significance: Proved via the parallel through the vertex; cited in…
+
+.. _cite-euclid-iii-31:
+
+* **Euclid of Alexandria — Elements, Book III, Proposition 31 (Angle in a Semicircle is Right)** (ca. 300 BCE)
+  Euclid of Alexandria — Elements, Book III, Proposition 31 (Angle in a Semicircle is Right) - Citation Key: euclid:III.31 | Locus: III.31 - Significance: Proved in Metaphysics Θ.9 (1051a26–29) and Posterior…
+
+.. _cite-euclid-x-2:
+
+* **Euclid of Alexandria / Theaetetus — Elements, Book X, Propositions 2–3 (Anthyphairetic Criterion of Incommensurability)** (ca. 300 BCE)
+  Euclid of Alexandria / Theaetetus — Elements, Book X, Propositions 2–3 (Anthyphairetic Criterion of Incommensurability) - Citation Key: euclid:X.2 | Locus: X.2–3 - Significance: Geometric preservation of…
+
+.. _cite-proclus-in-euclidem:
+
+* **Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii (ed. G. Friedlein, Leipzig, 1873)** (ca. 450 CE)
+  Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii (ed. G. Friedlein, Leipzig, 1873) - Citation Key: proclus:in-euclidem | Locus: pp. 48–84, 178–207 - Significance: Preserves the Eudemian…
+
+.. _cite-aquinas-in-anal-post:
+
+* ****Thomas Aquinas, St., O.P. — Expositio Libri Posteriorum Analyticorum (Leonine ed., Vol. I*2, Rome,** (1270)
+  **Thomas Aquinas, St., O.P. — Expositio Libri Posteriorum Analyticorum (Leonine ed., Vol. I*2, Rome, 1989) - Citation Key: aquinas:in-anal-post | Locus: Lib. I–II - Significance**: Scholastic exposition of…
+
+.. _cite-aquinas-in-boeth-trin:
+
+* **Thomas Aquinas, St., O.P. — Super Boethium De Trinitate (Leonine ed., Vol. L, Rome, 1992)** (1270)
+  Thomas Aquinas, St., O.P. — Super Boethium De Trinitate (Leonine ed., Vol. L, Rome, 1992) - Citation Key: aquinas:in-boeth-trin | Locus: qq. 5–6 - Significance: Locus classicus on the three degrees of…
+
+.. _cite-averroes-in-metaph:
+
+* **Averroes (Ibn Rushd) — Aristotelis Metaphysicorum Libri XIIII cum Averrois Cordubensis in eosdem Commentariis (Venice: Junta** (1562)
+  Averroes (Ibn Rushd) — Aristotelis Metaphysicorum Libri XIIII cum Averrois Cordubensis in eosdem Commentariis (Venice: Junta, 1562) - Citation Key: averroes:in-metaph | Locus: Lib. II, comm. 14–16…
+
+.. _cite-hilbert-grundlagen-1899:
+
+* **Hilbert, David — Grundlagen der Geometrie (Leipzig: Teubner, 1899)** (1899)
+  Hilbert, David — Grundlagen der Geometrie (Leipzig: Teubner, 1899) - Citation Key: hilbert:grundlagen:1899 | Locus: Chs. I–II - Significance: Modern formalist axiomatization contrasted with Aristotelian…
