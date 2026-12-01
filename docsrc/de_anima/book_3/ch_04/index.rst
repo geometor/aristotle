@@ -6,6 +6,7 @@
 :folio: Bekker 429a
 :folios: Bekker 429a, Bekker 429b, Bekker 430a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes the receptive intellect (nous) as unmixed and potentially all intelligible forms, contrasting the essence of flesh with the essence of straightness abstracted from continuous magnitude.
 
 .. _liber-4-de-anima-phantasia-en-c2:
 

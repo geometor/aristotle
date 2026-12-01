@@ -6,6 +6,7 @@
 :folio: Bekker 430a
 :folios: Bekker 430a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Introduces the active intellect (nous poietikos), likened to light that renders potential intelligibles actually intelligible, grounding the abstraction of mathematical truth.
 
 .. _liber-4-de-anima-phantasia-en-c3:
 

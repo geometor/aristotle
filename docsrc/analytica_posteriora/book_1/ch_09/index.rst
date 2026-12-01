@@ -6,6 +6,7 @@
 :folio: Bekker 75b
 :folios: Bekker 75b, Bekker 76a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Shows that genuine demonstration requires proper principles belonging to the subject-genus itself, excluding pseudo-proofs such as Bryson's quadrature of the circle from unappropriated commonalities.
 
 .. _liber-1a-apodeixis-en-c9:
 

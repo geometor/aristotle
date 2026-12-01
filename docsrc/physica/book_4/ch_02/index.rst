@@ -6,6 +6,7 @@
 :folio: Bekker 209a
 :folios: Bekker 209a, Bekker 209b, Bekker 210a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Distinguishes place from both the form and the matter of a body, separating movable physical shapes from the immobile spatial vessel that contains them.
 
 .. _liber-3b-topos-continuum-dimensio-en-c2:
 

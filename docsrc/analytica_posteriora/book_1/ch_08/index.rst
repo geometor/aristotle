@@ -6,6 +6,7 @@
 :folio: Bekker 75b
 :folios: Bekker 75b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes that strict demonstration yields eternal, universal conclusions rather than perishable particulars, clarifying how recurring phenomena admit scientific proof.
 
 .. _liber-1a-apodeixis-en-c8:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 85a
 :folios: Bekker 85a, Bekker 85b, Bekker 86a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves the superiority of commensurate universal demonstration over particular proof, attesting the generalized theorem that the exterior angles of any convex polygon equal four right angles.
 
 .. _liber-1b-universale-et-nous:
 .. _liber-1b-universale-et-nous-en:

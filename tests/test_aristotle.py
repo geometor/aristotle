@@ -210,7 +210,14 @@ def test_apparatus_roles_resolve_across_docsrc() -> None:
     persons_anchors = set()
     for p in sorted((REPO_ROOT / "docsrc" / "people").glob("*.rst")):
         persons_anchors.update(_ANCHOR_DEF_RE.findall(p.read_text(encoding="utf-8")))
-    bib_anchors = set(_ANCHOR_DEF_RE.findall((REPO_ROOT / "docsrc" / "bibliography.rst").read_text(encoding="utf-8")))
+    bib_anchors: set[str] = set()
+    for app_dir in ("bibliography", "sources", "concordance"):
+        dpath = REPO_ROOT / "docsrc" / app_dir
+        if dpath.is_dir():
+            for p in sorted(dpath.glob("*.rst")):
+                bib_anchors.update(_ANCHOR_DEF_RE.findall(p.read_text(encoding="utf-8")))
+    if not bib_anchors and (REPO_ROOT / "docsrc" / "bibliography.rst").is_file():
+        bib_anchors = set(_ANCHOR_DEF_RE.findall((REPO_ROOT / "docsrc" / "bibliography.rst").read_text(encoding="utf-8")))
 
     glossary_slugs = {apparatus_slug(k) for k in GLOSSARY_DATA}
     person_slugs = {apparatus_slug(k) for k in PERSONS_DATA}

@@ -6,6 +6,7 @@
 :folio: Bekker 41b
 :folios: Bekker 41b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes that every syllogism requires a universal premise, preserving a remarkable pre-Euclidean proof of the isosceles base-angle theorem using mixed curvilinear segment angles.
 
 .. _liber-2a-quantitas-et-syllogismus-en-c4:
 

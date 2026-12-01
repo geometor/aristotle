@@ -6,6 +6,7 @@
 :folio: Bekker 210a
 :folios: Bekker 210a, Bekker 210b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes the eight senses in which one thing can be 'in' another and refutes Zeno's regress asking what place itself is located in.
 
 .. _liber-3b-topos-continuum-dimensio-en-c3:
 

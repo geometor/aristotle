@@ -6,6 +6,7 @@
 :folio: Bekker 206a
 :folios: Bekker 206a, Bekker 206b, Bekker 207a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes the doctrine of the potential infinite (dynamei apeiron): infinity exists never as a completed whole, but as an endless process of division in magnitudes and succession in numbers.
 
 .. _liber-3a-mathematicus-et-infinitum-en-c4:
 

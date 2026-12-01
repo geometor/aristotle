@@ -6,6 +6,7 @@
 :folio: Bekker 25b
 :folios: Bekker 25b, Bekker 26a, Bekker 26b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Introduces the first syllogistic figure and universal affirmative demonstration, setting the logical template for deductive chaining in mathematical proof.
 
 .. _liber-2a-quantitas-et-syllogismus-en-c2:
 

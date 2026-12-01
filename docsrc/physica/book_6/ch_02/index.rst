@@ -6,6 +6,7 @@
 :folio: Bekker 232a
 :folios: Bekker 232a, Bekker 232b, Bekker 233a, Bekker 233b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves the strict structural isomorphism between the infinite divisibility of spatial magnitude, motion, and time, refuting kinematic atomism.
 
 .. _liber-3b-topos-continuum-dimensio-en-c7:
 

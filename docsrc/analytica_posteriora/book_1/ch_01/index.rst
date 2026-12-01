@@ -6,6 +6,7 @@
 :folio: Bekker 71a
 :folios: Bekker 71a, Bekker 71b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Opens the theory of demonstrative science by distinguishing twofold pre-existent knowledge—that a primary subject exists and what a term signifies—resolving Plato's Meno paradox through the triangle in a semicircle.
 
 .. _liber-1a-apodeixis:
 .. _liber-1a-apodeixis-en:

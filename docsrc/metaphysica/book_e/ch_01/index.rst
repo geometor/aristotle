@@ -6,6 +6,7 @@
 :folio: Bekker 1025b
 :folios: Bekker 1025b, Bekker 1026a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Divides theoretical philosophy into physics, mathematics, and theology according to separability and mobility, situating mathematics as the science of immobile objects inseparable from matter.
 
 .. _liber-5a-scientiae-et-quantitas-en-c4:
 

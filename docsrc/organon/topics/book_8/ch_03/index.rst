@@ -6,6 +6,7 @@
 :folio: Bekker 158a
 :folios: Bekker 158a, Bekker 158b, Bekker 159a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Illustrates how well-chosen definitions unlock mathematical proof, preserving Theaetetus's pre-Eudoxian definition of equal ratios by identical reciprocal subtraction (antanairesis).
 
 .. _liber-2b-topica-definitiones-en-c2:
 

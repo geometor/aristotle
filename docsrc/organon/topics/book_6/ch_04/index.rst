@@ -6,6 +6,7 @@
 :folio: Bekker 141a
 :folios: Bekker 141a, Bekker 141b, Bekker 142a, Bekker 142b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Sets out the canons of strict scientific definition through prior and more intelligible terms, contrasting natural definitions with the geometric hierarchy from solid to surface, line, and point.
 
 .. _liber-2b-topica-definitiones:
 .. _liber-2b-topica-definitiones-en:

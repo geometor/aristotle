@@ -6,6 +6,7 @@
 :folio: Bekker 87b
 :folios: Bekker 87b, Bekker 88a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that sense-perception alone never yields scientific demonstration—even seeing a glass pierced by light or a triangle drawn requires grasping the universal causal reason why.
 
 .. _liber-1b-universale-et-nous-en-c3:
 
