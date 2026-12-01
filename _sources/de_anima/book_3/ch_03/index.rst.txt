@@ -6,6 +6,7 @@
 :folio: Bekker 427a
 :folios: Bekker 427a, Bekker 427b, Bekker 428a, Bekker 428b, Bekker 429a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Distinguishes imagination (phantasia) from sensation, opinion, and intellection as a motion preserved from sense-perception capable of holding spatial figures apart from external objects.
 
 .. _liber-4-de-anima-phantasia:
 .. _liber-4-de-anima-phantasia-en:

@@ -6,6 +6,7 @@
 :folio: Bekker 74b
 :folios: Bekker 74b, Bekker 75a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that demonstrative knowledge must rest on necessary, per se basic truths whose middle terms are essential causes rather than contingent signs.
 
 .. _liber-1a-apodeixis-en-c6:
 

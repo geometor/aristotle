@@ -6,6 +6,7 @@
 :folio: Bekker 208a
 :folios: Bekker 208a, Bekker 208b, Bekker 209a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Opens the inquiry into place (topos) through local motion and geometric orientation, testing whether place is extension, form, matter, or boundary.
 
 .. _liber-3b-topos-continuum-dimensio:
 .. _liber-3b-topos-continuum-dimensio-en:

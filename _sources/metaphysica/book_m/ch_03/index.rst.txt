@@ -6,6 +6,7 @@
 :folio: Bekker 1077b
 :folios: Bekker 1077b, Bekker 1078a, Bekker 1078b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Delivers Aristotle's positive philosophy of mathematics: considering magnitudes apart from sensible motion entails no falsehood, and mathematics pre-eminently reveals order, symmetry, and definiteness.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c6:
 

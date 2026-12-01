@@ -6,6 +6,7 @@
 :folio: Bekker 231a
 :folios: Bekker 231a, Bekker 231b, Bekker 232a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Presents the foundational demonstration that no continuum—line, time, or motion—can be composed of indivisible points, establishing that every continuum divides solely into further divisibles.
 
 .. _liber-3b-topos-continuum-dimensio-en-c6:
 

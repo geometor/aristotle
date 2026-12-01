@@ -6,6 +6,7 @@
 :folio: Bekker 40b
 :folios: Bekker 40b, Bekker 41a, Bekker 41b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates that all syllogisms reduce to the first figure and cites the incommensurability of the square's diagonal as the canonical proof by reductio ad absurdum (odd equals even).
 
 .. _liber-2a-quantitas-et-syllogismus-en-c3:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 431a
 :folios: Bekker 431a, Bekker 431b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes that the thinking soul never thinks without an imaginative presentation (phantasma), explaining how the mind considers mathematical objects abstracted from sensible matter.
 
 .. _liber-4-de-anima-phantasia-en-c5:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 99b
 :folios: Bekker 99b, Bekker 100a, Bekker 100b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Crowns the Posterior Analytics by tracing how first indemonstrable principles arise from perception, memory, and experience through induction (epagoge) until intuitive intellect (nous) grasps them.
 
 .. _liber-1b-universale-et-nous-en-c4:
 

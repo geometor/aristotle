@@ -6,6 +6,7 @@
 :folio: Bekker 204a
 :folios: Bekker 204a, Bekker 204b, Bekker 205a, Bekker 205b, Bekker 206a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Refutes the existence of an actual infinite sensible body through physical and spatial arguments, preparing the distinction between actual and potential infinity.
 
 .. _liber-3a-mathematicus-et-infinitum-en-c3:
 

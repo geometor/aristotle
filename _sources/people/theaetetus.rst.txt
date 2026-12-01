@@ -11,4 +11,4 @@ Theaetetus of Athens
 
 **Academic Geometer of Irrationals & the Five Regular Solids**
 
-Classified quadratic irrational magnitudes through anthyphairesis (Topics VIII.3, 158b29–35; Elements Book X) and completed the construction of the five cosmic polyhedra (Elements Book XIII).
+Classified quadratic irrational magnitudes through anthyphairesis (Topics VIII.3, 158b29–35; :ref:`Elements Book X <euclid:book-x>`) and completed the construction of the five cosmic polyhedra (:ref:`Elements Book XIII <euclid:book-xiii>`).

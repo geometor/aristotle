@@ -6,6 +6,7 @@
 :folio: Bekker 202b
 :folios: Bekker 202b, Bekker 203a, Bekker 203b, Bekker 204a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Surveys pre-Socratic and Pythagorean doctrines of the infinite (apeiron), enumerating the five classical reasons—including endless mathematical division and magnitude—that compel inquiry into infinity.
 
 .. _liber-3a-mathematicus-et-infinitum-en-c2:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 1015b
 :folios: Bekker 1015b, Bekker 1016a, Bekker 1016b, Bekker 1017a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defines unity and continuity in the philosophical lexicon, ordering dimensional indivisibility from the positionless arithmetic unit through the geometric point, line, surface, and three-dimensional solid.
 
 .. _liber-5a-scientiae-et-quantitas-en-c2:
 

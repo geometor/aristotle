@@ -6,6 +6,7 @@
 :folio: Bekker 1036a
 :folios: Bekker 1036a, Bekker 1036b, Bekker 1037a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Refutes Pythagorean and Platonic reductions of all physical definitions to pure form or number, clarifying how mathematical species abstract from sensible matter while retaining continuous extension.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c2:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 73a
 :folios: Bekker 73a, Bekker 73b, Bekker 74a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defines universal predication (kata pantos), essential predication (kath' hauto), and commensurate universality (katholou), distinguishing intrinsic geometric properties from accidental attributes.
 
 .. _liber-1a-apodeixis-en-c4:
 

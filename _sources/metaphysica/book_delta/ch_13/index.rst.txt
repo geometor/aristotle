@@ -6,6 +6,7 @@
 :folio: Bekker 1020a
 :folios: Bekker 1020a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defines quantity (poson) as that divisible into constituent parts, bifurcating mathematical reality into countable discrete multitude (number) and measurable continuous magnitude (line, surface, body).
 
 .. _liber-5a-scientiae-et-quantitas-en-c3:
 

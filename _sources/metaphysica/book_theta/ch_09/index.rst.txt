@@ -6,6 +6,7 @@
 :folio: Bekker 1051a
 :folios: Bekker 1051a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves the priority of actuality over potency and explains geometric discovery: theorems hidden in potency become immediately manifest to intellect once auxiliary lines divide figures in act.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c3:
 

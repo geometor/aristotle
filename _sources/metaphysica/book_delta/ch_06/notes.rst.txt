@@ -31,7 +31,7 @@ III. Locus-by-Locus Philological & Geometrical Notes
 
 **997b35–998a6 — Protagoras's Tangent to the Circle**
 
-Euclid III.16 proves rigorously that no straight line can enter the space between a circle's tangent and its circumference, vindicating ideal geometric continuity against Protagoras's sensory ruler.
+:ref:`Euclid III.16 <euclid:iii.16>` proves rigorously that no straight line can enter the space between a circle's tangent and its circumference, vindicating ideal geometric continuity against Protagoras's sensory ruler.
 
 IV. Sister-Corpus Citations Indexed in This Chapter
 ---------------------------------------------------

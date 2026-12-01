@@ -6,6 +6,7 @@
 :folio: Bekker 210b
 :folios: Bekker 210b, Bekker 211a, Bekker 211b, Bekker 212a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Derives the canonical definition of place as the innermost motionless boundary of the containing body, rejecting self-subsistent three-dimensional interval apart from body.
 
 .. _liber-3b-topos-continuum-dimensio-en-c4:
 

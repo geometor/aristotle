@@ -6,6 +6,7 @@
 :folio: Bekker 77a
 :folios: Bekker 77a, Bekker 77b, Bekker 78a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demarcates authentic scientific questions and geometric fallacies from non-geometrical errors, illustrating proper counter-arguments and visual intellectual apprehension in geometry.
 
 .. _liber-1a-apodeixis-en-c12:
 

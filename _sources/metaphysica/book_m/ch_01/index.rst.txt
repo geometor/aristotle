@@ -6,6 +6,7 @@
 :folio: Bekker 1076a
 :folios: Bekker 1076a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Opens the critical investigation into the ontological status of mathematical objects, posing whether numbers, lines, and figures exist separately as Platonic intermediates or reside within sensible things.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c4:
 

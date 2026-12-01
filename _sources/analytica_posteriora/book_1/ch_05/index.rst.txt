@@ -6,6 +6,7 @@
 :folio: Bekker 74a
 :folios: Bekker 74a, Bekker 74b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Diagnoses errors in assuming a proof is commensurately universal, citing the triangle angle-sum theorem and Eudoxus's general alternating proportion valid across lines, numbers, solids, and times.
 
 .. _liber-1a-apodeixis-en-c5:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 212a
 :folios: Bekker 212a, Bekker 212b, Bekker 213a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Resolves remaining aporiai of place, showing how the outermost sphere of the cosmos has place accidentally through its parts while grounding locomotion in immobile containment.
 
 .. _liber-3b-topos-continuum-dimensio-en-c5:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 75a
 :folios: Bekker 75a, Bekker 75b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Formulates the prohibition against genus-crossing (metabasis eis allo genos), explaining why arithmetic cannot prove theorems of continuous geometric magnitude except under formal subalternation.
 
 .. _liber-1a-apodeixis-en-c7:
 

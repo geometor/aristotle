@@ -67,7 +67,7 @@ Not probabilistic enumeration, but the genetic process by which sense-perception
 - **Rendering**: Axiom / Common Notion
 - **Primary Bekker Loci**: ``Anal. Post. I.2, 72a16–17; I.10, 76a37–b2; Metaph. B.2, 996b26–33``
 
-An immediate principle that anyone who is going to learn anything must grasp of himself—prototypically the quantitative axiom 'if equals be subtracted from equals, the remainders are equal' (Euclid C.N. 3).
+An immediate principle that anyone who is going to learn anything must grasp of himself—prototypically the quantitative axiom 'if equals be subtracted from equals, the remainders are equal' (:ref:`Euclid C.N. 3 <euclid:i.cn.3>`).
 
 .. _term-aitema:
 
@@ -254,7 +254,7 @@ Quantity countable into discontinuous parts; when limited and measured by the un
 - **Rendering**: Reciprocal subtraction (anthyphairesis)
 - **Primary Bekker Loci**: ``Topics VIII.3, 158b29–35``
 
-The pre-Eudoxian definition of equality of ratios (preserved in Euclid Elements X.2–3): two magnitudes have the same ratio as two others when they undergo the exact same sequence of reciprocal subtractions.
+The pre-Eudoxian definition of equality of ratios (preserved in :ref:`Euclid Elements X.2 <euclid:x.2>`–:ref:`3 <euclid:x.3>`): two magnitudes have the same ratio as two others when they undergo the exact same sequence of reciprocal subtractions.
 
 .. _term-asymmetron:
 
