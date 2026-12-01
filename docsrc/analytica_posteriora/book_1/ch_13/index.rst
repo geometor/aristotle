@@ -6,6 +6,7 @@
 :folio: Bekker 78a
 :folios: Bekker 78a, Bekker 78b, Bekker 79a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Distinguishes knowledge of the fact (to hoti) from knowledge of the reasoned causal fact (to dioti), mapping the hierarchy between pure mathematical sciences and subordinate mixed sciences like optics and harmonics.
 
 .. _liber-1a-apodeixis-en-c13:
 

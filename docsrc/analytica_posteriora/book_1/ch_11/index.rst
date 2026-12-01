@@ -6,6 +6,7 @@
 :folio: Bekker 77a
 :folios: Bekker 77a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Clarifies how common axioms such as the law of non-contradiction and excluded middle govern all sciences without entering as explicit premisses, while remaining dialectically universal.
 
 .. _liber-1a-apodeixis-en-c11:
 

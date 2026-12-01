@@ -6,6 +6,7 @@
 :folio: Bekker 193b
 :folios: Bekker 193b, Bekker 194a, Bekker 194b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demarcates the mathematician from the physicist: although both study points, lines, surfaces, and volumes of bodies, the mathematician separates them in thought without falsehood.
 
 .. _liber-3a-mathematicus-et-infinitum:
 .. _liber-3a-mathematicus-et-infinitum-en:

@@ -6,6 +6,7 @@
 :folio: Bekker 1076a
 :folios: Bekker 1076a, Bekker 1076b, Bekker 1077a, Bekker 1077b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Refutes the thesis that mathematical solids, surfaces, and lines exist either as separate substances apart from sensibles or as co-located substances inside sensible bodies.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en-c5:
 

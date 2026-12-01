@@ -6,6 +6,7 @@
 :folio: Bekker 268a
 :folios: Bekker 268a, Bekker 268b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Opens On the Heavens with the dimensional taxonomy of continuous magnitude—line, surface, and three-dimensional body—arguing that three dimensions exhaust complete spatial magnitude.
 
 .. _liber-3b-topos-continuum-dimensio-en-c9:
 

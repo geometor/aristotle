@@ -6,6 +6,7 @@
 :folio: Bekker 1034b
 :folios: Bekker 1034b, Bekker 1035a, Bekker 1035b, Bekker 1036a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Distinguishes parts of the formal definition from parts of matter through bronze and mathematical circles, introducing intelligible matter (hyle noete) to explain congruent mathematical individuals.
 
 .. _liber-5b-hyle-noete-energeia-pulchritudo:
 .. _liber-5b-hyle-noete-energeia-pulchritudo-en:

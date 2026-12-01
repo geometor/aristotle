@@ -33,7 +33,7 @@ III. Locus-by-Locus Philological & Geometrical Notes
 
 **65a4–9 — The Genesis of Euclid's Fifth Postulate**
 
-Aristotle's diagnosis of circular parallel proofs (`λανθάνουσι γὰρ αὐτοὶ ἑαυτοὺς τοιαῦτα λαμβάνοντες ἃ οὐχ οἷόν τε ἀποδεῖξαι μὴ οὐσῶν τῶν παραλλήλων`) is our single most important witness to why Euclid elevated Postulate 5 into an explicit unproved constructive/geometric postulate.
+Aristotle's diagnosis of circular parallel proofs (`λανθάνουσι γὰρ αὐτοὶ ἑαυτοὺς τοιαῦτα λαμβάνοντες ἃ οὐχ οἷόν τε ἀποδεῖξαι μὴ οὐσῶν τῶν παραλλήλων`) is our single most important witness to why Euclid elevated :ref:`Postulate 5 <euclid:i.post.5>` into an explicit unproved constructive/geometric postulate.
 
 IV. Sister-Corpus Citations Indexed in This Chapter
 ---------------------------------------------------

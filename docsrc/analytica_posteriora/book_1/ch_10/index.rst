@@ -6,6 +6,7 @@
 :folio: Bekker 76a
 :folios: Bekker 76a, Bekker 76b, Bekker 77a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Presents the canonical tripartite architecture of every demonstrative science—subject-genus, common axioms, and proper attributes—and explains why geometers do not argue from imperfect drawn lines.
 
 .. _liber-1a-apodeixis-en-c10:
 

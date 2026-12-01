@@ -6,6 +6,7 @@
 :folio: Bekker 71b
 :folios: Bekker 71b, Bekker 72a, Bekker 72b
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defines unqualified scientific knowledge (episteme) and demonstration (apodeixis) from true, primary, immediate, causal premisses, classifying immediate principles into axioms, hypotheses, and definitions.
 
 .. _liber-1a-apodeixis-en-c2:
 

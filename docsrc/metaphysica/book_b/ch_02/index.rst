@@ -6,6 +6,7 @@
 :folio: Bekker 996a
 :folios: Bekker 996a, Bekker 996b, Bekker 997a, Bekker 997b, Bekker 998a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Develops the foundational aporiai concerning axioms and mathematical objects, testing whether first philosophy studies common axioms and challenging Protagoras's empiricist objection to circle-tangent contact.
 
 .. _liber-5a-scientiae-et-quantitas:
 .. _liber-5a-scientiae-et-quantitas-en:

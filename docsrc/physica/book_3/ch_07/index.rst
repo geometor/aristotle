@@ -6,6 +6,7 @@
 :folio: Bekker 207a
 :folios: Bekker 207a, Bekker 207b, Bekker 208a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Reconciles the potential infinite with mathematical practice, showing that geometers require only the ability to take a finite segment as large or small as needed rather than an actually infinite line.
 
 .. _liber-3a-mathematicus-et-infinitum-en-c5:
 

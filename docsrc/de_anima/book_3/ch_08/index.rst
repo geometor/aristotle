@@ -6,6 +6,7 @@
 :folio: Bekker 431b
 :folios: Bekker 431b, Bekker 432a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Synthesizes cognitive psychology by calling the soul intentionally all things, the hand the instrument of instruments, and the intellect the form of forms grasping universals in spatial images.
 
 .. _liber-4-de-anima-phantasia-en-c6:
 

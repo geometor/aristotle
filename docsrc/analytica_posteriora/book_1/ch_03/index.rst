@@ -6,6 +6,7 @@
 :folio: Bekker 72b
 :folios: Bekker 72b, Bekker 73a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Refutes both infinite regress and circular demonstration, proving that scientific knowledge must terminate in indemonstrable first principles grasped non-demonstratively.
 
 .. _liber-1a-apodeixis-en-c3:
 

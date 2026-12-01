@@ -6,6 +6,7 @@
 :folio: Bekker 430a
 :folios: Bekker 430a, Bekker 430b, Bekker 431a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Investigates how intellect thinks indivisible units, lengths, points, and essences, distinguishing indivisibility in species from quantitative indivisibility in the continuum.
 
 .. _liber-4-de-anima-phantasia-en-c4:
 

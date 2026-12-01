@@ -6,6 +6,7 @@
 :folio: Bekker 64b
 :folios: Bekker 64b, Bekker 65a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes the fallacy of begging the question (petitio principii), preserving antiquity's earliest diagnosis of circular attempts to prove the theory of parallel lines.
 
 .. _liber-2a-quantitas-et-syllogismus-en-c5:
 

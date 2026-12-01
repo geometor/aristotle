@@ -6,6 +6,7 @@
 :folio: Bekker 239b
 :folios: Bekker 239b, Bekker 240a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Dismantles Zeno's four paradoxes of motion—Dichotomy, Achilles, Arrow, and Stadium—by separating finite potentially divisible intervals from completed actual infinities.
 
 .. _liber-3b-topos-continuum-dimensio-en-c8:
 

@@ -6,6 +6,7 @@
 :folio: Bekker 87a
 :folios: Bekker 87a
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes the hierarchy of scientific exactitude (akribeia): arithmetic is more exact and prior to geometry because the monad lacks spatial position whereas the geometric point adds position.
 
 .. _liber-1b-universale-et-nous-en-c2:
 
