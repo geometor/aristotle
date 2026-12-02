@@ -7643,27 +7643,50 @@
         "physica-title-el"
       ]
     },
-    "sources/alexander-in-metaph": {
-      "id": "sources/alexander-in-metaph",
-      "docname": "sources/alexander-in-metaph",
+    "sources/analytica_posteriora/index": {
+      "id": "sources/analytica_posteriora/index",
+      "docname": "sources/analytica_posteriora/index",
       "type": "source_record",
-      "title": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
-      "url": "https://geometor.github.io/aristotle/sources/alexander-in-metaph.html",
+      "title": "Posterior Analytics — Sources & Build",
+      "url": "https://geometor.github.io/aristotle/sources/analytica_posteriora/",
       "kicker": "GEOMETOR • aristotle",
-      "description": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891) - Citation Key: alexander:in-metaph | Locus: CAG I - Significance: Classical Peripatetic commentary on…",
+      "description": "Aristotle’s foundational treatise on demonstrative science (epistēmē): the distinction between hypotheses, postulates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
-      "image_alt": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
+      "image_alt": "Posterior Analytics — Sources & Build",
       "facets": {
-        "year": "1891",
-        "year_sort": 1891,
-        "year_display": "1891"
-      },
-      "bib": {
-        "citation_key": "alexander_in_metaph"
+        "author": "Aristotle of Stagira",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
       },
       "labels": [
-        "cite-alexander-in-metaph"
+        "sources-analytica-posteriora"
+      ]
+    },
+    "sources/analytica_posteriora/philoponus-in-anal-post": {
+      "id": "sources/analytica_posteriora/philoponus-in-anal-post",
+      "docname": "sources/analytica_posteriora/philoponus-in-anal-post",
+      "type": "source_record",
+      "title": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
+      "url": "https://geometor.github.io/aristotle/sources/analytica_posteriora/philoponus-in-anal-post.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909) - Citation Key: philoponus:in-anal-post | Locus: CAG XIII.2–3 - Significance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
+      "facets": {
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905",
+        "edition_year": "1909"
+      },
+      "bib": {
+        "citation_key": "philoponus_in_anal_post"
+      },
+      "labels": [
+        "cite-philoponus-in-anal-post"
       ]
     },
     "sources/bekker-1831": {
@@ -7713,6 +7736,28 @@
         "cite-bonitz-index-1870"
       ]
     },
+    "sources/de_anima/index": {
+      "id": "sources/de_anima/index",
+      "docname": "sources/de_anima/index",
+      "type": "source_record",
+      "title": "On the Soul — Sources & Build",
+      "url": "https://geometor.github.io/aristotle/sources/de_anima/",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Six foundational chapters on imagination (phantasia), phantasms in mathematical thinking, the active and receptive intellect, and thinking indivisibles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "On the Soul — Sources & Build",
+      "facets": {
+        "author": "Aristotle of Stagira",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "labels": [
+        "sources-de-anima"
+      ]
+    },
     "sources/euclid-i-5": {
       "id": "sources/euclid-i-5",
       "docname": "sources/euclid-i-5",
@@ -7744,11 +7789,103 @@
       "title": "Sources",
       "url": "https://geometor.github.io/aristotle/sources/",
       "kicker": "GEOMETOR • aristotle",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/metaphysica/alexander-in-metaph": {
+      "id": "sources/metaphysica/alexander-in-metaph",
+      "docname": "sources/metaphysica/alexander-in-metaph",
+      "type": "source_record",
+      "title": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
+      "url": "https://geometor.github.io/aristotle/sources/metaphysica/alexander-in-metaph.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891) - Citation Key: alexander:in-metaph | Locus: CAG I - Significance: Classical Peripatetic commentary on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Alexander of Aphrodisias — In Aristotelis Metaphysica Commentaria (ed. M. Hayduck, CAG I, Berlin, 1891)",
+      "facets": {
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891"
+      },
+      "bib": {
+        "citation_key": "alexander_in_metaph"
+      },
+      "labels": [
+        "cite-alexander-in-metaph"
+      ]
+    },
+    "sources/metaphysica/index": {
+      "id": "sources/metaphysica/index",
+      "docname": "sources/metaphysica/index",
+      "type": "source_record",
+      "title": "Metaphysics — Sources & Build",
+      "url": "https://geometor.github.io/aristotle/sources/metaphysica/",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "The ontological charter of mathematics: continuous quantity, mathematical intermediates, intelligible matter (hylē noētē), the discovery of geometric theorems by actualizing constructions (Theta…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Metaphysics — Sources & Build",
+      "facets": {
+        "author": "Aristotle of Stagira",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "labels": [
+        "sources-metaphysica"
+      ]
+    },
+    "sources/organon/index": {
+      "id": "sources/organon/index",
+      "docname": "sources/organon/index",
+      "type": "source_record",
+      "title": "Organon — Sources & Build",
+      "url": "https://geometor.github.io/aristotle/sources/organon/",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Seven foundational chapters across Categories, Prior Analytics, and Topics on discrete vs. continuous quantity, syllogistic reduction of mathematical incommensurability, and proportion by antanairesis.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Organon — Sources & Build",
+      "facets": {
+        "author": "Aristotle of Stagira",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "labels": [
+        "sources-organon"
+      ]
+    },
+    "sources/organon/waitz-organon-1844": {
+      "id": "sources/organon/waitz-organon-1844",
+      "docname": "sources/organon/waitz-organon-1844",
+      "type": "source_record",
+      "title": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
+      "url": "https://geometor.github.io/aristotle/sources/organon/waitz-organon-1844.html",
+      "kicker": "GEOMETOR • aristotle",
+      "description": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846) - Citation Key: waitz:organon:1844 | Locus: Vols. I–II - Significance: Nineteenth-century critical edition and Latin…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
+      "image_alt": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
+      "facets": {
+        "year": "1844",
+        "year_sort": 1844,
+        "year_display": "1844",
+        "edition_year": "1846"
+      },
+      "bib": {
+        "citation_key": "waitz_organon_1844"
+      },
+      "labels": [
+        "cite-waitz-organon-1844"
       ]
     },
     "sources/perseus-bekker-aristotle": {
@@ -7781,36 +7918,34 @@
         "source-perseus-bekker-aristotle"
       ]
     },
-    "sources/philoponus-in-anal-post": {
-      "id": "sources/philoponus-in-anal-post",
-      "docname": "sources/philoponus-in-anal-post",
+    "sources/physica/index": {
+      "id": "sources/physica/index",
+      "docname": "sources/physica/index",
       "type": "source_record",
-      "title": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
-      "url": "https://geometor.github.io/aristotle/sources/philoponus-in-anal-post.html",
+      "title": "Physics & On the Heavens — Sources & Build",
+      "url": "https://geometor.github.io/aristotle/sources/physica/",
       "kicker": "GEOMETOR • aristotle",
-      "description": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909) - Citation Key: philoponus:in-anal-post | Locus: CAG XIII.2–3 - Significance…",
+      "description": "Fourteen foundational chapters on mathematical separation in thought, the impossibility of an actual infinite sensible body, the definition of place, the indivisibility of the continuum, and Zeno’s paradoxes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
-      "image_alt": "John Philoponus — In Aristotelis Analytica Priora et Posteriora Commentaria (ed. M. Wallies, CAG XIII.2–3, Berlin, 1905–1909)",
+      "image_alt": "Physics & On the Heavens — Sources & Build",
       "facets": {
-        "year": "1905",
-        "year_sort": 1905,
-        "year_display": "1905",
-        "edition_year": "1909"
-      },
-      "bib": {
-        "citation_key": "philoponus_in_anal_post"
+        "author": "Aristotle of Stagira",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
       },
       "labels": [
-        "cite-philoponus-in-anal-post"
+        "sources-physica"
       ]
     },
-    "sources/simplicius-in-physica": {
-      "id": "sources/simplicius-in-physica",
-      "docname": "sources/simplicius-in-physica",
+    "sources/physica/simplicius-in-physica": {
+      "id": "sources/physica/simplicius-in-physica",
+      "docname": "sources/physica/simplicius-in-physica",
       "type": "source_record",
       "title": "Simplicius of Cilicia — In Aristotelis Physicorum Libros Commentaria (ed. H. Diels, CAG IX–X, Berlin, 1882–1895)",
-      "url": "https://geometor.github.io/aristotle/sources/simplicius-in-physica.html",
+      "url": "https://geometor.github.io/aristotle/sources/physica/simplicius-in-physica.html",
       "kicker": "GEOMETOR • aristotle",
       "description": "Simplicius of Cilicia — In Aristotelis Physicorum Libros Commentaria (ed. H. Diels, CAG IX–X, Berlin, 1882–1895) - Citation Key: simplicius:in-physica | Locus: CAG IX–X - Significance: Essential source on…",
       "description_source": "meta",
@@ -7828,30 +7963,6 @@
       },
       "labels": [
         "cite-simplicius-in-physica"
-      ]
-    },
-    "sources/waitz-organon-1844": {
-      "id": "sources/waitz-organon-1844",
-      "docname": "sources/waitz-organon-1844",
-      "type": "source_record",
-      "title": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
-      "url": "https://geometor.github.io/aristotle/sources/waitz-organon-1844.html",
-      "kicker": "GEOMETOR • aristotle",
-      "description": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846) - Citation Key: waitz:organon:1844 | Locus: Vols. I–II - Significance: Nineteenth-century critical edition and Latin…",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/aristotle/_static/medallion.svg",
-      "image_alt": "Waitz, Theodor (ed.) — Aristotelis Organon Graece, 2 vols. (Leipzig: Hahn, 1844–1846)",
-      "facets": {
-        "year": "1844",
-        "year_sort": 1844,
-        "year_display": "1844",
-        "edition_year": "1846"
-      },
-      "bib": {
-        "citation_key": "waitz_organon_1844"
-      },
-      "labels": [
-        "cite-waitz-organon-1844"
       ]
     },
     "usage/index": {
@@ -8612,15 +8723,20 @@
     "physica-index": "physica/index",
     "physica-summary": "physica/summary",
     "physica-title-el": "physica/title-el",
-    "cite-alexander-in-metaph": "sources/alexander-in-metaph",
+    "sources-analytica-posteriora": "sources/analytica_posteriora/index",
+    "cite-philoponus-in-anal-post": "sources/analytica_posteriora/philoponus-in-anal-post",
     "cite-bekker-1831": "sources/bekker-1831",
     "cite-bonitz-index-1870": "sources/bonitz-index-1870",
+    "sources-de-anima": "sources/de_anima/index",
     "cite-euclid-i-5": "sources/euclid-i-5",
     "sources": "sources/index",
+    "cite-alexander-in-metaph": "sources/metaphysica/alexander-in-metaph",
+    "sources-metaphysica": "sources/metaphysica/index",
+    "sources-organon": "sources/organon/index",
+    "cite-waitz-organon-1844": "sources/organon/waitz-organon-1844",
     "source-perseus-bekker-aristotle": "sources/perseus-bekker-aristotle",
-    "cite-philoponus-in-anal-post": "sources/philoponus-in-anal-post",
-    "cite-simplicius-in-physica": "sources/simplicius-in-physica",
-    "cite-waitz-organon-1844": "sources/waitz-organon-1844",
+    "sources-physica": "sources/physica/index",
+    "cite-simplicius-in-physica": "sources/physica/simplicius-in-physica",
     "usage": "usage/index"
   }
 }
