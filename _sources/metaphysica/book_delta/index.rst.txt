@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Book Δ (V) — Philosophical Lexicon of Unity & Quantity
 :excerpt: The master philosophical lexicon defining continuous unity (to hen), the indivisible measure, and quantity (multitude vs. magnitude).
 

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Establishes that :term:`scientific demonstration <apodeixis>` requires premisses that are true, primary, immediate, better known by nature, prior to, and causes of the conclusion; refutes both sceptical infinite regress and circular proof.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.2
-     - ``71b9–72b4``
-     - Nature of Scientific Knowledge (Episteme) & First Principles
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

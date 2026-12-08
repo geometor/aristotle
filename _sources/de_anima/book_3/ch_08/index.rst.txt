@@ -1,6 +1,6 @@
 :order: 8
 :layout: book
-:type: book
+:type: section
 :title: The Soul as Place of Forms & Intrinsic Dependence of Noesis upon Phantasmata
 :canonical_id: DA III.8 (431b20)
 :folio: Bekker 431b

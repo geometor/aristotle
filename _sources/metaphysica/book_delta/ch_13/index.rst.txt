@@ -1,6 +1,6 @@
 :order: 13
 :layout: book
-:type: book
+:type: section
 :title: Lexicon of Quantity (Poson): Numberable Multitude (Plethos) vs. Measurable Magnitude (Megethos)
 :canonical_id: Metaph. Δ.13 (1020a7)
 :folio: Bekker 1020a

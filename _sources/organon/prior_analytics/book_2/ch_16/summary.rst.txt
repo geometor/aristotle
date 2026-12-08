@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Diagnoses begging the question (*to en archēi aiteisthai*) in contemporary fourth-century geometers who 'think they draw parallel lines' (`οἱ τὰς παραλλήλους οἰόμενοι γράφειν`, `65a4`) while unconsciously assuming facts logically equivalent to the Parallel Postulate itself.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Priora* II.16
-     - ``64b28–65a37``
-     - Petitio Principii & Circularity in Pre-Euclidean Parallel-Line Proofs (65a4–9)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

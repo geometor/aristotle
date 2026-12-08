@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Programmatic Inquiry into the Mode of Existence of Mathematical Objects
 :canonical_id: Metaph. M.1 (1076a8)
 :folio: Bekker 1076a

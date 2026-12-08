@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Establishes the reality of place from mutual replacement (*antimetastasis*, `208b1`) and natural directional motions, notes that mathematical objects, though lacking physical place, exhibit positional right/left relative to us (`208b22–25`), refutes :person:`Plato's <plato>` identification of space (*chōra*) with matter in the :cite:`Timaeus <plato:timaeus>` (`209b11–17`), and distinguishes eight senses of 'in' (`210a14–24`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* IV.2
-     - ``209a31–210a13``
-     - Place Neither Form nor Matter (Critique of Plato's Timaeus Receptacle)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

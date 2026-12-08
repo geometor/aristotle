@@ -1,6 +1,6 @@
 :order: 13
 :layout: book
-:type: book
+:type: section
 :title: Knowledge of the Fact (To Hoti) vs. Reasoned Fact (To Dioti) in Subalternate Sciences
 :canonical_id: APo I.13 (78a22)
 :folio: Bekker 78a

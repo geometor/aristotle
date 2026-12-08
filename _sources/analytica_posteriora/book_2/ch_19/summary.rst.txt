@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Resolves how immediate first principles become known without innate Platonic recollection: perception leaves memory, repeated memories form one experience (*empeiria*), and the universal comes to rest in the soul like a rallying battle-line (`100a12`), enabling :term:`nous <nous>` to intuit primary principles with certainty exceeding demonstration itself.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* II.19
-     - ``99b15–100b17``
-     - Genetic Ascent from Perception via Epagoge to Nous of First Principles
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

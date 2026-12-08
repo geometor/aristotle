@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Establishes Aristotle's positive **qua-theory** (`ᾗ`): just as truths hold of moving things *qua* moving apart from what they are, geometry studies sensible bodies *not qua sensible, but qua lengths and planes* (`1077b22–34`), achieving higher :term:`exactitude <akribeia>` the simpler its aspect (`1078a9–17`). Closes with the sublime defence of **mathematical beauty** (`1078a31–b6`): whereas the good concerns action, *the beautiful (`τὸ καλόν`) exists also in motionless things*, and its supreme forms are **order (`τάξις`), symmetry (`συμμετρία`), and definiteness (`τὸ ὡρισμένον`)**, which the mathematical sciences pre-eminently demonstrate!
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* M (XIII).3
-     - ``1077b17–1078b6``
-     - Qua-Theory of Mathematical Objects & Mathematical Beauty: Order, Symmetry & Definiteness (1078a31–b6)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

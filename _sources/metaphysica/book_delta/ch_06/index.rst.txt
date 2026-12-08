@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Lexicon of Unity (To Hen): Continuity, Indivisible Measure, Point & Monad (1016b24–31)
 :canonical_id: Metaph. Δ.6 (1015b16)
 :folio: Bekker 1015b

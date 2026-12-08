@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Book II — Separation of Mathematicals in Thought
 :excerpt: The crucial distinction between the natural philosopher and the geometer: how the geometer separates surfaces and lines from physical motion.
 

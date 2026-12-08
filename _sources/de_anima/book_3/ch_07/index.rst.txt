@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Thinking in Phantasmata & Grasping Mathematicals (Ta ex Aphaireseos, 431b12–17)
 :canonical_id: DA III.7 (431a1)
 :folio: Bekker 431a

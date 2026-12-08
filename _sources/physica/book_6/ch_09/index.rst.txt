@@ -1,6 +1,6 @@
 :order: 9
 :layout: book
-:type: book
+:type: section
 :title: Zeno's Four Arguments Against Motion (Dichotomy, Achilles, Arrow & Stadium)
 :canonical_id: Phys. VI.9 (239b5)
 :folio: Bekker 239b

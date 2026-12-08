@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Shows that ostensive and *reductio* proofs alike reduce to the three syllogistic figures, citing the famous Pythagorean proof that if the diagonal of a square is assumed commensurable with its side, odd numbers turn out equal to even (`περισσὰ ἴσα γίνεσθαι τοῖς ἀρτίοις`, `41a26–27`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Priora* I.23
-     - ``40b17–41b5``
-     - Syllogistic Reduction & Proof of Incommensurability of the Diagonal (41a23–30)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

@@ -1,6 +1,6 @@
 :order: 12
 :layout: book
-:type: book
+:type: section
 :title: Geometrical Interrogation, Pseudographema & Intellectual Vision (77b30)
 :canonical_id: APo I.12 (77a36)
 :folio: Bekker 77a

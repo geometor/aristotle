@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Tripartition of Theoretical Science: Physics, Mathematics & First Philosophy
 :canonical_id: Metaph. E.1 (1025b3)
 :folio: Bekker 1025b

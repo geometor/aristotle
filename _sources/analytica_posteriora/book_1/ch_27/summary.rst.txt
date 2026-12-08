@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Ranks theoretical sciences by conceptual simplicity: a science from fewer principles is prior to and more exact than one 'by addition' (*ek prostheseōs*)—as arithmetic (`monas` = substance without position) is prior to geometry (`stigmē` = substance having position).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.27
-     - ``87a31–87a37``
-     - Comparative Exactitude (Akribeia): Unit without Position vs. Point with Position
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

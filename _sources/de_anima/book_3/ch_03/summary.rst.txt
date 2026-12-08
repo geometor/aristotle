@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Separates perceiving, imagining, and judging: perception of proper sensibles is true, belief (*doxa*) entails conviction (*pistis*), whereas :term:`phantasia <phantasia>` is a movement arising from actual perception (`κίνησις ὑπὸ τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν γιγνομένη`, `429a1–2`) capable of Voluntary figurative construction before the mind's eye (`πρὸ ὀμμάτων γὰρ ἔστι ποιήσασθαι`, `427b18`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *De Anima* III.3
-     - ``427a17–429a9``
-     - Distinction of Imagination (Phantasia) from Perception & Judgement
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

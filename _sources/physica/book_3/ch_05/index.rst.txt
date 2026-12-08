@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Impossibility of an Actual Infinite Sensible or Mathematical Body
 :canonical_id: Phys. III.5 (204a8)
 :folio: Bekker 204a

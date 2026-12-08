@@ -1,6 +1,6 @@
 :order: 27
 :layout: book
-:type: book
+:type: section
 :title: Comparative Exactitude (Akribeia): Unit without Position vs. Point with Position
 :canonical_id: APo I.27 (87a31)
 :folio: Bekker 87a

@@ -1,6 +1,6 @@
 :order: 31
 :layout: book
-:type: book
+:type: section
 :title: Insufficiency of Sense-Perception (Aisthesis) for Geometric Science
 :canonical_id: APo I.31 (87b28)
 :folio: Bekker 87b

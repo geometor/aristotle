@@ -1,6 +1,6 @@
 :order: 16
 :layout: book
-:type: book
+:type: section
 :title: Petitio Principii & Circularity in Pre-Euclidean Parallel-Line Proofs (65a4–9)
 :canonical_id: APr II.16 (64b28)
 :folio: Bekker 64b

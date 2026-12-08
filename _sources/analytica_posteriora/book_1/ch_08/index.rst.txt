@@ -1,6 +1,6 @@
 :order: 8
 :layout: book
-:type: book
+:type: section
 :title: Eternal Validity of Demonstrative Conclusions
 :canonical_id: APo I.8 (75b21)
 :folio: Bekker 75b

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Defines the continuous as divisible into ever-divisibles and body as divisible in every way (`πάντῃ διαιρετόν`): magnitude in one dimension is line, in two plane, in three solid body (`268a6–8`), beyond which there is **no transition into another dimension-genus** (`οὐκ ἔστιν εἰς ἄλλο γένος μετάβασις`, `268b1`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *De Caelo* I.1
-     - ``268a1–268b10``
-     - Completeness of Three Spatial Dimensions: Line, Surface & Solid Body
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

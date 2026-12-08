@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Proves that sense-perception is necessarily bound to 'this here and now' (*tode ti, pou, kai nyn*). Even if we could directly *see* on a sensory triangle that its angles equal two right angles, we would still lack :term:`epistēmē <episteme>` and seek universal demonstration.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.31
-     - ``87b28–88a17``
-     - Insufficiency of Sense-Perception (Aisthesis) for Geometric Science
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

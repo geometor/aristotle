@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Gives the classic definition of :term:`quantity <poson>` (`1020a7–14`): that which is divisible into two or more constituent parts each by nature a 'one' and a 'this'—a :term:`multitude <plethos>` if countable (*arithmēton*, divisible into non-continuous parts) and a :term:`magnitude <megethos>` if measurable (*metrēton*, divisible into continuous parts: length, breadth, depth).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* Δ (V).13
-     - ``1020a7–1020a32``
-     - Lexicon of Quantity (Poson): Numberable Multitude (Plethos) vs. Measurable Magnitude (Megethos)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Book E (VI) — Tripartition of Theoretical Philosophy
 :excerpt: Classification of theoretical sciences into physics (inseparable and mobile), mathematics (inseparable and immobile), and theology/first philosophy.
 

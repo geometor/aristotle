@@ -1,6 +1,6 @@
 :order: 23
 :layout: book
-:type: book
+:type: section
 :title: Syllogistic Reduction & Proof of Incommensurability of the Diagonal (41a23–30)
 :canonical_id: APr I.23 (40b17)
 :folio: Bekker 40b

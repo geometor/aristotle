@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Distinguishes geometrical fallacies (*pseudographēmata*) from dialectical sophisms, utters the famous noetic maxim *'these things are as it were seen by intellectual vision'* (`ταῦτα δ’ ἐστὶν οἷον ὁρᾶν τῇ νοήσει`, `77b30`), and separates knowledge of the bare fact (:term:`to hoti <to-hoti-kai-dioti>`) from causal demonstration (:term:`to dioti <to-hoti-kai-dioti>`) across optics, harmonics, and astronomy.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.12
-     - ``77a36–78a21``
-     - Geometrical Interrogation, Pseudographema & Intellectual Vision (77b30)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

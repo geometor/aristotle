@@ -1,6 +1,6 @@
 :order: 19
 :layout: book
-:type: book
+:type: section
 :title: Genetic Ascent from Perception via Epagoge to Nous of First Principles
 :canonical_id: APo II.19 (99b15)
 :folio: Bekker 99b

@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: De Caelo — Spatial Completeness & Cosmological Dimensions
 :excerpt: On the Heavens: spatial magnitude and the three-dimensional completeness of solid bodies.
 

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Eliminates form, matter, and self-subsistent three-dimensional interval (*diastēma*), concluding that :term:`place <topos>` is **the first motionless boundary of that which contains** (`τὸ τοῦ περιέχοντος πέρας ἀκίνητον πρῶτον`, `212a20–21`), solving Zeno's regress of places (`210b22`, `212b29`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* IV.5
-     - ``212a31–213a11``
-     - Place of the Heaven & Resolution of the Topos Aporiai
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

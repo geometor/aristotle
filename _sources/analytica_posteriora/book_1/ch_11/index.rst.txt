@@ -1,6 +1,6 @@
 :order: 11
 :layout: book
-:type: book
+:type: section
 :title: Common Principles Across Distinct Sciences without Platonic Forms
 :canonical_id: APo I.11 (77a5)
 :folio: Bekker 77a

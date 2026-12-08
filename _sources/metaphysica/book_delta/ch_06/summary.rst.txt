@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Defines 'the one' (*to hen*) by continuity (`1015b36`), wholeness of form, and above all **being the primary indivisible measure of each genus** (`τὸ γὰρ ἓν εἶναι ἀρχή τινί ἐστιν ἀριθμοῦ εἶναι· τὸ γὰρ πρῶτον μέτρον ἀρχή`, `1016b17–21`). Distinguishes indivisible in every respect and without position (:term:`monad <monas>`) from indivisible in every respect with position (:term:`point <stigme>`, `1016b24–26`), one-dimensionally divisible (line), two-dimensionally (plane), and three-dimensionally (body).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* Δ (V).6
-     - ``1015b16–1017a6``
-     - Lexicon of Unity (To Hen): Continuity, Indivisible Measure, Point & Monad (1016b24–31)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

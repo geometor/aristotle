@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Demonstration from Necessary & Essential Premises
 :canonical_id: APo I.6 (74b5)
 :folio: Bekker 74b

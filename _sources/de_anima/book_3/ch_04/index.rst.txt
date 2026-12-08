@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Receptive Intellect, Flesh vs. Snub, & Continuum vs. Essence of Straight
 :canonical_id: DA III.4 (429a10)
 :folio: Bekker 429a

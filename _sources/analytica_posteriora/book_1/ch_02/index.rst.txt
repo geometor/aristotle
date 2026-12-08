@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Nature of Scientific Knowledge (Episteme) & First Principles
 :canonical_id: APo I.2 (71b9)
 :folio: Bekker 71b

@@ -1,6 +1,6 @@
 :order: 9
 :layout: book
-:type: book
+:type: section
 :title: Proper Principles & Bryson's Quadrature of the Circle
 :canonical_id: APo I.9 (75b37)
 :folio: Bekker 75b

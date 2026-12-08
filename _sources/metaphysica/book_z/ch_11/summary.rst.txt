@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Solves why 'semicircle' is *not* part of the definition of 'circle', whereas 'right angle' *is* presupposed in the definition of 'acute angle' (`1035b4–12`): semicircles are parts of an individual circle's **intelligible matter** (`ὕλη δὲ ἡ μὲν αἰσθητή ἐστιν ἡ δὲ νοητή, αἰσθητὴ μὲν οἷον χαλκὸς καὶ ξύλον... νοητὴ δὲ ἡ ἐν τοῖς αἰσθητοῖς ὑπάρχουσα μὴ ᾗ αἰσθητά, οἷον τὰ μαθηματικά`, `1036a9–12`). Even when all bronze and stone are abstracted, an individual mathematical circle still possesses pure spatial extension individuating its congruent parts (`1036b32–1037a5`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* Z (VII).11
-     - ``1036a26–1037a20``
-     - Formal Essence vs. Sensible & Intelligible Matter of the Circle
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

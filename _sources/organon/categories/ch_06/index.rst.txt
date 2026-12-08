@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Discrete vs. Continuous Quantity: Number, Line, Surface, Body, Time & Place
 :canonical_id: Cat. 6 (4b20)
 :folio: Bekker 4b

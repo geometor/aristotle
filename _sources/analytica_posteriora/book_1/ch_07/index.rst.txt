@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Prohibition of Genus-Crossing (Metabasis eis allo genos)
 :canonical_id: APo I.7 (75a38)
 :folio: Bekker 75a

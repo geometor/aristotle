@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Completeness of Three Spatial Dimensions: Line, Surface & Solid Body
 :canonical_id: Cael. I.1 (268a1)
 :folio: Bekker 268a

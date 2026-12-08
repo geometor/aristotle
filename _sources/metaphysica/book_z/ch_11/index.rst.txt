@@ -1,6 +1,6 @@
 :order: 11
 :layout: book
-:type: book
+:type: section
 :title: Formal Essence vs. Sensible & Intelligible Matter of the Circle
 :canonical_id: Metaph. Z.11 (1036a26)
 :folio: Bekker 1036a

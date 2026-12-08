@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Thinking of Indivisibles: Undivided Length & Point/Division
 :canonical_id: DA III.6 (430a26)
 :folio: Bekker 430a

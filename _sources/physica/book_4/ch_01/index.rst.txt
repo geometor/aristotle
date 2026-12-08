@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Existence & Aporiai of Place (Topos) & the Six Directions
 :canonical_id: Phys. IV.1 (208a27)
 :folio: Bekker 208a

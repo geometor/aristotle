@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Predication 'Of All', Essential (Kath' Hauto) & Universal (Katholou)
 :canonical_id: APo I.4 (73a21)
 :folio: Bekker 73a

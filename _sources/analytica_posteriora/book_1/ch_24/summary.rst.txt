@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Refutes the illusion that particular proof is 'more direct', proving that only universal demonstration exhibits the intrinsic *propter quid* cause—why the exterior angles of any polygon sum to four right angles (`85b38`) or why triangle *qua* triangle possesses `2R` (`85b5`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.24
-     - ``85a13–86a30``
-     - Superiority of Universal over Particular Demonstration
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

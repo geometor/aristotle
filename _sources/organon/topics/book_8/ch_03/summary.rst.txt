@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Explains why certain arguments are difficult to attack or establish because they stand near primary hypotheses, illustrating how in mathematics even proving that Parallelograms/Triangles of the same height are proportional to their bases (:cite:`Elements VI.1 <euclid:elements>`) was once arduous before the clear definition of 'having the same ratio' via *antanairesis* (`τὴν αὐτὴν ἀνταναίρεσιν ἔχει τὰ χωρία καὶ αἱ βάσεις`, `158b33–34`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Topica* VIII.3
-     - ``158a31–159a14``
-     - Primary Hypotheses & Pre-Eudoxian Proportion by Antanairesis (158b29–35)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Book VI — Indivisibility of the Continuum & Zeno's Paradoxes
 :excerpt: Three chapters proving that lines cannot consist of points, establishing the isomorphic division of space, time, and motion, and refuting Zeno.
 

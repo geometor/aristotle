@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Refutation of Infinite Regress & Circular Demonstration
 :canonical_id: APo I.3 (72b5)
 :folio: Bekker 72b

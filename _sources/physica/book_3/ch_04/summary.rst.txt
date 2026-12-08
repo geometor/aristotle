@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Catalogues the five classical reasons why thinkers posit an infinite—time, infinite divisibility of magnitudes, unceasing generation, finite boundaries, and inexhaustibility in thought (`203b15–30`)—and demonstrates both physically and generally that no actual infinite sensible or mathematical body can exist.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* III.4
-     - ``202b30–204a7``
-     - Predecessors on the Infinite (Apeiron) & Five Grounds for Belief in It
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

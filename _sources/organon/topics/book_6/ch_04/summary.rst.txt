@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Distinguishes what is better known 'to us' (*hēmin*, sensible solid bodies) from what is better known 'unqualifiedly / by nature' (*haplōs*, point -> line -> plane -> solid). Critiques definitions that invert natural priority by defining point as 'limit of a line' or line as 'limit of a plane' (`141b19–22`), as well as circular definitions.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Topica* VI.4
-     - ``141a23–142b19``
-     - Prior by Nature vs. Prior to Us: Defining Point, Line, Plane & Solid
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

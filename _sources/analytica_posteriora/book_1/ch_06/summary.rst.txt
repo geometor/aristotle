@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Defines the three criteria of commensurate universality: holding of all (*kata pantos*), essentially (:term:`kath' hauto <kath-hauto>`), and *qua* the subject itself (*hēi auto*). Illustrates failure of commensurate universality when `2R` is proved separately of equilateral, isosceles, and scalene triangles rather than triangle *qua* triangle (`74a25–32`), and celebrates :person:`Eudoxus's <eudoxus>` general proof of alternating proportion (`74a17–25`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.6
-     - ``74b5–75a37``
-     - Demonstration from Necessary & Essential Premises
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

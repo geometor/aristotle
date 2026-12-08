@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: First-Figure Syllogism (Barbara) & Universal Necessity (25b37–39)
 :canonical_id: APr I.4 (25b26)
 :folio: Bekker 25b

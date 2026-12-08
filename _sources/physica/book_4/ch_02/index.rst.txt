@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Place Neither Form nor Matter (Critique of Plato's Timaeus Receptacle)
 :canonical_id: Phys. IV.2 (209a31)
 :folio: Bekker 209a

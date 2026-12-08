@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Saves both continuous division and number without an actual infinite: the infinite exists *potentially*, like a day or the Olympic games whose being consists in one thing always coming into existence after another (`206a21–25`). Reverses the vulgar definition: the infinite is *not* 'that outside which nothing is', but **'that outside which there is always something'** (`οὗ ἀεί τι ἔξω ἐστίν`, `206b33–207a2`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* III.6
-     - ``206a9–207a32``
-     - Potential Existence of the Infinite by Division & Addition
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 
