@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Demonstrates apodictically that no continuum can be made of indivisibles (`ἀδύνατον ἐξ ἀδιαιρέτων εἶναί τι συνεχές, οἷον γραμμὴν ἐκ στιγμῶν`, `231a24–25`), because partless points have neither extremities that can become one nor parts to touch part-to-part, nor can two points even be 'successive' (*ephexēs*) since a divisible line always lies between any two distinct points (`231b9`). Proves via reciprocal comparison of faster and slower motions (`232b20–233a12`) that magnitude, time, and motion share identical infinite divisibility.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* VI.2
-     - ``232a23–233b32``
-     - Isomorphic Divisibility of Magnitude & Time; First Refutation of Zeno
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

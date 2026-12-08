@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Physical bodies contain surfaces, volumes, lines, and points (`193b24`), yet the mathematician treats them *not qua boundaries of natural mobile bodies*. Contrasts 'the curved' (*to kampylon*, defined without sensible matter) with 'the snub' (*to simon*, concavity essentially bound up with nose-flesh), while noting that optics, harmonics, and astronomy are 'the more physical branches of mathematics' (`τὰ φυσικώτερα τῶν μαθημάτων`, `194a7`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* II.2
-     - ``193b22–194b15``
-     - Distinction Between Natural Philosophy & Mathematics: Separation in Thought
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

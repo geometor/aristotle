@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Book VIII — Primary Hypotheses & Antanairesis
 :excerpt: Primary geometric hypotheses and reciprocal subtraction (antanairesis / anthyphairesis) in parallelogram areas and bases.
 

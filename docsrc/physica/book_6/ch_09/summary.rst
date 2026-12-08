@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 States and refutes :person:`Zeno's <zeno>` Dichotomy (`239b11`), Achilles (`239b14`), Flying Arrow (`239b5`, `239b30`—resting on the false premise that time is composed of indivisible 'nows'), and Moving Rows / Stadium (`239b33–240a18`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* VI.9
-     - ``239b5–240a18``
-     - Zeno's Four Arguments Against Motion (Dichotomy, Achilles, Arrow & Stadium)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

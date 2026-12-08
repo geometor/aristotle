@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Formulates the prohibition of :term:`genus-crossing <metabasis>` (*metabasis eis allo genos*, `75a38`): arithmetic cannot prove properties of continuous geometric magnitudes except where one science is formally subalternated to another (as optics to geometry). Exposes :person:`Bryson's <bryson>` circle quadrature (`75b40`) as sophistical because it appeals to an unmediated non-geometrical generality.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.9
-     - ``75b37–76a30``
-     - Proper Principles & Bryson's Quadrature of the Circle
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

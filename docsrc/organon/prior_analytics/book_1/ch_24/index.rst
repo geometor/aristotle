@@ -1,6 +1,6 @@
 :order: 24
 :layout: book
-:type: book
+:type: section
 :title: Universal Premiss in Proof & Pre-Euclidean Proof of Isosceles Base Angles (41b13–22)
 :canonical_id: APr I.24 (41b6)
 :folio: Bekker 41b

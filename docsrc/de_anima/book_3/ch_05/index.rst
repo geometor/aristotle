@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Active & Productive Intellect (Nous Poietikos) as Light
 :canonical_id: DA III.5 (430a10)
 :folio: Bekker 430a

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Demonstrates the cognitive priority of :term:`actuality <energeia>` over :term:`potency <dynamis>` (`1051a21–33`): *'Geometrical constructions (`τὰ διαγράμματα`) are discovered by an activity (`ἐνεργείᾳ`); for it is by dividing (`διαιροῦντες`) that they discover them.'* Gives two immortal Euclidean proofs: (1) why a triangle's interior angles equal `2R`—the moment the parallel to the base is drawn (`ἀνῆκτο ἡ παρὰ τὴν πλευράν`), it is immediately clear on seeing it (`ἰδόντι ἂν ἦν εὐθὺς δῆλον`, `1051a24–26`); and (2) why the angle in a semicircle is universally a right angle (:cite:`Elements III.31 <euclid:III.31>`)—by erecting the third equal radius from the midpoint of the diameter (`1051a26–29`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* Θ (IX).9
-     - ``1051a4–1051a33``
-     - Constructive Actuality (Energeia) in Geometrical Discovery: Triangle 2R & Semicircle Angle (1051a21–33)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

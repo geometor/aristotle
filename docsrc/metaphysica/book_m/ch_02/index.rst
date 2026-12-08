@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Refutation of Immanent & Separate Mathematical Solids: Priority in Formula vs. Substance
 :canonical_id: Metaph. M.2 (1076a38)
 :folio: Bekker 1076a

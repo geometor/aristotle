@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Categories — On Quantity (Categoriae 6)
 :excerpt: Foundational taxonomy of discrete quantity (number, speech) vs. continuous quantity (line, surface, solid body, time, and place).
 

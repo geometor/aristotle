@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book I — Completeness of Three Spatial Dimensions
 :excerpt: Why magnitude in one dimension is a line, in two a surface, in three a body, and why space cannot extend to a fourth dimension.
 

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Establishes the exact duality: number has a minimum (the indivisible :term:`monad <monas>`) and is potentially infinite by *addition*, whereas continuous :term:`magnitude <megethos>` has a maximum (bounded by the finite cosmos) and is potentially infinite by *division* (`207b1–15`). Concludes (`207b27–34`) that this deprives mathematicians of nothing: they need only a finite straight line as long as they please (`ὅσην ἂν βούλωνται πεπερασμένην`), since any given ratio in the largest magnitude can be cut identically in the smallest!
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* III.7
-     - ``207a33–208a4``
-     - Asymmetry of Number & Magnitude; Why Geometers Need Only Arbitrary Finite Lengths
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

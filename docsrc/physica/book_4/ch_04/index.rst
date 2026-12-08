@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Definition of Place as the Innermost Motionless Boundary of the Containing Body
 :canonical_id: Phys. IV.4 (210b32)
 :folio: Bekker 210b

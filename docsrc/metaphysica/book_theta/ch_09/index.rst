@@ -1,6 +1,6 @@
 :order: 9
 :layout: book
-:type: book
+:type: section
 :title: Constructive Actuality (Energeia) in Geometrical Discovery: Triangle 2R & Semicircle Angle (1051a21–33)
 :canonical_id: Metaph. Θ.9 (1051a4)
 :folio: Bekker 1051a

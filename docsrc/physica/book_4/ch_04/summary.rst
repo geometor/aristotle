@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Eliminates form, matter, and self-subsistent three-dimensional interval (*diastēma*), concluding that :term:`place <topos>` is **the first motionless boundary of that which contains** (`τὸ τοῦ περιέχοντος πέρας ἀκίνητον πρῶτον`, `212a20–21`), solving Zeno's regress of places (`210b22`, `212b29`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Physica* IV.4
-     - ``210b32–212a30``
-     - Definition of Place as the Innermost Motionless Boundary of the Containing Body
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

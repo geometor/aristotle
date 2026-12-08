@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Place of the Heaven & Resolution of the Topos Aporiai
 :canonical_id: Phys. IV.5 (212a31)
 :folio: Bekker 212a

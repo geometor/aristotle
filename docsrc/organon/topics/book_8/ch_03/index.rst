@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Primary Hypotheses & Pre-Eudoxian Proportion by Antanairesis (158b29–35)
 :canonical_id: Top. VIII.3 (158a31)
 :folio: Bekker 158a

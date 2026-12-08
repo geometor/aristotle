@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Potential Existence of the Infinite by Division & Addition
 :canonical_id: Phys. III.6 (206a9)
 :folio: Bekker 206a

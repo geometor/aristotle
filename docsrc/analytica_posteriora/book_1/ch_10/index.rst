@@ -1,6 +1,6 @@
 :order: 10
 :layout: book
-:type: book
+:type: section
 :title: Definitions, Axioms (Koinai Ennoiai), Hypotheses & Postulates (Aitemata)
 :canonical_id: APo I.10 (76a31)
 :folio: Bekker 76a

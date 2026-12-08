@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Shows that intellect must be unmixed to receive all intelligible forms (`429a18`). Crucially distinguishes (`429b10–22`) three tiers: (1) flesh and 'the snub' (sensible matter + form), (2) **'the straight'** (*to euthy*, analogous to the snub because it involves continuous extension, `μετὰ συνεχοῦς γάρ`, `429b19`) vs. 'to be straight' (:term:`to euthei einai <to-ti-en-einai>`), and (3) wholly immaterial essences. Introduces productive intellect (*nous poiētikos*) acting like light (`ὡς ἕξις τις, οἷον τὸ φῶς`, `430a15`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *De Anima* III.4
-     - ``429a10–430a9``
-     - Receptive Intellect, Flesh vs. Snub, & Continuum vs. Essence of Straight
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

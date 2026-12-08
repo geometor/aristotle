@@ -1,6 +1,6 @@
 :order: 10
 :layout: book
-:type: book
+:type: section
 :title: Parts of Definition vs. Parts of Matter & Introduction of Intelligible Matter (Hyle Noete, 1036a9)
 :canonical_id: Metaph. Z.10 (1034b20)
 :folio: Bekker 1034b

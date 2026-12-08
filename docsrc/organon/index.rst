@@ -13,6 +13,7 @@
 :book_theme: classical-serif
 :tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Seven foundational chapters across Categories, Prior Analytics, and Topics on discrete vs. continuous quantity, syllogistic reduction of mathematical incommensurability, and proportion by antanairesis.
+:kicker: Bekker Greek (1831) & Oxford English · ca. 350 BCE · 7 Chapters · 4 Tracks
 
 .. _organon:
 .. _organon-index:

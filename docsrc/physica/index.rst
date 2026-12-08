@@ -13,6 +13,7 @@
 :book_theme: classical-serif
 :tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Fourteen foundational chapters on mathematical separation in thought, the impossibility of an actual infinite sensible body, the definition of place, the indivisibility of the continuum, and Zeno's paradoxes.
+:kicker: Bekker Greek (1831) & Oxford English · ca. 350 BCE · 14 Chapters · 4 Tracks
 
 .. _physica:
 .. _physica-index:

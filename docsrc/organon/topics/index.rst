@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Topics — Definitions & Proportion via Antanairesis
 :excerpt: Intelligible priority in geometric definitions and the pre-Eudoxian definition of proportion through reciprocal subtraction (antanairesis).
 

@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Book B (III) — Aporiai on Axioms & Mathematical Intermediates
 :excerpt: The second book of aporiai: whether one science studies all substances, axioms, and the intermediate status of mathematical entities.
 

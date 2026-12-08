@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Asymmetry of Number & Magnitude; Why Geometers Need Only Arbitrary Finite Lengths
 :canonical_id: Phys. III.7 (207a33)
 :folio: Bekker 207a

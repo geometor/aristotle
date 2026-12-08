@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book I — Demonstrative Science & Axioms
 :excerpt: Sixteen chapters on pre-existent knowledge, apodeictic syllogism, definition, axioms, postulates, and the prohibition of genus-crossing.
 

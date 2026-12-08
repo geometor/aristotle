@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Explains how the mind thinks an actually undivided line segment (`μῆκος ἀδιαίρετον ἐνεργείᾳ`) in an undivided time, whereas a :term:`point <stigme>` and every division are made known like privation (`ὥσπερ ἡ στέρησις`, `430b20–21`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *De Anima* III.6
-     - ``430a26–431a1``
-     - Thinking of Indivisibles: Undivided Length & Point/Division
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

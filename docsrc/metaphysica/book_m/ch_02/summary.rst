@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Refutes both the view that mathematical solids exist as separate entities *inside* sensible bodies (which would place two solids in the same place and make sensible bodies indivisible) and the Platonic view that they exist *apart* from sensible bodies (which generates an infinite cascade of duplicate astronomical spheres and elevates what is prior only in *formula* [`τῷ λόγῳ`] over what is prior in *substance* [`τῇ οὐσίᾳ`, `1077a36–b11`]).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* M (XIII).2
-     - ``1076a38–1077b16``
-     - Refutation of Immanent & Separate Mathematical Solids: Priority in Formula vs. Substance
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

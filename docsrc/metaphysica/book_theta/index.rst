@@ -1,6 +1,6 @@
 :order: 9
 :layout: book
-:type: book
+:type: section
 :title: Book Θ (IX) — Potentiality & Constructive Actuality
 :excerpt: The profound doctrine that geometrical constructions are discovered in actuality by dividing (energeia, 1051a21–33).
 

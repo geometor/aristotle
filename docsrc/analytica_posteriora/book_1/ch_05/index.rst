@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Errors in Attaining the Commensurate Universal (Triangle 2R & Alternating Proportion)
 :canonical_id: APo I.5 (74a4)
 :folio: Bekker 74a

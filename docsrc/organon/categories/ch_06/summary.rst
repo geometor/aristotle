@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Divides quantity into *discrete* (number, spoken speech—parts share no common boundary) and *continuous* (line, surface, solid body, time, place—parts join at a common boundary: point for line, line for plane, plane for body). Establishes equality and inequality (`ἴσον τε καὶ ἄνισον`, `6a26`) as the distinctive proprietary mark of all quantity.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Categoriae* Ch. 6
-     - ``4b20–6a35``
-     - Discrete vs. Continuous Quantity: Number, Line, Surface, Body, Time & Place
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

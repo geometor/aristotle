@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Formulates the canonical universal syllogism (`25b37–39`): *'If A is predicated of all B, and B of all C, A must be predicated of all C'*—introducing schematic letter-variables into formal logic on the model of Greek geometric lettering.
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Priora* I.4
-     - ``25b26–26b33``
-     - First-Figure Syllogism (Barbara) & Universal Necessity (25b37–39)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

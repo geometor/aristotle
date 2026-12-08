@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Illustrates why every demonstration requires at least one universal premiss through a remarkable pre-Euclidean proof of :cite:`Elements I.5 <euclid:I.5>` utilizing mixed (rectilinear-curvilinear) angles of a circle!
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Priora* I.24
-     - ``41b6–41b35``
-     - Universal Premiss in Proof & Pre-Euclidean Proof of Isosceles Base Angles (41b13–22)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

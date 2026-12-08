@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Distinction of Imagination (Phantasia) from Perception & Judgement
 :canonical_id: DA III.3 (427a17)
 :folio: Bekker 427a

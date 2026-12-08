@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Senses of Being 'In' Something & Whether a Thing Can Be in Itself
 :canonical_id: Phys. IV.3 (210a14)
 :folio: Bekker 210a

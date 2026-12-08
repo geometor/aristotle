@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Book II — Origin of First Principles & Intuitive Nous
 :excerpt: The crowning chapter on the genetic ascent from sense-perception and memory via epagoge to intuitive reason (nous).
 

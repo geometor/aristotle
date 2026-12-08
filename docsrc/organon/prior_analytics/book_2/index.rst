@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Book II — Petitio Principii in Parallel-Line Proofs
 :excerpt: Begging the question in pre-Euclidean attempts to demonstrate parallel lines, revealing the logical necessity for Euclid's Fifth Postulate.
 

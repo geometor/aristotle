@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Divides all rational knowledge into practical, productive, and theoretical (`1025b25`), and differentiates the three **theoretical philosophies** (`1026a18–19`): *physics* (objects inseparable and movable), *mathematics* (some branches studying objects immovable though presumably not separate, `ὡς ἀκίνητα καὶ ὡς χωριστὰ θεωρεῖ`, `1026a9–10`), and *first philosophy / theology* (objects both separate and immovable).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* E (VI).1
-     - ``1025b3–1026a32``
-     - Tripartition of Theoretical Science: Physics, Mathematics & First Philosophy
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

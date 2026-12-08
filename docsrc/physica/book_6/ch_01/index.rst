@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Structure of the Continuum: Why Lines Cannot Be Composed of Indivisible Points
 :canonical_id: Phys. VI.1 (231a21)
 :folio: Bekker 231a

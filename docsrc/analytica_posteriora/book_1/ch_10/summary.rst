@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Draws the canonical distinction between common :term:`axioms <axioma>` ('equals subtracted from equals leave equals'), existential :term:`hypotheses <hypothesis>` (the unit, points, and lines), :term:`definitions <horismos>` (which state essence without asserting existence), and constructive :term:`postulates <aitema>` (`76b23–34`). Defends geometry against Platonic separate Forms (`77a5`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Analytica Posteriora* I.10
-     - ``76a31–77a4``
-     - Definitions, Axioms (Koinai Ennoiai), Hypotheses & Postulates (Aitemata)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

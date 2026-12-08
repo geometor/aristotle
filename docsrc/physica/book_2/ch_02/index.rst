@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Distinction Between Natural Philosophy & Mathematics: Separation in Thought
 :canonical_id: Phys. II.2 (193b22)
 :folio: Bekker 193b

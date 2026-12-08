@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Pre-existent Knowledge & Mathematical Learning
 :canonical_id: APo I.1 (71a1)
 :folio: Bekker 71a

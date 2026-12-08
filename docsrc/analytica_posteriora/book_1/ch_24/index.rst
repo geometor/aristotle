@@ -1,6 +1,6 @@
 :order: 24
 :layout: book
-:type: book
+:type: section
 :title: Superiority of Universal over Particular Demonstration
 :canonical_id: APo I.24 (85a13)
 :folio: Bekker 85a

@@ -24,22 +24,6 @@ Logical & Noetic Progression
 
 Declares that to the thinking soul :term:`phantasmata <phantasma>` serve as percepts (`431a14–17`), that the faculty of knowledge thinks the forms in the images (`τὰ μὲν οὖν εἴδη τὸ νοητικὸν ἐν τοῖς φαντάσμασι νοεῖ`, `431b2`), and that the mind thinks **mathematical objects of abstraction** (`τὰ ἐν ἀφαιρέσει λεγόμενα`, `431b12`) just as one might think concavity in isolation from the nose-flesh in which it occurs (`431b12–17`). Concludes in III.8 that intellect is the 'form of forms' (`εἶδος εἰδῶν`, `432a2`) and that without perception and phantasmata nobody could ever learn or understand anything (`432a7–9`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *De Anima* III.7
-     - ``431a1–431b19``
-     - Thinking in Phantasmata & Grasping Mathematicals (Ta ex Aphaireseos, 431b12–17)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 

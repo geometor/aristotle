@@ -13,6 +13,7 @@
 :book_theme: classical-serif
 :tracks: English: index | Greek: title-el | Summary: summary
 :excerpt: Six foundational chapters on imagination (phantasia), phantasms in mathematical thinking, the active and receptive intellect, and thinking indivisibles.
+:kicker: Bekker Greek (1831) & Oxford English · ca. 350 BCE · 6 Chapters · 4 Tracks
 
 .. _de_anima:
 .. _de_anima-index:

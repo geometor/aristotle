@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Prior by Nature vs. Prior to Us: Defining Point, Line, Plane & Solid
 :canonical_id: Top. VI.4 (141a23)
 :folio: Bekker 141a

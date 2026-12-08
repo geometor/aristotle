@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Qua-Theory of Mathematical Objects & Mathematical Beauty: Order, Symmetry & Definiteness (1078a31–b6)
 :canonical_id: Metaph. M.3 (1077b17)
 :folio: Bekker 1077b

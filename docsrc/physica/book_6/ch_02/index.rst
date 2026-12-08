@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Isomorphic Divisibility of Magnitude & Time; First Refutation of Zeno
 :canonical_id: Phys. VI.2 (232a23)
 :folio: Bekker 232a

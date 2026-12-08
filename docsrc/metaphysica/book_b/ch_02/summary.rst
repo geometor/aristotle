@@ -25,22 +25,6 @@ Logical & Noetic Progression
 
 Asks whether one science studies both substance and the common :term:`axioms <axioma>` used by all mathematicians (`996b26–33`), and confronts the dilemma of :person:`Plato's <plato>` 'intermediates' (*ta metaxy*): sensible lines are not straight as the geometer defines them, nor does a physical circle touch a ruler at a single point as :person:`Protagoras <protagoras>` objected (`997b35–998a6`), yet positing a separate duplicate heaven and duplicate mathematical solids generates absurdities (`997b12–34`).
 
-Chapter Conspectus
-------------------
-
-.. list-table::
-   :header-rows: 1
-   :widths: 24 18 40 18
-
-   * - Treatise & Chapter
-     - Bekker Span
-     - Thematic Scope
-     - Tracks
-   * - *Metaphysica* B (III).2
-     - ``996a18–998a19``
-     - Aporiai on Axioms, Mathematical Intermediates & Protagoras's Tangent (997b35–998a6)
-     - :doc:`English <index>` · :doc:`Greek <greek>`
-
 Reception Snapshot in the GEOMETOR Canon
 ----------------------------------------
 
